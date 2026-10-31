@@ -44,19 +44,16 @@ quiet, honestly-labeled Mantech Studio card among the story cards —
 that's the site's one native promo slot, in `js/main.js`.
 
 ## How Subscribe works
-
-Clicking "Subscribe" opens the visitor's own email app, pre-addressed to
-the CTO's inbox with their email in the body — there's no backend, so
-this is how the address actually reaches you today. Read the comment
-block above the `SUBSCRIBE` section in `js/main.js` for the full
-explanation, including how to swap this for a real email service
-(Mailchimp, Buttondown, ConvertKit all offer a free tier and a
-copy-paste form) once you're ready to send automatically instead of by
-hand.
-
-As a bonus, subscribing also sets a flag in that browser's
-`localStorage`, so a returning subscriber sees "3 new stories since your
-last visit" under the form — this part never leaves their device.
+The homepage, category pages, and article pages use the MailerLite embedded
+form with public form ID `UE3dbl` and account ID `2709829`. The hosted form
+handles signup and confirmation; no MailerLite API key is stored in this
+static repository. After MailerLite confirms signup, the browser stores a
+static repository. After MailerLite reports a successful form submission, the browser stores a
+boolean flag to hide the form on that browser; the email address is not saved
+locally. A "Show signup form" control clears the flag. In MailerLite, confirm
+the destination group, double opt-in, consent fields and campaign-tracking
+settings. The loader is added only where a form is present. Review the
+MailerLite privacy policy linked from `pages/privacy.html`.
 
 ## Security & SEO
 

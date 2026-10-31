@@ -1,7 +1,7 @@
 // ==========================================================
 // ARTICLE.JS — runs only on pages/article.html
 // ==========================================================
-// Reads ?id= from the URL (e.g. article.html?id=iphone-17-pro-review),
+// Reads ?id= from the URL (e.g. article.html?id=tesla-roadster-flying-claim),
 // finds the matching entry in articles[] (data/articles.js), and
 // fills in the headline, byline, body copy and social-share tags.
 // If the id doesn't match anything, it shows a "story not found"

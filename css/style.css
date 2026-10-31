@@ -1208,59 +1208,39 @@ main,
 }
 
 #emailInput {
-    flex: 1;
+    .newsletter-subscribed {
+        margin: 17px auto 0;
 
-    min-width: 0;
+        color: #888888;
 
-    border: 0;
+        font-size: 12px;
 
-    background: transparent;
+        line-height: 1.6;
+    }
 
-    padding: 15px 0;
+    .newsletter-subscribed[hidden],
+    .ml-embedded[hidden],
+    .newsletter-consent[hidden] {
+        display: none !important;
+    }
 
-    outline: none;
+    .newsletter-reset {
+        margin-left: 8px;
 
-    font-size: 15px;
+        border: 0;
+
+        background: transparent;
+
+        color: inherit;
+
+        cursor: pointer;
+
+        font: inherit;
+
+        text-decoration: underline;
+    }
 }
 
-#newsletterForm button {
-    border: 0;
-
-    background: transparent;
-
-    cursor: pointer;
-
-    padding: 15px 0 15px 20px;
-
-    font-size: 11px;
-    font-weight: 700;
-
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-}
-
-#newsletterForm button:hover {
-    opacity: 0.55;
-}
-
-.newsletter small {
-    display: block;
-
-    margin-top: 17px;
-
-    color: #888888;
-
-    font-size: 10px;
-
-    transition: color 0.3s ease;
-}
-
-/* Brief colour pulse when someone just subscribed — subtle,
-   not a big animation, fades back on its own via main.js. */
-.newsletter-message--confirmed {
-    color: #111111;
-    font-weight: 700;
-}
 
 
 /* =========================================================

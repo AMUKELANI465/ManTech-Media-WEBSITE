@@ -87,7 +87,7 @@ if (
     const featured =
         articles.find(function (article) {
 
-            return article.id === "lagos-life-viral-browser-game";
+                    return article.id === "tesla-roadster-flying-claim";
 
         }) || sortedArticles[0];
 
@@ -963,156 +963,153 @@ if (searchInput) {
 }
 
 // ==========================================================
-// SUBSCRIBE (email, sent via your own mail app — no backend)
-// ==========================================================
-//
-// How this works, in plain terms:
-//   1. Reader types their email and clicks "Subscribe".
-//   2. We open their email app with a message already addressed
-//      to the CTO's inbox (mabasaamu0@gmail.com), with their
-//      email in the body. They just hit send.
-//   3. There's no server here to store the address automatically
-//      — it lands in the CTO's inbox as a normal email, ready to
-//      be added to a mailing list by hand (or imported into a
-//      real email tool like Mailchimp/Buttondown later on).
-//   4. We also remember, in this browser only, that they
-//      subscribed — so on their next visit to the homepage we
-//      can say "3 new stories since your last visit" under the
-//      form. That part is just a nice bonus and never leaves
-//      their device.
-//
-// Upgrading later: once you're ready for automatic daily
-// emails, swap the mailto link below for a real signup form
-// action (Mailchimp, Buttondown, ConvertKit all have a free
-// tier and a copy-paste HTML form) — everything else on this
-// page can stay exactly as it is.
+// Load MailerLite only on pages that contain its embedded signup form.
+const mailerLiteMount =
+    document.querySelector(".ml-embedded");
 
-const CTO_EMAIL = "mabasaamu0@gmail.com";
-const SUBSCRIBED_KEY = "mantechSubscribed";
-const LAST_SEEN_KEY = "mantechLastSeenDate";
+if (mailerLiteMount) {
 
-const newsletterForm =
-    document.getElementById("newsletterForm");
+    const mailerLiteSubscribedKey =
+        "mantechMailerLiteSubscribed";
 
-const emailInput =
-    document.getElementById("emailInput");
+    const newsletterSection =
+        mailerLiteMount.closest(".newsletter-inner");
 
-const subscribeButton =
-    document.getElementById("subscribeButton");
+    const newsletterConsent =
+        newsletterSection?.querySelector(".newsletter-consent");
 
-const newsletterMessage =
-    document.getElementById("newsletterMessage");
+    const newsletterSubscribedStatus =
+        newsletterSection?.querySelector(".newsletter-subscribed");
 
-const DEFAULT_MESSAGE =
-    "One message to send, then you're set. We never share your email with anyone else.";
+    const showNewsletterFormButton =
+        newsletterSection?.querySelector(".newsletter-reset");
 
+    function showSubscribedState() {
 
-// If this browser already subscribed once, check how many
-// articles were published since their last visit and swap the
-// caption to mention it — a small "welcome back" touch.
-function showNewStoriesSinceLastVisit() {
+        mailerLiteMount.hidden = true;
 
-    const isSubscribed =
-        localStorage.getItem(SUBSCRIBED_KEY) === "true";
-
-    if (!isSubscribed || typeof articles === "undefined") {
-
-        return;
-
-    }
-
-    const lastSeen =
-        localStorage.getItem(LAST_SEEN_KEY);
-
-    if (lastSeen) {
-
-        const newCount = articles.filter(function (article) {
-            return new Date(article.date) > new Date(lastSeen);
-        }).length;
-
-        if (newCount > 0 && newsletterMessage) {
-
-            newsletterMessage.textContent =
-                newCount === 1
-                    ? "Welcome back — 1 new story since your last visit."
-                    : "Welcome back — " + newCount + " new stories since your last visit.";
-
+        if (newsletterConsent) {
+            newsletterConsent.hidden = true;
         }
 
+        if (newsletterSubscribedStatus) {
+            newsletterSubscribedStatus.hidden = false;
+        }
+
+        try {
+            localStorage.setItem(mailerLiteSubscribedKey, "true");
+        } catch {
+            // The form still hides for this visit when storage is unavailable.
+        }
+
+        successObserver.disconnect();
+
     }
 
-    // Reset the counter so today's stories aren't counted again
-    // on the next visit.
-    localStorage.setItem(LAST_SEEN_KEY, new Date().toISOString());
+    const successObserver =
+        new MutationObserver(function () {
 
-}
+            const successPanel =
+                mailerLiteMount.querySelector(".ml-form-successBody");
 
+            if (
+                successPanel &&
+                getComputedStyle(successPanel).display !== "none"
+            ) {
+                showSubscribedState();
+            }
 
-if (newsletterForm && emailInput) {
+        });
 
-    showNewStoriesSinceLastVisit();
+    function loadMailerLiteForm() {
 
-    newsletterForm.addEventListener(
-        "submit",
-        function (event) {
+        if (mailerLiteMount.dataset.mailerLiteLoaded === "true") {
+            return;
+        }
 
-            event.preventDefault();
+        mailerLiteMount.dataset.mailerLiteLoaded = "true";
 
-            const email =
-                emailInput.value.trim();
+        window.ml = window.ml || function () {
+            (window.ml.q = window.ml.q || []).push(arguments);
+        };
 
-            const emailPattern =
-                /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        window.ml("account", "2709829");
 
-            if (!emailPattern.test(email)) {
+        const mailerLiteScript =
+            document.createElement("script");
 
-                if (newsletterMessage) {
+        mailerLiteScript.src =
+            "https://assets.mailerlite.com/js/universal.js";
 
-                    newsletterMessage.textContent =
-                        "Please enter a valid email address.";
+        mailerLiteScript.async = true;
 
+        document.head.appendChild(mailerLiteScript);
+
+    }
+
+    let alreadySubscribed = false;
+
+    try {
+        alreadySubscribed =
+            localStorage.getItem(mailerLiteSubscribedKey) === "true";
+    } catch {
+        alreadySubscribed = false;
+    }
+
+    if (alreadySubscribed) {
+
+        mailerLiteMount.hidden = true;
+
+        if (newsletterConsent) {
+            newsletterConsent.hidden = true;
+        }
+
+        if (newsletterSubscribedStatus) {
+            newsletterSubscribedStatus.hidden = false;
+        }
+
+    } else {
+
+        successObserver.observe(
+            mailerLiteMount,
+            {
+                attributes: true,
+                attributeFilter: ["class", "style"],
+                childList: true,
+                subtree: true
+            }
+        );
+
+        loadMailerLiteForm();
+
+    }
+
+    if (showNewsletterFormButton) {
+
+        showNewsletterFormButton.addEventListener(
+            "click",
+            function () {
+
+                try {
+                    localStorage.removeItem(mailerLiteSubscribedKey);
+                } catch {
+                    // The current page can still reveal the form.
                 }
 
-                return;
+                if (newsletterSubscribedStatus) {
+                    newsletterSubscribedStatus.hidden = true;
+                }
+
+                if (newsletterConsent) {
+                    newsletterConsent.hidden = false;
+                }
+
+                mailerLiteMount.hidden = false;
+                loadMailerLiteForm();
 
             }
+        );
 
-            // Remember (in this browser only) that they've subscribed,
-            // so future visits can show the "what's new" message above.
-            localStorage.setItem(SUBSCRIBED_KEY, "true");
-            localStorage.setItem(LAST_SEEN_KEY, new Date().toISOString());
-
-            // Hand off to the reader's own email app — this is what
-            // actually gets their address to the CTO's inbox.
-            const subject =
-                encodeURIComponent("Add me to Mantech Daily");
-
-            const body =
-                encodeURIComponent(
-                    "Please add me to daily updates: " + email
-                );
-
-            window.location.href =
-                "mailto:" + CTO_EMAIL + "?subject=" + subject + "&body=" + body;
-
-            // Small, temporary thank-you — not a big banner.
-            // It fades back to the normal caption after a few seconds.
-            if (newsletterMessage) {
-
-                newsletterMessage.textContent =
-                    "Thanks! Check your mail app to send it through.";
-                newsletterMessage.classList.add("newsletter-message--confirmed");
-
-                setTimeout(function () {
-                    newsletterMessage.textContent = DEFAULT_MESSAGE;
-                    newsletterMessage.classList.remove("newsletter-message--confirmed");
-                }, 4000);
-
-            }
-
-            newsletterForm.reset();
-
-        }
-    );
+    }
 
 }
