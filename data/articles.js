@@ -471,3 +471,23 @@ const articles = [
         ]
     }
 ];
+
+articles.forEach(function (article) {
+
+    const body =
+        article.content
+            .filter(function (block) {
+                return block.type === "paragraph" || block.type === "heading";
+            })
+            .map(function (block) {
+                return block.text;
+            })
+            .join(" ");
+
+    const wordCount =
+        body.trim().split(/\s+/).filter(Boolean).length;
+
+    article.readTime =
+        `${Math.max(1, Math.ceil(wordCount / 220))} min read`;
+
+});

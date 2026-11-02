@@ -41,7 +41,7 @@ const categoryStories =
 // CATEGORY INFORMATION
 // ==========================================
 
-const categories = {
+const categories = Object.assign(Object.create(null), {
 
     news: {
         title: "News",
@@ -73,7 +73,7 @@ const categories = {
             "Technology, innovation and the digital economy shaping South Africa."
     }
 
-};
+});
 
 
 // ==========================================
@@ -81,7 +81,9 @@ const categories = {
 // ==========================================
 
 const selectedCategory =
-    categories[categoryName];
+    Object.prototype.hasOwnProperty.call(categories, categoryName)
+        ? categories[categoryName]
+        : null;
 
 
 // ==========================================
@@ -112,6 +114,13 @@ if (!selectedCategory) {
 
     `;
 
+    const robots =
+        document.createElement("meta");
+
+    robots.name = "robots";
+    robots.content = "noindex,follow";
+    document.head.appendChild(robots);
+
 } else {
 
 
@@ -129,6 +138,62 @@ if (!selectedCategory) {
 
     document.title =
         `${selectedCategory.title} — Mantech Media`;
+
+    const pageDescription =
+        `${selectedCategory.description} Read the latest ${selectedCategory.title} stories from Mantech Media.`;
+
+    const descriptionMeta =
+        document.getElementById("pageDescription");
+
+    if (descriptionMeta) {
+        descriptionMeta.content = pageDescription;
+    }
+
+    const canonicalURL =
+        new URL(
+            `/pages/category.html?category=${encodeURIComponent(categoryName)}`,
+            "https://www.mant3chmedia.co.za"
+        ).href;
+
+    const canonical =
+        document.getElementById("categoryCanonical");
+
+    if (canonical) {
+        canonical.href = canonicalURL;
+    }
+
+    const categoryOgUrl =
+        document.getElementById("categoryOgUrl");
+
+    if (categoryOgUrl) {
+        categoryOgUrl.content = canonicalURL;
+    }
+
+    [
+        "categoryOgTitle",
+        "categoryTwitterTitle"
+    ].forEach(function (id) {
+
+        const element = document.getElementById(id);
+
+        if (element) {
+            element.content = `${selectedCategory.title} — Mantech Media`;
+        }
+
+    });
+
+    [
+        "categoryOgDescription",
+        "categoryTwitterDescription"
+    ].forEach(function (id) {
+
+        const element = document.getElementById(id);
+
+        if (element) {
+            element.content = pageDescription;
+        }
+
+    });
 
 
     // ==========================================
@@ -194,13 +259,13 @@ if (!selectedCategory) {
                     <article class="category-card">
 
                         <a
-                            href="article.html?id=${article.id}"
+                            href="article.html?id=${encodeURIComponent(article.id)}"
                             class="category-card-image"
                         >
 
                             <img
-                                src="${article.image}"
-                                alt="${article.title}"
+                                src="${escapeHTML(safeContentURL(article.image) || "../assets/images/og-image.jpg")}"
+                                alt="${escapeHTML(article.title)}"
                                 loading="lazy"
                             >
 
@@ -211,7 +276,7 @@ if (!selectedCategory) {
 
                             <span class="category-card-category">
 
-                                ${article.categoryName}
+                                ${escapeHTML(article.categoryName)}
 
                             </span>
 
@@ -219,10 +284,10 @@ if (!selectedCategory) {
                             <h2>
 
                                 <a
-                                    href="article.html?id=${article.id}"
+                                    href="article.html?id=${encodeURIComponent(article.id)}"
                                 >
 
-                                    ${article.title}
+                                    ${escapeHTML(article.title)}
 
                                 </a>
 
@@ -231,19 +296,19 @@ if (!selectedCategory) {
 
                             <p>
 
-                                ${article.description}
+                                ${escapeHTML(article.description)}
 
                             </p>
 
 
                             <div class="category-card-meta">
 
-                                <time>
-                                    ${article.date}
+                                <time datetime="${escapeHTML(article.date)}">
+                                    ${escapeHTML(article.date)}
                                 </time>
 
                                 <span>
-                                    ${article.readTime}
+                                    ${escapeHTML(article.readTime)}
                                 </span>
 
                             </div>

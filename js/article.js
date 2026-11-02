@@ -3,7 +3,7 @@
 // ==========================================================
 // Reads ?id= from the URL (e.g. article.html?id=tesla-roadster-flying-claim),
 // finds the matching entry in articles[] (data/articles.js), and
-// fills in the headline, byline, body copy and social-share tags.
+// fills in the headline, body copy, source links and social metadata.
 // If the id doesn't match anything, it shows a "story not found"
 // state instead of a blank page.
 // ==========================================================
@@ -72,6 +72,13 @@ if (!article) {
     document.title =
         "Article not found — Mantech Media";
 
+    const robots =
+        document.createElement("meta");
+
+    robots.name = "robots";
+    robots.content = "noindex,follow";
+    document.head.appendChild(robots);
+
 
     headline.textContent =
         "We couldn't find that story.";
@@ -132,6 +139,26 @@ else {
     document.title =
         `${article.title} — Mantech Media`;
 
+    const canonicalURL =
+        new URL(
+            `/pages/article.html?id=${encodeURIComponent(article.id)}`,
+            "https://www.mant3chmedia.co.za"
+        ).href;
+
+    const canonical =
+        document.getElementById("articleCanonical");
+
+    if (canonical) {
+        canonical.href = canonicalURL;
+    }
+
+    const articleOgUrl =
+        document.getElementById("articleOgUrl");
+
+    if (articleOgUrl) {
+        articleOgUrl.content = canonicalURL;
+    }
+
 
     // ==========================================
     // SEO DESCRIPTION
@@ -191,14 +218,88 @@ else {
     const articleOgImage =
         document.getElementById("articleOgImage");
 
+    const imageURL =
+        safeContentURL(article.image)
+            ? new URL(
+                safeContentURL(article.image),
+                "https://www.mant3chmedia.co.za/"
+            ).href
+            : "https://www.mant3chmedia.co.za/assets/images/og-image.jpg";
+
     if (articleOgImage) {
 
         articleOgImage.setAttribute(
             "content",
-            article.image.replace("/assets/", "../assets/")
+            imageURL
         );
 
     }
+
+    const twitterTitle =
+        document.getElementById("articleTwitterTitle");
+
+    if (twitterTitle) {
+        twitterTitle.content = article.title;
+    }
+
+    const twitterDescription =
+        document.getElementById("articleTwitterDescription");
+
+    if (twitterDescription) {
+        twitterDescription.content = article.description;
+    }
+
+    const twitterImage =
+        document.getElementById("articleTwitterImage");
+
+    if (twitterImage) {
+        twitterImage.content = imageURL;
+    }
+
+    const structuredData = {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": canonicalURL
+        },
+        headline: article.title,
+        description: article.description,
+        image: [imageURL],
+        datePublished: article.date,
+        articleSection: article.categoryName,
+        author: {
+            "@type": "Organization",
+            name: "Mantech Media"
+        },
+        publisher: {
+            "@type": "Organization",
+            name: "Mantech Media",
+            logo: {
+                "@type": "ImageObject",
+                url: "https://www.mant3chmedia.co.za/assets/icons/lockup-black.png"
+            }
+        },
+        citation: article.content
+            .filter(function (block) {
+                return block.type === "source";
+            })
+            .map(function (block) {
+                return safeExternalURL(block.url);
+            })
+            .filter(Boolean)
+    };
+
+    const structuredDataElement =
+        document.createElement("script");
+
+    structuredDataElement.type =
+        "application/ld+json";
+
+    structuredDataElement.textContent =
+        JSON.stringify(structuredData).replace(/</g, "\\u003c");
+
+    document.head.appendChild(structuredDataElement);
 
 
     // ==========================================
@@ -218,10 +319,13 @@ else {
 
 
     category.href =
-        `category.html?category=${article.category}`;
+        `category.html?category=${encodeURIComponent(article.category)}`;
 
 
     date.textContent =
+        article.date;
+
+    date.dateTime =
         article.date;
 
 
@@ -234,7 +338,8 @@ else {
     // ==========================================
 
     image.src =
-        article.image;
+        safeContentURL(article.image) ||
+        "../assets/images/og-image.jpg";
 
 
     image.alt =
@@ -242,8 +347,12 @@ else {
 
     if (imageCredit && article.imageCredit) {
 
-        imageCredit.innerHTML =
-            `Image: <a href="${article.imageCredit.url}" target="_blank" rel="noopener noreferrer">${article.imageCredit.text}</a>`;
+        const creditURL =
+            safeExternalURL(article.imageCredit.url);
+
+        imageCredit.innerHTML = creditURL
+            ? `Image: <a href="${escapeHTML(creditURL)}" target="_blank" rel="noopener noreferrer">${escapeHTML(article.imageCredit.text)}</a>`
+            : `Image: ${escapeHTML(article.imageCredit.text)}`;
 
     }
 
@@ -260,7 +369,7 @@ else {
 
                     return `
                         <h2>
-                            ${block.text}
+                            ${escapeHTML(block.text)}
                         </h2>
                     `;
 
@@ -268,18 +377,27 @@ else {
 
                 if (block.type === "source") {
 
-                    return `
-                        <p class="article-source">
-                            Source: <a href="${block.url}" target="_blank" rel="noopener noreferrer">${block.text}</a>
-                        </p>
-                    `;
+                    const sourceURL =
+                        safeExternalURL(block.url);
+
+                    return sourceURL
+                        ? `
+                            <p class="article-source">
+                                Source: <a href="${escapeHTML(sourceURL)}" target="_blank" rel="noopener noreferrer">${escapeHTML(block.text)}</a>
+                            </p>
+                        `
+                        : `
+                            <p class="article-source">
+                                Source: ${escapeHTML(block.text)}
+                            </p>
+                        `;
 
                 }
 
 
                 return `
                     <p>
-                        ${block.text}
+                        ${escapeHTML(block.text)}
                     </p>
                 `;
 
@@ -342,13 +460,13 @@ else {
                             >
 
                                 <a
-                                    href="article.html?id=${item.id}"
+                                    href="article.html?id=${encodeURIComponent(item.id)}"
                                     class="article-related-image"
                                 >
 
                                     <img
-                                        src="${item.image}"
-                                        alt="${item.title}"
+                                        src="${escapeHTML(safeContentURL(item.image) || "../assets/images/og-image.jpg")}"
+                                        alt="${escapeHTML(item.title)}"
                                         loading="lazy"
                                     >
 
@@ -360,25 +478,25 @@ else {
                                 >
 
                                     <span>
-                                        ${item.categoryName}
+                                        ${escapeHTML(item.categoryName)}
                                     </span>
 
 
                                     <h3>
 
                                         <a
-                                            href="article.html?id=${item.id}"
+                                            href="article.html?id=${encodeURIComponent(item.id)}"
                                         >
 
-                                            ${item.title}
+                                            ${escapeHTML(item.title)}
 
                                         </a>
 
                                     </h3>
 
 
-                                    <time>
-                                        ${item.date}
+                                    <time datetime="${escapeHTML(item.date)}">
+                                        ${escapeHTML(item.date)}
                                     </time>
 
                                 </div>
@@ -408,7 +526,7 @@ else {
     if (articleRelatedCategory) {
 
         articleRelatedCategory.href =
-            `category.html?category=${article.category}`;
+            `category.html?category=${encodeURIComponent(article.category)}`;
 
     }
 

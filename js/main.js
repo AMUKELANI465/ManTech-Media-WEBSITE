@@ -23,12 +23,79 @@
 // inserted with innerHTML — a basic, standard safeguard.
 function escapeHTML(value) {
 
-    const div = document.createElement("div");
-    div.textContent = value;
-    return div.innerHTML;
+    return String(value ?? "").replace(/[&<>"']/g, function (character) {
+
+        return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        }[character];
+
+    });
 
 }
 
+function safeContentURL(value) {
+
+    const url = String(value ?? "").trim();
+
+    if (url === "" || url.startsWith("//")) {
+        console.error("Blocked an invalid or unsafe content URL.");
+        return "";
+    }
+
+    try {
+
+        const parsedURL = new URL(url, document.baseURI);
+        const isRelative =
+            !/^[a-z][a-z0-9+.-]*:/i.test(url);
+
+        if (
+            parsedURL.protocol === "https:" &&
+            (!isRelative || parsedURL.origin === window.location.origin)
+        ) {
+            return url;
+        }
+
+        if (
+            isRelative &&
+            parsedURL.protocol === window.location.protocol &&
+            parsedURL.origin === window.location.origin
+        ) {
+            return url;
+        }
+
+    } catch (error) {
+        console.error("Could not parse a content URL.");
+        return "";
+    }
+
+    console.error("Blocked an unsupported content URL protocol.");
+    return "";
+
+}
+
+function safeExternalURL(value) {
+
+    try {
+
+        const url = new URL(String(value ?? ""));
+
+        if (url.protocol !== "https:") {
+            console.error("Blocked an external article URL without HTTPS.");
+            return "";
+        }
+
+        return url.href;
+
+    } catch (error) {
+        console.error("Could not parse an external article URL.");
+        return "";
+    }
+
+}
 
 console.log("Mantech Media is running.");
 
@@ -105,13 +172,13 @@ if (
         featuredStory.innerHTML = `
 
             <a
-                href="pages/article.html?id=${featured.id}"
+                href="pages/article.html?id=${encodeURIComponent(featured.id)}"
                 class="featured-image"
             >
 
                 <img
-                    src="${featured.image}"
-                    alt="${featured.title}"
+                    src="${escapeHTML(safeContentURL(featured.image) || "assets/images/og-image.jpg")}"
+                    alt="${escapeHTML(featured.title)}"
                 >
 
             </a>
@@ -122,11 +189,11 @@ if (
                 <div class="story-meta">
 
                     <span>
-                        ${featured.categoryName}
+                        ${escapeHTML(featured.categoryName)}
                     </span>
 
                     <span>
-                        ${featured.readTime}
+                        ${escapeHTML(featured.readTime)}
                     </span>
 
                 </div>
@@ -135,10 +202,10 @@ if (
                 <h2>
 
                     <a
-                        href="pages/article.html?id=${featured.id}"
+                        href="pages/article.html?id=${encodeURIComponent(featured.id)}"
                     >
 
-                        ${featured.title}
+                        ${escapeHTML(featured.title)}
 
                     </a>
 
@@ -147,13 +214,13 @@ if (
 
                 <p>
 
-                    ${featured.description}
+                    ${escapeHTML(featured.description)}
 
                 </p>
 
 
                 <a
-                    href="pages/article.html?id=${featured.id}"
+                    href="pages/article.html?id=${encodeURIComponent(featured.id)}"
                     class="text-link"
                 >
 
@@ -197,13 +264,13 @@ if (
                         <article class="latest-story">
 
                             <a
-                                href="pages/article.html?id=${article.id}"
+                                href="pages/article.html?id=${encodeURIComponent(article.id)}"
                                 class="latest-image"
                             >
 
                                 <img
-                                    src="${article.image}"
-                                    alt="${article.title}"
+                                    src="${escapeHTML(safeContentURL(article.image) || "assets/images/og-image.jpg")}"
+                                    alt="${escapeHTML(article.title)}"
                                     loading="lazy"
                                 >
 
@@ -215,11 +282,11 @@ if (
                                 <div class="story-meta">
 
                                     <span>
-                                        ${article.categoryName}
+                                        ${escapeHTML(article.categoryName)}
                                     </span>
 
                                     <span>
-                                        ${article.readTime}
+                                        ${escapeHTML(article.readTime)}
                                     </span>
 
                                 </div>
@@ -228,10 +295,10 @@ if (
                                 <h3>
 
                                     <a
-                                        href="pages/article.html?id=${article.id}"
+                                        href="pages/article.html?id=${encodeURIComponent(article.id)}"
                                     >
 
-                                        ${article.title}
+                                        ${escapeHTML(article.title)}
 
                                     </a>
 
@@ -240,13 +307,13 @@ if (
 
                                 <p>
 
-                                    ${article.description}
+                                    ${escapeHTML(article.description)}
 
                                 </p>
 
 
-                                <time>
-                                    ${article.date}
+                                <time datetime="${escapeHTML(article.date)}">
+                                    ${escapeHTML(article.date)}
                                 </time>
 
                             </div>
@@ -305,13 +372,13 @@ if (
             <article class="sa-main-story">
 
                 <a
-                    href="pages/article.html?id=${mainStory.id}"
+                    href="pages/article.html?id=${encodeURIComponent(mainStory.id)}"
                     class="sa-image"
                 >
 
                     <img
-                        src="${mainStory.image}"
-                        alt="${mainStory.title}"
+                        src="${escapeHTML(safeContentURL(mainStory.image) || "assets/images/og-image.jpg")}"
+                        alt="${escapeHTML(mainStory.title)}"
                     >
 
                 </a>
@@ -320,11 +387,11 @@ if (
                 <div class="story-meta">
 
                     <span>
-                        ${mainStory.categoryName}
+                        ${escapeHTML(mainStory.categoryName)}
                     </span>
 
                     <span>
-                        ${mainStory.readTime}
+                        ${escapeHTML(mainStory.readTime)}
                     </span>
 
                 </div>
@@ -333,10 +400,10 @@ if (
                 <h3>
 
                     <a
-                        href="pages/article.html?id=${mainStory.id}"
+                        href="pages/article.html?id=${encodeURIComponent(mainStory.id)}"
                     >
 
-                        ${mainStory.title}
+                        ${escapeHTML(mainStory.title)}
 
                     </a>
 
@@ -344,7 +411,7 @@ if (
 
 
                 <p>
-                    ${mainStory.description}
+                    ${escapeHTML(mainStory.description)}
                 </p>
 
             </article>
@@ -362,7 +429,7 @@ if (
 
                                 <span class="compact-category">
 
-                                    ${article.categoryName}
+                                    ${escapeHTML(article.categoryName)}
 
                                 </span>
 
@@ -370,10 +437,10 @@ if (
                                 <h3>
 
                                     <a
-                                        href="pages/article.html?id=${article.id}"
+                                        href="pages/article.html?id=${encodeURIComponent(article.id)}"
                                     >
 
-                                        ${article.title}
+                                        ${escapeHTML(article.title)}
 
                                     </a>
 
@@ -444,13 +511,13 @@ if (
             <article class="device-main">
 
                 <a
-                    href="pages/article.html?id=${mainDevice.id}"
+                    href="pages/article.html?id=${encodeURIComponent(mainDevice.id)}"
                     class="device-main-image"
                 >
 
                     <img
-                        src="${mainDevice.image}"
-                        alt="${mainDevice.title}"
+                        src="${escapeHTML(safeContentURL(mainDevice.image) || "assets/images/og-image.jpg")}"
+                        alt="${escapeHTML(mainDevice.title)}"
                     >
 
                 </a>
@@ -459,7 +526,7 @@ if (
                 <div class="story-meta">
 
                     <span>
-                        ${mainDevice.categoryName}
+                        ${escapeHTML(mainDevice.categoryName)}
                     </span>
 
                 </div>
@@ -468,10 +535,10 @@ if (
                 <h3>
 
                     <a
-                        href="pages/article.html?id=${mainDevice.id}"
+                        href="pages/article.html?id=${encodeURIComponent(mainDevice.id)}"
                     >
 
-                        ${mainDevice.title}
+                        ${escapeHTML(mainDevice.title)}
 
                     </a>
 
@@ -489,12 +556,12 @@ if (
                         <article class="device-small">
 
                             <a
-                                href="pages/article.html?id=${article.id}"
+                                href="pages/article.html?id=${encodeURIComponent(article.id)}"
                             >
 
                                 <img
-                                    src="${article.image}"
-                                    alt="${article.title}"
+                                    src="${escapeHTML(safeContentURL(article.image) || "assets/images/og-image.jpg")}"
+                                    alt="${escapeHTML(article.title)}"
                                     loading="lazy"
                                 >
 
@@ -504,17 +571,17 @@ if (
                             <div>
 
                                 <span>
-                                    ${article.categoryName}
+                                    ${escapeHTML(article.categoryName)}
                                 </span>
 
 
                                 <h3>
 
                                     <a
-                                        href="pages/article.html?id=${article.id}"
+                                        href="pages/article.html?id=${encodeURIComponent(article.id)}"
                                     >
 
-                                        ${article.title}
+                                        ${escapeHTML(article.title)}
 
                                     </a>
 
@@ -580,17 +647,17 @@ if (
                     <article>
 
                         <span>
-                            ${article.categoryName}
+                            ${escapeHTML(article.categoryName)}
                         </span>
 
 
                         <h3>
 
                             <a
-                                href="pages/article.html?id=${article.id}"
+                                href="pages/article.html?id=${encodeURIComponent(article.id)}"
                             >
 
-                                ${article.title}
+                                ${escapeHTML(article.title)}
 
                             </a>
 
@@ -598,7 +665,7 @@ if (
 
 
                         <a
-                            href="pages/article.html?id=${article.id}"
+                            href="pages/article.html?id=${encodeURIComponent(article.id)}"
                             class="text-link"
                         >
 
@@ -907,34 +974,34 @@ function performSearch() {
                     return `
 
                         <a
-                            href="pages/article.html?id=${article.id}"
+                            href="pages/article.html?id=${encodeURIComponent(article.id)}"
                             class="search-result"
                         >
 
                             <div class="search-result-category">
 
-                                ${article.categoryName}
+                                ${escapeHTML(article.categoryName)}
 
                             </div>
 
 
                             <h3>
 
-                                ${article.title}
+                                ${escapeHTML(article.title)}
 
                             </h3>
 
 
                             <p>
 
-                                ${article.description}
+                                ${escapeHTML(article.description)}
 
                             </p>
 
 
                             <div class="search-result-meta">
 
-                                ${article.date}
+                                ${escapeHTML(article.date)}
 
                             </div>
 

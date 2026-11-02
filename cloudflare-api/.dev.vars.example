@@ -1,0 +1,5 @@
+OPENAI_API_KEY=replace-with-your-openai-api-key
+CLERK_SECRET_KEY=replace-with-your-clerk-secret-key
+RESEND_API_KEY=replace-with-your-resend-api-key
+RESEND_FROM_EMAIL=Mantech Media <no-reply@your-verified-domain>
+TURNSTILE_SECRET_KEY=replace-with-your-turnstile-secret-key

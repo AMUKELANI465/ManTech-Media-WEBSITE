@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.clerk.accounts.dev https://*.clerk.com; script-src 'self' https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za; style-src 'self' 'unsafe-inline'; connect-src 'self' https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za https://*.workers.dev; frame-src https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za; base-uri 'self'; form-action 'self'; object-src 'none';">
+    <meta name="description" content="Private editorial draft tool for Mantech Media.">
+    <title>Editorial Draft Tool — Mantech Media</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32-dark.png" media="(prefers-color-scheme: dark)">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="category-page">
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="../index.html" class="brand">
+                <img src="../assets/icons/lockup-black.png" alt="Mantech Media" class="logo">
+            </a>
+            <nav class="desktop-navigation">
+                <a href="../index.html">Mantech Media</a>
+                <a href="about.html">Editorial standards</a>
+            </nav>
+            <div class="header-actions">
+                <a href="../index.html" class="subscribe-button">Return to site</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="category-hero">
+            <div class="category-hero-inner">
+                <div class="category-hero-number"><span>—</span></div>
+                <div class="category-hero-content">
+                    <span class="category-kicker">EDITORIAL WORKSPACE</span>
+                    <h1>Prepare a sourced draft.</h1>
+                    <p>AI-assisted copy is a starting point for an editor—not a finished or published story.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="article-content editor-tool">
+                <p id="editorStatus" class="editor-status" role="status" aria-live="polite">
+                    Checking editorial access…
+                </p>
+
+                <section id="editorSignIn" class="editor-panel" hidden>
+                    <h2>Sign in</h2>
+                    <p>Only editor accounts explicitly authorised by the site administrator can generate drafts.</p>
+                    <div id="clerkSignIn"></div>
+                </section>
+
+                <section id="editorApplication" class="editor-panel" hidden>
+                    <div class="editor-account">
+                        <div>
+                            <h2>New article draft</h2>
+                            <p>Provide source notes in your own words. Do not paste full copyrighted articles.</p>
+                        </div>
+                        <div id="clerkUserButton" aria-label="Account menu"></div>
+                    </div>
+
+                    <form id="draftForm" class="editor-form">
+                        <label for="draftTopic">Story angle or question</label>
+                        <textarea id="draftTopic" name="topic" rows="3" maxlength="500" required minlength="20" placeholder="What should this story explain, and why does it matter to readers?"></textarea>
+
+                        <label for="draftCategory">Category</label>
+                        <select id="draftCategory" name="category" required>
+                            <option value="news">News</option>
+                            <option value="apple">Apple</option>
+                            <option value="devices">Devices</option>
+                            <option value="business">Business</option>
+                            <option value="south-africa">South Africa</option>
+                        </select>
+
+                        <div class="editor-source-heading">
+                            <div>
+                                <h3>Sources and evidence</h3>
+                                <p>Use HTTPS links and concise notes that support the story’s factual claims.</p>
+                            </div>
+                            <button id="addDraftSource" class="editor-secondary-button" type="button">Add source</button>
+                        </div>
+
+                        <div id="draftSources" class="editor-sources">
+                            <fieldset class="editor-source-entry">
+                                <legend>Source 1</legend>
+                                <label>Source title
+                                    <input class="source-title" type="text" maxlength="160" required>
+                                </label>
+                                <label>HTTPS source URL
+                                    <input class="source-url" type="url" maxlength="2048" pattern="https://.*" placeholder="https://example.com/report" required>
+                                </label>
+                                <label>Evidence notes in your own words
+                                    <textarea class="source-notes" rows="4" maxlength="2500" minlength="80" required placeholder="Summarise the relevant facts, who reported them, and any caveats."></textarea>
+                                </label>
+                                <button class="remove-draft-source" type="button" disabled>Remove source</button>
+                            </fieldset>
+                        </div>
+
+                        <p class="editor-privacy-note">Source notes are sent to OpenAI to create the draft. The API does not save generated drafts; verify every claim against the original sources before publication.</p>
+                        <button id="generateDraft" class="advertising-submit" type="submit">Generate unpublished draft</button>
+                    </form>
+
+                    <section id="draftResult" class="editor-result" hidden>
+                        <h3>Draft article record</h3>
+                        <p>This draft has not been published or saved. Its featured image is intentionally blank; add an appropriately licensed image and credit before using it.</p>
+                        <label for="draftOutput">Copy into the article data only after review</label>
+                        <textarea id="draftOutput" rows="24" readonly spellcheck="false"></textarea>
+                        <button id="copyDraft" class="editor-secondary-button" type="button">Copy draft JSON</button>
+                        <h3>Editorial review</h3>
+                        <ul id="editorialReview"></ul>
+                    </section>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <template id="draftSourceTemplate">
+        <fieldset class="editor-source-entry">
+            <legend></legend>
+            <label>Source title
+                <input class="source-title" type="text" maxlength="160" required>
+            </label>
+            <label>HTTPS source URL
+                <input class="source-url" type="url" maxlength="2048" pattern="https://.*" placeholder="https://example.com/report" required>
+            </label>
+            <label>Evidence notes in your own words
+                <textarea class="source-notes" rows="4" maxlength="2500" minlength="80" required placeholder="Summarise the relevant facts, who reported them, and any caveats."></textarea>
+            </label>
+            <button class="remove-draft-source" type="button">Remove source</button>
+        </fieldset>
+    </template>
+
+    <script src="../js/api-config.js"></script>
+    <script src="../js/editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960" fill="none">
+  <desc>Subtle network connections over Africa and nearby regions on the homepage Earth photograph.</desc>
+  <g stroke="#E8D6B5" stroke-opacity=".7" stroke-width="2">
+    <path d="M428 568Q314 411 183 382"/>
+    <path d="M428 568Q403 399 459 304"/>
+    <path d="M428 568Q524 401 681 365"/>
+    <path d="M428 568Q600 472 774 475"/>
+    <path d="M428 568Q515 612 569 756"/>
+    <path d="M428 568Q362 643 341 735"/>
+    <path d="M183 382Q315 303 459 304"/>
+    <path d="M459 304Q581 283 681 365"/>
+  </g>
+  <g fill="#F4E7D1" stroke="#15191B" stroke-width="4">
+    <circle cx="428" cy="568" r="8"/>
+    <circle cx="183" cy="382" r="6"/>
+    <circle cx="459" cy="304" r="6"/>
+    <circle cx="681" cy="365" r="6"/>
+    <circle cx="774" cy="475" r="6"/>
+    <circle cx="569" cy="756" r="6"/>
+    <circle cx="341" cy="735" r="6"/>
+  </g>
+  <circle cx="428" cy="568" r="18" stroke="#F4E7D1" stroke-opacity=".65"/>
+</svg>
