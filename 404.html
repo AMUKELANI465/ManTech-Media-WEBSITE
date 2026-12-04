@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <meta name="google-adsense-account" content="ca-pub-3879026011895933">
+
+    <!-- Security: this site loads nothing from outside itself
+         (no external fonts/scripts/CDNs), so a strict Content-Security-Policy
+         costs nothing and blocks most injection attacks outright. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; base-uri 'self'; form-action 'self' mailto:; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <meta name="description" content="The page you were looking for could not be found on Mantech Media.">
+    <meta name="robots" content="noindex">
+
+    <title>Page not found — Mantech Media</title>
+
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32-dark.png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16-dark.png" media="(prefers-color-scheme: dark)">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mantech Media">
+    <meta property="og:title" content="Page not found">
+    <meta property="og:description" content="The page you were looking for could not be found on Mantech Media.">
+    <meta property="og:url" content="https://www.mant3chmedia.co.za/404.html">
+    <meta property="og:image" content="https://www.mant3chmedia.co.za/assets/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+
+<body class="category-page">
+
+
+    <!-- ==========================================
+         HEADER
+    =========================================== -->
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <a href="/index.html" class="brand">
+
+                <img
+                    src="/assets/icons/lockup-black.png"
+                    alt="Mantech Media"
+                    class="logo"
+                >
+
+            </a>
+
+
+            <nav class="desktop-navigation" aria-label="Sections">
+                <a href="/category/news/">News</a>
+                <a href="/category/artificial-intelligence/">AI</a>
+                <a href="/category/apple/">Apple</a>
+                <a href="/category/devices/">Devices</a>
+                <a href="/category/business/">Business</a>
+                <a href="/category/south-africa/">South Africa</a>
+                <a href="/category/football/">Football</a>
+                <a href="/pages/studio.html" class="nav-studio-link">Studio</a>
+            </nav>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="icon-button"
+                    id="searchButton"
+                    type="button"
+                    aria-label="Search"
+                >
+
+                    <span class="search-icon"></span>
+
+                </button>
+
+
+                <a
+                    href="/index.html#newsletter"
+                    class="subscribe-button"
+                >
+                    Subscribe
+                </a>
+
+
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    type="button"
+                    aria-controls="mobileNavigation"
+                    aria-expanded="false"
+                >
+
+                    <span class="menu-button-label">Menu</span>
+                    <span class="menu-chevron" aria-hidden="true"></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOBILE NAVIGATION -->
+
+        <div
+            class="mobile-navigation"
+            id="mobileNavigation"
+        >
+
+            <nav aria-label="Sections">
+                <a href="/">Home</a>
+                <a href="/category/news/">News</a>
+                <a href="/category/artificial-intelligence/">Artificial Intelligence</a>
+                <a href="/category/apple/">Apple</a>
+                <a href="/category/devices/">Devices &amp; Technology</a>
+                <a href="/category/business/">Business &amp; Startups</a>
+                <a href="/category/south-africa/">South Africa</a>
+                <a href="/category/football/">Football</a>
+                <span class="mobile-navigation-label">Topics</span>
+                <a href="/category/robotics/" class="mobile-topic-link">Robotics</a>
+                <a href="/category/software-development/" class="mobile-topic-link">Software &amp; Development</a>
+                <a href="/category/ev-mobility/" class="mobile-topic-link">Electric Vehicles &amp; Mobility</a>
+                <a href="/category/african-innovation/" class="mobile-topic-link">African Innovation</a>
+                <a href="/category/science-emerging-tech/" class="mobile-topic-link">Science &amp; Emerging Technology</a>
+            </nav>
+
+
+            <div class="mobile-navigation-footer">
+
+                <a href="/index.html#newsletter">
+                    Mantech Daily
+                </a>
+
+                <a href="/pages/studio.html">
+                    Mantech Studio
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==========================================
+         SEARCH
+    =========================================== -->
+
+    <div
+        class="search-overlay"
+        id="searchOverlay"
+    >
+
+        <div class="search-container">
+
+            <div class="search-top">
+
+                <span>
+                    Search Mantech
+                </span>
+
+                <button
+                    id="closeSearch"
+                    type="button"
+                >
+                    Close
+                </button>
+
+            </div>
+
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search stories, topics and technology..."
+                autocomplete="off"
+            >
+
+
+            <div
+                class="search-results"
+                id="searchResults"
+            >
+
+                <p>
+                    Start typing to search Mantech.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <main>
+        <section class="category-hero">
+            <div class="category-hero-inner">
+                <div class="category-hero-number"><span>—</span></div>
+                <div class="category-hero-content">
+                    <span class="category-kicker">404</span>
+                    <h1>We couldn't find that page.</h1>
+                    <p>It may have moved, or the link may be wrong.</p>
+                </div>
+            </div>
+        </section>
+        <section class="content-section">
+            <div class="article-content">
+<p>Try the <a href="/">Mantech Media homepage</a> or use the search button at the top of the page.</p>
+<p>If you followed a link from our site and expected a story here, please let us know at <a href="mailto:mabasaamu0@gmail.com">mabasaamu0@gmail.com</a> so we can fix it.</p>
+            </div>
+        </section>
+    </main>
+
+
+        <section class="studio">
+            <div class="studio-inner">
+                <p>Have a story worth covering?</p>
+                <a href="/pages/contact.html">Get in touch →</a>
+            </div>
+        </section>
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+
+            <div class="footer-brand">
+
+                <a href="/index.html">
+                    Mantech
+                </a>
+
+                <p>
+                    Technology, business and the future.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+                    <span>Explore</span>
+                    <a href="/">Home</a>
+                    <a href="/category/news/">News</a>
+                    <a href="/category/artificial-intelligence/">Artificial Intelligence</a>
+                    <a href="/category/apple/">Apple</a>
+                    <a href="/category/devices/">Devices &amp; Technology</a>
+                    <a href="/category/business/">Business &amp; Startups</a>
+                    <a href="/category/south-africa/">South Africa</a>
+                    <a href="/category/football/">Football</a>
+                </div>
+
+                <div>
+                    <span>Topics</span>
+                    <a href="/category/robotics/">Robotics</a>
+                    <a href="/category/software-development/">Software &amp; Development</a>
+                    <a href="/category/ev-mobility/">Electric Vehicles &amp; Mobility</a>
+                    <a href="/category/african-innovation/">African Innovation</a>
+                    <a href="/category/science-emerging-tech/">Science &amp; Emerging Technology</a>
+                </div>
+
+                <div>
+                    <span>Mantech</span>
+                    <a href="/pages/about.html">About</a>
+                    <a href="/pages/editorial-policy.html">Editorial Policy</a>
+                    <a href="/pages/corrections.html">Corrections</a>
+                    <a href="/pages/advertising-disclosure.html">Advertising &amp; Disclosure</a>
+                    <a href="/pages/contact.html">Contact</a>
+                    <a href="/pages/privacy.html">Privacy</a>
+                    <a href="/pages/advertise.html">Advertise</a>
+                    <a href="/pages/studio.html">Studio</a>
+                    <a href="/pages/work.html">Our Work</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <span>© 2026 Mantech Media</span>
+            <span>South Africa</span>
+        </div>
+
+    </footer>
+
+
+
+    <script src="/data/articles.js"></script>
+    <script src="/js/main.js"></script>
+
+</body>
+
+</html>

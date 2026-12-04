@@ -1,0 +1,137 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "spar-r127-million-software-write-off",
+    "title": "Spar Writes Off R127m in Software, Including the App Behind Spar2U",
+    "description": "Spar's annual results include R127-million in software write-offs, R83-million of it on its Spar2U shopping app, in a tough year for the group.",
+    "category": "business",
+    "topics": [
+      "south-africa",
+      "software-development"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Spar has written off R127-million in software in its 2026 financial year, including R83-million on the app behind its Spar2U on-demand shopping service, TechCentral reported from the group's annual financial statements for the 52 weeks to 25 September."
+      },
+      {
+        "type": "paragraph",
+        "text": "Spar said the Spar2U app, \"in its current form, no longer supports the group's strategic direction for its e-commerce offering\". The rest of the write-off covered R30.7-million on a GiCom software module that was still being developed and will not be deployed \"due to limited expected utilisation\", and R13.3-million on a reconciliation and settlement engine whose limitations, and a planned move to a replacement, meant its value could no longer be recovered."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "TN1rVXKpqL4",
+        "title": "WATCH: Spar expects 2027 to be a year of rebuilding after a tough year",
+        "publisher": "BusinessDayTV",
+        "url": "https://www.youtube.com/watch?v=TN1rVXKpqL4",
+        "channelUrl": "https://www.youtube.com/@BusinessDayTelevision",
+        "relevance": "Business Day TV interview (4 December 2026) with Spar Group CEO Reeza Isaacs about the annual results that include the software write-offs this story reports.",
+        "attribution": "Video: \"WATCH: Spar expects 2027 to be a year of rebuilding after a tough year\" by BusinessDayTV, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "A tough year"
+      },
+      {
+        "type": "paragraph",
+        "text": "The write-offs came in a difficult set of results. TechCentral reported that group turnover rose 0.9% to R133.4-billion, but operating profit fell 28.5% to R1.26-billion and headline earnings per share fell 44.1% to 369.7c, and Spar declared no dividend. The results also include an R852-million expected credit loss charge. Group IT expenses rose 9.3% to R946.3-million."
+      },
+      {
+        "type": "paragraph",
+        "text": "Business Day TV, interviewing Spar Group CEO Reeza Isaacs, said the results reflected higher credit-loss provisions and legacy-related costs, and that the retailer is starting a three-year turnaround plan aimed at sales growth, better profitability for its independent retailers and lower costs."
+      },
+      {
+        "type": "heading",
+        "text": "Spar2U is not being abandoned"
+      },
+      {
+        "type": "paragraph",
+        "text": "Writing off the app does not mean leaving online shopping. TechCentral reported that Spar is piloting a new version of Spar2U, developed with its independent retailers, which was due to go live in early December, and that the group has a dedicated team and capital committed to it."
+      },
+      {
+        "type": "heading",
+        "text": "Analysis: the cost of rebuilding software"
+      },
+      {
+        "type": "paragraph",
+        "text": "Software write-offs like these are an accounting recognition that money already spent will not produce the value once expected. For retailers, they are a reminder that an app built around one operating model can become a liability when strategy changes, in Spar's case towards a version built with the independent store owners who run most of its shops. The test for the new Spar2U will be whether it can grow without the cost of another rebuild."
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Spar writes off R127-million in software, including its Spar2U app, by Duncan McLeod (December 4, 2026)",
+        "url": "https://techcentral.co.za/spar-writes-off-r127-million-software-spar2u/289070/"
+      },
+      {
+        "type": "source",
+        "text": "Business Day TV (official YouTube channel): Spar expects 2027 to be a year of rebuilding after a tough year (December 4, 2026)",
+        "url": "https://www.youtube.com/watch?v=TN1rVXKpqL4"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/spar-r127-million-software-write-off.jpg",
+      "alt": "A red SPAR sign with the green fir-tree logo above the entrance of a brick supermarket",
+      "creditText": "SPAR store sign, Donald Trung Quoc Don via Wikimedia Commons, CC BY-SA 4.0 (illustrative image of a SPAR store in the Netherlands)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:SPAR_Stuiver_store_sign,_Winschoten_(2020)_01.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "All figures from TechCentral's report of Spar's annual financial statements; Spar's own results announcement was not found linked and was not read, so the editor should check the figures against Spar's published results (investor.spar.co.za) before approval. Turnaround plan description from the Business Day TV video description. 'Independent store owners who run most of its shops' is general background about Spar's guild model and should be confirmed. The final section is labelled analysis.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "WATCH: Spar expects 2027 to be a year of rebuilding after a tough year",
+        "publisher": "BusinessDayTV",
+        "channelUrl": "https://www.youtube.com/@BusinessDayTelevision",
+        "videoId": "TN1rVXKpqL4",
+        "url": "https://www.youtube.com/watch?v=TN1rVXKpqL4",
+        "relevance": "Business Day TV interview (4 December 2026) with Spar Group CEO Reeza Isaacs about the annual results that include the software write-offs this story reports.",
+        "attribution": "Video: \"WATCH: Spar expects 2027 to be a year of rebuilding after a tough year\" by BusinessDayTV, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC0zNxSWbEEivYccTaV_ebdQ",
+        "uploaded": "2026-12-04",
+        "length": "7:38"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Spar results 2026 write off\": BusinessDayTV TN1rVXKpqL4 selected; other results were specials catalogues, an unofficial earnings-call upload ('Insider Trading') and unrelated videos."
+    ],
+    "rejectedCandidates": [
+      "\"Insider Trading\" oSJ45ObAdgE (earnings call): not Spar's own channel; rights unclear. Rejected."
+    ],
+    "concerns": [
+      "The interview covers the results broadly; it may not discuss the software write-offs specifically."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "TechCentral: Spar writes off R127-million in software, including its Spar2U app, by Duncan McLeod (December 4, 2026)",
+      "url": "https://techcentral.co.za/spar-writes-off-r127-million-software-spar2u/289070/"
+    },
+    {
+      "title": "Business Day TV (official YouTube channel): Spar expects 2027 to be a year of rebuilding after a tough year (December 4, 2026)",
+      "url": "https://www.youtube.com/watch?v=TN1rVXKpqL4"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

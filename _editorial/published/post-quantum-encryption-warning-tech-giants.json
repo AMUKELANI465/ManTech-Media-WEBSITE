@@ -1,0 +1,175 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "post-quantum-encryption-warning-tech-giants",
+    "title": "US Agencies and Eight Tech Giants Say It Is Time to Move to Post-Quantum Encryption",
+    "description": "A US government statement says AI-driven discoveries affect some encryption in use today. Amazon, Apple, Google and five others back a faster switch.",
+    "category": "artificial-intelligence",
+    "topics": [
+      "news",
+      "software-development"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Three US government agencies have warned that advances in artificial intelligence have produced discoveries affecting the security of some of the encryption that protects today's internet, and eight of the world's largest technology companies have publicly backed a faster move to new standards."
+      },
+      {
+        "type": "paragraph",
+        "text": "The \"Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities\", released on 2 December by the Office of the National Cyber Director, the National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA), says that \"American SI companies have disclosed discoveries that impact the security of some cryptography currently in use\". SI is the statement's term for what it calls super intelligence, the most advanced AI models."
+      },
+      {
+        "type": "quote",
+        "text": "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.",
+        "attribution": "Joint statement from ONCD, NSA and CISA, 2 December 2026",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      },
+      {
+        "type": "paragraph",
+        "text": "The statement does not name the algorithms affected, describe the discoveries or set a deadline. It calls on industry and government to \"expeditiously upgrade\" digital infrastructure, and points to Executive Order 14412, signed in June, which aims to speed up the US transition to post-quantum cryptography."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "ktxDU1h1Qv8",
+        "title": "Panic Over AI, Quantum Warning | Tech Giants Urge Post-Quantum Encryption Now | WION Pulse",
+        "publisher": "WION",
+        "url": "https://www.youtube.com/watch?v=ktxDU1h1Qv8",
+        "channelUrl": "https://www.youtube.com/@WION",
+        "relevance": "WION news report (3 December 2026) on the US government's 2 December warning and the eight technology companies' joint statement on moving to post-quantum encryption, the subject of this story.",
+        "attribution": "Video: \"Panic Over AI, Quantum Warning | Tech Giants Urge Post-Quantum Encryption Now | WION Pulse\" by WION, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "The companies' statement"
+      },
+      {
+        "type": "paragraph",
+        "text": "On the same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a short joint statement. They said they strongly support the government guidance urging organisations to move to the post-quantum algorithms standardised by the US National Institute of Standards and Technology (NIST) and to \"accelerate the migration as soon as possible\". \"We are working to support organizations and governments in implementing this change across the internet,\" the statement says."
+      },
+      {
+        "type": "paragraph",
+        "text": "Post-quantum cryptography refers to encryption methods designed to resist attacks by future quantum computers, which are expected to be able to break the RSA and elliptic-curve systems that secure most online banking, messaging and software updates today. NIST published its first post-quantum standards in 2024. Until now, the main argument for switching early was the risk that data stolen today could be decrypted later; the new statements add AI-assisted research as a second reason."
+      },
+      {
+        "type": "heading",
+        "text": "Cloudflare brings its deadline forward by two years"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cloudflare, whose network handles a large share of web traffic, published a detailed plan the following day. It said it now aims to be \"fully post-quantum\" by the end of 2027, two years earlier than the 2029 target it had previously planned, moving \"every system that depends on RSA or elliptic curve cryptography\". Its timeline has key internal systems supporting post-quantum cryptography by the end of 2026, post-quantum certificates in the first quarter of 2027, and all products and internal infrastructure converted by the end of 2027. \"AI-accelerated research has given us a second reason, and a reason to move faster,\" the company wrote."
+      },
+      {
+        "type": "heading",
+        "text": "Markets reacted"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fortune reported that Bitcoin, whose security relies on elliptic-curve signatures, fell nearly 15%, from close to US$60,000 to just below US$51,000, after the statements were published. Bitcoin's developers have discussed post-quantum upgrades for years, but changing the network's signature scheme requires broad agreement among its users."
+      },
+      {
+        "type": "heading",
+        "text": "What it means for South African organisations"
+      },
+      {
+        "type": "paragraph",
+        "text": "The statements are aimed at US agencies and companies, but the encryption in question is used worldwide, including by South African banks, mobile networks and government systems. The practical first steps are not new: list where RSA and elliptic-curve cryptography are used, ask suppliers when their products will support the NIST post-quantum standards, and prioritise systems that protect data which must stay confidential for many years. Much of the change will arrive through software and cloud updates from the same companies that signed the statement."
+      },
+      {
+        "type": "source",
+        "text": "CISA: Joint statement on recent advances in cryptographic and cybersecurity capabilities (ONCD, NSA, CISA; December 2, 2026)",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      },
+      {
+        "type": "source",
+        "text": "Joint statement on transition to post-quantum cryptography from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle (published by OpenAI, December 2, 2026)",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+      },
+      {
+        "type": "source",
+        "text": "Cloudflare: Cloudflare will be fully post-quantum in 2027 (December 3, 2026)",
+        "url": "https://blog.cloudflare.com/project-quantum-leap"
+      },
+      {
+        "type": "source",
+        "text": "Fortune: Bitcoin falls after AI encryption warning, by Jeff John Roberts (December 3, 2026)",
+        "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/post-quantum-encryption-warning-tech-giants.jpg",
+      "alt": "Rows of computer servers on metal shelving in a data centre, lit by blue LED strips",
+      "creditText": "Server room, BalticServers.com via Wikimedia Commons, CC BY-SA 3.0 (illustrative image)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Government statement text read on cisa.gov; companies' statement read on openai.com; Cloudflare plan read on its blog (all fetched 4 December 2026). The NSA's separate press release (nsa.gov) returned 403 and was not read; WION's video description says the NSA warned of a 'significant threat' and urged national security systems to accelerate, which is consistent but not used in the text. Bitcoin figures from Fortune (an aggregator said 14% to $52,000; Fortune's figures used and attributed). Background facts not from the sources read and should be checked: NIST's first PQC standards were published in August 2024 (FIPS 203/204/205), and 'harvest now, decrypt later' as the earlier motivation. The phrase 'a large share of web traffic' for Cloudflare is general background. No claims are made about which algorithms the AI discoveries affected, because no source says.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Panic Over AI, Quantum Warning | Tech Giants Urge Post-Quantum Encryption Now | WION Pulse",
+        "publisher": "WION",
+        "channelUrl": "https://www.youtube.com/@WION",
+        "videoId": "ktxDU1h1Qv8",
+        "url": "https://www.youtube.com/watch?v=ktxDU1h1Qv8",
+        "relevance": "WION news report (3 December 2026) on the US government's 2 December warning and the eight technology companies' joint statement on moving to post-quantum encryption, the subject of this story.",
+        "attribution": "Video: \"Panic Over AI, Quantum Warning | Tech Giants Urge Post-Quantum Encryption Now | WION Pulse\" by WION, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
+        "uploaded": "2026-12-03",
+        "length": "6:21"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"NSA post-quantum cryptography warning\": Fox News 8cGDQRjm8xE (official, embeddable) and creator/investing channels.",
+      "YouTube: \"post-quantum cryptography joint statement Google Microsoft Apple\": WION ktxDU1h1Qv8 selected."
+    ],
+    "rejectedCandidates": [
+      "Fox News 8cGDQRjm8xE: official and embeddable; rejected in favour of WION because its headline ('DO NOT IGNORE THIS') is more sensational than the statements themselves.",
+      "Creator and investing channels (Gabriel Torch, The Quantum Bull, SavvyNik, Better Stack, Press For Truth and others): not established news publishers. Rejected."
+    ],
+    "concerns": [
+      "WION's title ('Panic Over AI') is somewhat alarmist; the article itself quotes the government's assessment that there is no immediate, widespread threat."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "CISA: Joint statement on recent advances in cryptographic and cybersecurity capabilities (ONCD, NSA, CISA; December 2, 2026)",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle (published by OpenAI, December 2, 2026)",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+      "title": "Cloudflare: Cloudflare will be fully post-quantum in 2027 (December 3, 2026)",
+      "url": "https://blog.cloudflare.com/project-quantum-leap"
+    },
+    {
+      "title": "Fortune: Bitcoin falls after AI encryption warning, by Jeff John Roberts (December 3, 2026)",
+      "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

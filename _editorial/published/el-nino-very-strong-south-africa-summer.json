@@ -1,0 +1,136 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "el-nino-very-strong-south-africa-summer",
+    "title": "El Niño Is Nearing Its Peak. What a Very Strong Event Could Mean for South Africa",
+    "description": "The WMO warns this El Niño could be among the strongest on record, and the SA Weather Service expects a hotter, drier summer and autumn.",
+    "category": "science-emerging-tech",
+    "topics": [
+      "south-africa",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The El Niño that formed in the Pacific this year is approaching its peak, and forecasters are warning South Africans to prepare for a hotter, drier summer."
+      },
+      {
+        "type": "paragraph",
+        "text": "The World Meteorological Organization (WMO) has warned that the event is expected to intensify further and could become the strongest recorded since modern monitoring began in 1950, SABC News reported on 3 December. WMO Secretary-General Celeste Saulo said temperatures in parts of the Pacific below the surface are more than 8°C above average. \"This enormous reservoir of warm water is what is feeding the strength and duration of this event,\" she said."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "zntDryfm1FQ",
+        "title": "El Nino close to its peak",
+        "publisher": "eNCA",
+        "url": "https://www.youtube.com/watch?v=zntDryfm1FQ",
+        "channelUrl": "https://www.youtube.com/@encanews",
+        "relevance": "eNCA report (2 December 2026) on the South African Weather Service's warning of hotter, drier conditions as El Niño nears its peak.",
+        "attribution": "Video: \"El Nino close to its peak\" by eNCA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What El Niño is"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Niño is a naturally occurring climate pattern in which sea-surface temperatures in the central and eastern tropical Pacific rise above average. It shifts weather around the world, bringing heavier rain to some regions and drought to others. The WMO classifies events as weak, moderate, strong or very strong; it does not use the popular term \"super El Niño\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "In its September update, the WMO said forecasts showed an \"exceptionally high likelihood of nearly 100%\" that El Niño would persist through to February 2027, the first time an update had been so unequivocal, with a peak expected towards the end of 2026 and impacts continuing well into 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "The ocean readings behind that forecast were striking. The Niño 3.4 index, the standard measure of sea-surface temperatures in the central-eastern equatorial Pacific, rose from 1.5°C above normal on average in May–July to about 2.0°C in July, with weekly values between 2.2°C and 2.6°C above average by mid-August, the WMO said. UN Secretary-General António Guterres put it bluntly: \"El Niño is being supersized before our eyes.\""
+      },
+      {
+        "type": "heading",
+        "text": "What it means here"
+      },
+      {
+        "type": "paragraph",
+        "text": "The South African Weather Service warns of hotter conditions and below-average rainfall this summer and autumn, eNCA reported on 2 December. The WMO stresses that the strength of an El Niño alone does not determine how severe its effects will be in any one country, because other drivers, such as conditions in the Indian and Atlantic oceans, also matter."
+      },
+      {
+        "type": "paragraph",
+        "text": "For households and farmers, the practical advice is to follow the Weather Service's seasonal forecasts and local water restrictions, and to plan for heat and dry spells."
+      },
+      {
+        "type": "source",
+        "text": "SABC News: El Niño expected to intensify, raising fears of floods and droughts (December 3, 2026)",
+        "url": "https://www.sabcnews.com/sabcnews/el-nino-expected-to-intensify-raising-fears-of-floods-and-droughts/"
+      },
+      {
+        "type": "source",
+        "text": "World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027 (September 2026)",
+        "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/el-nino-very-strong-south-africa-summer.jpg",
+      "alt": "Exposed sand and tree stumps on the bed of a nearly empty Theewaterskloof Dam",
+      "creditText": "Theewaterskloof Dam near Cape Town in March 2018, Zaian via Wikimedia Commons, CC BY-SA 4.0 (archive photo)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Theewaterskloof_sandscape_2018-03-11.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "The December WMO warning and Saulo quote come from SABC News (3 December); WMO's own December text was not found on wmo.int (the latest release found there is from September), so the 'strongest since 1950' line is attributed to SABC's report. September update facts read on wmo.int. SA Weather Service outlook from eNCA's video description (2 December): confirm on weathersa.co.za before approval. The photo shows the 2018 Western Cape drought, used as an archive image of a dry dam; it does not imply El Niño caused that drought.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "El Nino close to its peak",
+        "publisher": "eNCA",
+        "channelUrl": "https://www.youtube.com/@encanews",
+        "videoId": "zntDryfm1FQ",
+        "url": "https://www.youtube.com/watch?v=zntDryfm1FQ",
+        "relevance": "eNCA report (2 December 2026) on the South African Weather Service's warning of hotter, drier conditions as El Niño nears its peak.",
+        "attribution": "Video: \"El Nino close to its peak\" by eNCA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCI3RT5PGmdi1KVp9FG_CneA",
+        "uploaded": "2026-12-02",
+        "length": "1:12"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"El Nino South Africa weather service 2026\", \"SABC El Nino drought floods\": eNCA zntDryfm1FQ (2 days old) selected; several SABC News clips 3 weeks to 3 months old."
+    ],
+    "rejectedCandidates": [
+      "SABC News u7AX44ju_t4 (farmers urged to manage grazing, 3 weeks old): official; possible alternative.",
+      "Weather Focus Africa, Dj's Biltong, 00DEZZ: not established publishers. Rejected."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "SABC News: El Niño expected to intensify, raising fears of floods and droughts (December 3, 2026)",
+      "url": "https://www.sabcnews.com/sabcnews/el-nino-expected-to-intensify-raising-fears-of-floods-and-droughts/"
+    },
+    {
+      "title": "World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027 (September 2026)",
+      "url": "https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

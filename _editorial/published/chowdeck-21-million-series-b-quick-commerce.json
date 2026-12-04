@@ -1,0 +1,161 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "chowdeck-21-million-series-b-quick-commerce",
+    "title": "Nigeria's Chowdeck Raises $21 Million to Take Quick Commerce Further Across Africa",
+    "description": "The delivery start-up's Series B will fund dark stores, new cities and financial services for vendors and riders as competition in Nigeria grows.",
+    "category": "african-innovation",
+    "topics": [
+      "business",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Chowdeck, the Nigerian delivery platform that started with food and has moved into groceries and pharmacy orders, has raised $21 million in a Series B round announced on 1 December."
+      },
+      {
+        "type": "paragraph",
+        "text": "The round was co-led by Novastar Ventures and Norrsken22, with TLcom, Endeavor Catalyst, GFR Fund, Unpopular Ventures, AAIC, Monex Ventures and Resilience17 also investing, according to the company's announcement as reported by Techeconomy and The Condia. It follows a $2.5 million seed round in April 2024 and a $9 million Series A in 2025."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "hUFP5cvkCNc",
+        "title": "Chowdeck Raises $9 Million for Pan-African Expansion  - Femi Aluko",
+        "publisher": "Arise News",
+        "url": "https://www.youtube.com/watch?v=hUFP5cvkCNc",
+        "channelUrl": "https://www.youtube.com/@AriseNewsChannel",
+        "relevance": "Arise News interview with Chowdeck chief executive Femi Aluko about the company's previous funding round and its plan to expand across Africa, the strategy this Series B continues.",
+        "attribution": "Video: \"Chowdeck Raises $9 Million for Pan-African Expansion  - Femi Aluko\" by Arise News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What the money is for"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Chowstore: scaling its quick-commerce arm, which holds groceries and essentials in dark stores close to customers to cut delivery times.",
+          "New cities: expanding beyond its current footprint of 20 cities in Nigeria and Ghana.",
+          "Financial services for vendors and riders, the merchants and delivery partners on its network. The company has not said what products it will offer.",
+          "Operations: strengthening its infrastructure so service keeps pace with growth."
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "Getting to 3.5 million users and over 100,000 daily orders didn't happen by accident. It took five years of obsessing over delivery times, building trust with local restaurants, and solving hard logistics problems city by city.",
+        "attribution": "Femi Aluko, CEO and co-founder of Chowdeck, in the company's announcement",
+        "url": "https://techeconomy.ng/chowdeck-raises-21-million-series-b-funding"
+      },
+      {
+        "type": "heading",
+        "text": "Growth, with a caveat"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chowdeck says it serves 3.5 million users. On 13 November it crossed 100,000 deliveries in a single day for the first time, and its Black Friday push produced more than 300,000 deliveries over three days, The Condia reported. The company says it reached 10,000 daily orders on less than $6 million of funding and passed 100,000 a day on $15 million raised in total."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Condia also noted an important caveat: those records came during promotional campaigns with discounts and vouchers, and how much the incentives contributed to the surge is unclear. Promotions are a normal way to build habits in delivery markets, but sustained order volumes after the discounts end will be the better test."
+      },
+      {
+        "type": "heading",
+        "text": "A crowded market"
+      },
+      {
+        "type": "paragraph",
+        "text": "Competition in Nigerian quick commerce is intensifying. Swoop, which launched in Nigeria this year, has raised $7.5 million to build what it calls a super app, and Glovo remains an established rival in food and grocery delivery, The Condia reported. Chowdeck's move into financial services fits a familiar pattern for African platforms: once a company handles merchants' sales and riders' earnings every day, lending and payments become natural next products, and a source of revenue beyond delivery fees."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters beyond Nigeria"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chowdeck began in Nigeria in 2021 and launched in Ghana in May 2025. Its investors are betting on Africa's fast-growing cities, where density makes quick delivery viable. For South African readers, the comparison is with local players such as Mr D, Checkers Sixty60 and Uber Eats: the same economics of riders, dark stores and promotions apply, but Chowdeck is building them in markets with very different infrastructure."
+      },
+      {
+        "type": "source",
+        "text": "The Condia: Chowdeck raises $21 million Series B to expand across Africa (December 1, 2026)",
+        "url": "https://thecondia.com/chowdeck-raises-21m-series-b/"
+      },
+      {
+        "type": "source",
+        "text": "Techeconomy: Chowdeck raises $21 million Series B funding, company announcement (December 1, 2026)",
+        "url": "https://techeconomy.ng/chowdeck-raises-21-million-series-b-funding"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/chowdeck-21-million-series-b-quick-commerce.jpg",
+      "alt": "Aerial view of Lagos, with the Third Mainland Bridge crossing the lagoon beside the Adekunle waterfront",
+      "creditText": "Aerial view of Adekunle sea front and the Third Mainland Bridge, Lagos, Johnbrainyvisuals via Wikimedia Commons, CC BY-SA 4.0 (illustrative image)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Adekunle_sea_front_Third_mainland_bridge,_Lagos,_Nigeria_01.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Round size, investors, uses of funds, user and order figures and the CEO quote from the company's announcement as published by Techeconomy and reported independently by The Condia (both 1 December 2026, read 4 December). Seed and Series A amounts: The Condia (seed, April 2024) and Chowdeck's own Series A video ($9M, August 2025). The promotional caveat and competitors are The Condia's reporting, attributed. Investor list: some search results also named DoorDash, which neither source read lists; it is omitted. The South African comparison names well-known local services as context only; no claim about their size is made. Image replaced 4 December 2026: the earlier Lagos street photo was colour-tinted and showed identifiable bystanders. Now a Commons aerial of Lagos, CC BY-SA 4.0, author Johnbrainyvisuals; illustrative, not Chowdeck.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Chowdeck Raises $9 Million for Pan-African Expansion  - Femi Aluko",
+        "publisher": "Arise News",
+        "channelUrl": "https://www.youtube.com/@AriseNewsChannel",
+        "videoId": "hUFP5cvkCNc",
+        "url": "https://www.youtube.com/watch?v=hUFP5cvkCNc",
+        "relevance": "Arise News interview with Chowdeck chief executive Femi Aluko about the company's previous funding round and its plan to expand across Africa, the strategy this Series B continues.",
+        "attribution": "Video: \"Chowdeck Raises $9 Million for Pan-African Expansion  - Femi Aluko\" by Arise News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCyEJX-kSj0kOOCS7Qlq2G7g",
+        "uploaded": "2025-08-14",
+        "length": "10:08"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube (4 Dec 2026): \"Chowdeck Series B\", \"Chowdeck 21 million\", \"Chowdeck Novastar Norrsken22\", \"Chowdeck raises\": no broadcaster coverage of the Series B yet.",
+      "YouTube (4 Dec 2026): \"Chowdeck Femi Aluko funding\", \"Chowdeck Arise News\", \"Chowdeck Channels Television\", \"Chowdeck CNBC Africa\", \"Chowdeck TechCabal\"."
+    ],
+    "rejectedCandidates": [
+      "Chowdeck Logistics Pt_Y62wHq_Y (the company's own Series A announcement): official but promotional; replaced by independent broadcaster coverage.",
+      "Channels Television hwBG4FfZXEY (\"Chowdeck's $9M Raise: Why More Startup Funding Isn't Stopping the Failures\", 22:08): verified embeddable; a panel discussion of the same round. Good alternative.",
+      "Channels Television t-aR5DkjUs4 (CEO on rider earnings): relevant to the rider services angle but not the funding.",
+      "ZEPH heapv5bzfoA, Kobo to Billions C4iPixhJnp4, Big Tech This Week er4_JCK4wBk: creator or podcast channels, not established publishers. Rejected.",
+      "Bibbyy Nze, Caesar AI Pro, Oche Danny: not about the funding. Rejected."
+    ],
+    "concerns": [
+      "The interview covers the August 2025 $9 million round, not the Series B: it gives context (the CEO on funding and expansion) rather than reporting this round. No broadcaster video of the Series B existed on 4 December 2026."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "The Condia: Chowdeck raises $21 million Series B to expand across Africa (December 1, 2026)",
+      "url": "https://thecondia.com/chowdeck-raises-21m-series-b/"
+    },
+    {
+      "title": "Techeconomy: Chowdeck raises $21 million Series B funding, company announcement (December 1, 2026)",
+      "url": "https://techeconomy.ng/chowdeck-raises-21-million-series-b-funding"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

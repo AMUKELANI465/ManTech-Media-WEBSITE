@@ -1,20 +1,49 @@
 import { z } from "zod";
 
+// Keep in sync with data/categories.js in the website (test/schemas.test.js checks).
 const categories = /** @type {const} */ ([
     "news",
+    "artificial-intelligence",
     "apple",
     "devices",
     "business",
-    "south-africa"
+    "south-africa",
+    "football",
+    "premier-league",
+    "champions-league",
+    "african-football",
+    "south-african-football",
+    "international-football",
+    "transfers",
+    "football-analysis",
+    "robotics",
+    "software-development",
+    "ev-mobility",
+    "african-innovation",
+    "science-emerging-tech"
 ]);
 
-const categoryNames = {
-    news: "News",
-    apple: "Apple",
-    devices: "Devices",
-    business: "Business",
-    "south-africa": "South Africa"
-};
+export const categoryNames = /** @type {Record<string, string>} */ ({
+    "news": "News",
+    "artificial-intelligence": "AI",
+    "apple": "Apple",
+    "devices": "Devices",
+    "business": "Business",
+    "south-africa": "South Africa",
+    "football": "Football",
+    "premier-league": "Premier League",
+    "champions-league": "Champions League",
+    "african-football": "African Football",
+    "south-african-football": "South African Football",
+    "international-football": "International Football",
+    "transfers": "Transfers",
+    "football-analysis": "Football Analysis",
+    "robotics": "Robotics",
+    "software-development": "Software & Development",
+    "ev-mobility": "EVs & Mobility",
+    "african-innovation": "African Innovation",
+    "science-emerging-tech": "Science & Emerging Tech"
+});
 
 const sourceSchema = z.object({
     title: z.string().trim().min(3).max(160),
@@ -77,7 +106,7 @@ const generatedBlockSchema = z.object({
 export const generatedDraftSchema = z.object({
     title: z.string().trim().min(10).max(120),
     description: z.string().trim().min(50).max(160),
-    blocks: z.array(generatedBlockSchema).min(6).max(7),
+    blocks: z.array(generatedBlockSchema).min(5).max(20),
     editorialChecks: z.array(z.string().trim().min(5).max(240)).min(1).max(8)
 }).strict();
 
@@ -94,8 +123,8 @@ export function buildDraftRecord(output, input, publishedOn) {
         return block.type === "heading";
     }).length;
 
-    if (paragraphCount !== 5 || headingCount < 1 || headingCount > 2) {
-        throw new Error("Generated story must contain five paragraphs and one or two headings.");
+    if (paragraphCount < 4 || paragraphCount > 14 || headingCount < 1 || headingCount > 5) {
+        throw new Error("Generated story must contain 4-14 paragraphs and 1-5 headings.");
     }
 
     const bodyWordCount = output.blocks

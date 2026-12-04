@@ -1,0 +1,158 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "sarb-payments-vision-update-scorecard",
+    "title": "The Reserve Bank's Payments Reform Is Half Done, and It Says That Is Not Enough",
+    "description": "The Reserve Bank's Vision 2025 scorecard shows 53 of 106 payments actions complete. What comes next for faster, cheaper digital payments.",
+    "category": "business",
+    "topics": [
+      "south-africa",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "South Africa's payments system has changed a great deal since 2018, but the Reserve Bank says it has not changed fast enough. In an update to its national payments strategy published on 26 November, the South African Reserve Bank (SARB) scores its own progress against Vision 2025, the reform plan it set out in 2018."
+      },
+      {
+        "type": "paragraph",
+        "text": "The scorecard records 53 of the plan's 106 actions as completed, 44 as in progress, two on hold and seven cancelled. The SARB is candid about what that means: completing an action \"indicates implementation progress, rather than confirming\" that the intended policy outcomes have been achieved."
+      },
+      {
+        "type": "quote",
+        "text": "Given the rapid changes in payments, South Africa's pace of change has not been sufficient.",
+        "attribution": "South African Reserve Bank, National Payment System Framework and Strategy: Vision Update",
+        "url": "https://www.resbank.co.za/content/dam/sarb/publications/other-publications/2026/nps-vision/nps-vision-update.pdf"
+      },
+      {
+        "type": "heading",
+        "text": "Financial inclusion lags"
+      },
+      {
+        "type": "paragraph",
+        "text": "The weakest area is the one that matters most to people without easy access to banking. \"Financial inclusion remains the least advanced goal and requires targeted intervention,\" the update says, pointing to consumer financial education, coordination on conduct risk and alignment with the SARB's modernisation programme."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "vxARlmfdxOw",
+        "title": "Introducing the Payments Ecosystem Modernisation (PEM) Programme",
+        "publisher": "SAReserveBank",
+        "url": "https://www.youtube.com/watch?v=vxARlmfdxOw",
+        "channelUrl": "https://www.youtube.com/@SAReserveBank",
+        "relevance": "The Reserve Bank's own introduction to its Payments Ecosystem Modernisation programme, which the November 2026 vision update makes the priority for the next three years.",
+        "attribution": "Video: \"Introducing the Payments Ecosystem Modernisation (PEM) Programme\" by SAReserveBank, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What comes next"
+      },
+      {
+        "type": "paragraph",
+        "text": "The SARB describes the document as \"an update to the existing framework, rather than a replacement vision\". Its centrepiece for the next three years is the Payments Ecosystem Modernisation (PEM) programme, built around five pillars: faster payments adoption, competition, modern infrastructure, trust and security, and regional integration."
+      },
+      {
+        "type": "paragraph",
+        "text": "Opening the system to non-banks is a big part of that. TechCentral reported that the SARB says non-bank access will directly support greater competition and innovation, and that the renewed National Payment System Act, released in draft for comment on 1 September, still awaits final passage. The update also repeats the SARB's view that a retail central-bank digital currency is not a pressing need."
+      },
+      {
+        "type": "heading",
+        "text": "AI agents that pay"
+      },
+      {
+        "type": "paragraph",
+        "text": "The update looks further ahead, too. Among the trends it monitors is the rise of AI agents and smart wallets that could make payments on a person's behalf. It asks who could act as a wallet provider, and what consumer-protection standards they would have to meet, noting: \"No such framework currently exists in South Africa.\""
+      },
+      {
+        "type": "paragraph",
+        "text": "For consumers, the practical promise of the reforms is simple, affordable, secure and faster payments. The scorecard is a reminder that roughly half of the 2018 plan is still unfinished, and that the next three years will be judged, in the Governor's words as reported by TechCentral, \"by outcomes, not activity\"."
+      },
+      {
+        "type": "source",
+        "text": "South African Reserve Bank: National Payment System Framework and Strategy, Vision Update (November 26, 2026)",
+        "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/other-publications/2026/nps-vision-update"
+      },
+      {
+        "type": "source",
+        "text": "South African Reserve Bank: Vision Update document (PDF)",
+        "url": "https://www.resbank.co.za/content/dam/sarb/publications/other-publications/2026/nps-vision/nps-vision-update.pdf"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: South Africa's payments reforms, what's done and what isn't, by Fanie van Rooyen (December 4, 2026)",
+        "url": "https://techcentral.co.za/south-africa-payments-reforms-reserve-bank-vision-2025/289115/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/sarb-payments-vision-update-scorecard.jpg",
+      "alt": "A card payment terminal showing a contactless payment symbol and the instruction to insert, swipe or try another card",
+      "creditText": "Ingenico iPP350 payment terminal, Daylon124 via Wikimedia Commons, CC0 (illustrative image, photographed in the UK)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Ingenico_iPP350_payment_terminal.jpg",
+      "rights": "public-domain"
+    },
+    "researchNotes": "Scorecard figures (53/106, 44, 2, 7), the 'implementation progress' caveat, 'pace of change has not been sufficient', 'financial inclusion remains the least advanced goal', 'three pressing needs' context and the AI wallet passage ('No such framework currently exists in South Africa') were read in the SARB's PDF (44 pages, text extracted 4 December 2026). Page title/date and 'update ... rather than a replacement vision' and the five PEM pillars from the SARB web page. Non-bank access, the NPS Bill status, the CBDC view and the Governor's 'outcomes, not activity' from TechCentral, attributed. Image rights: CC0 is recorded as public-domain.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Introducing the Payments Ecosystem Modernisation (PEM) Programme",
+        "publisher": "SAReserveBank",
+        "channelUrl": "https://www.youtube.com/@SAReserveBank",
+        "videoId": "vxARlmfdxOw",
+        "url": "https://www.youtube.com/watch?v=vxARlmfdxOw",
+        "relevance": "The Reserve Bank's own introduction to its Payments Ecosystem Modernisation programme, which the November 2026 vision update makes the priority for the next three years.",
+        "attribution": "Video: \"Introducing the Payments Ecosystem Modernisation (PEM) Programme\" by SAReserveBank, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC9CwbgbcJT1HQoOq_EeYCQQ",
+        "uploaded": "2025-08-15",
+        "length": "2:52"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Reserve Bank payments vision update 2026\": no results.",
+      "YouTube: \"SARB national payment system vision\", \"payments ecosystem modernisation South Africa\": SARB official videos and SABC News s-MudJ-gc80 found; SARB vxARlmfdxOw selected."
+    ],
+    "rejectedCandidates": [
+      "SABC News s-MudJ-gc80 (SARB seeks to expand digital payments access, one month old): official; possible alternative.",
+      "Stitch Money and Arise News: company channel and less directly related coverage."
+    ],
+    "concerns": [
+      "The video (August 2025) introduces PEM; it predates the vision update itself."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "South African Reserve Bank: National Payment System Framework and Strategy, Vision Update (November 26, 2026)",
+      "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/other-publications/2026/nps-vision-update"
+    },
+    {
+      "title": "South African Reserve Bank: Vision Update document (PDF)",
+      "url": "https://www.resbank.co.za/content/dam/sarb/publications/other-publications/2026/nps-vision/nps-vision-update.pdf"
+    },
+    {
+      "title": "TechCentral: South Africa's payments reforms, what's done and what isn't, by Fanie van Rooyen (December 4, 2026)",
+      "url": "https://techcentral.co.za/south-africa-payments-reforms-reserve-bank-vision-2025/289115/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

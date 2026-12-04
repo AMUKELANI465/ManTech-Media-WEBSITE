@@ -1,0 +1,159 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "meta-smart-glasses-south-africa-privacy",
+    "title": "Meta's Smart Glasses Are Now on Sale in South Africa. The Privacy Questions Came Too",
+    "description": "Ray-Ban and Oakley Meta glasses officially launched locally from R8,399, as regulators abroad move to restrict where camera glasses can be worn.",
+    "category": "devices",
+    "topics": [
+      "south-africa",
+      "artificial-intelligence"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Meta's camera-equipped smart glasses went on sale officially in South Africa on Thursday 26 November. Until now they were available here only as parallel imports."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Oakley Meta HSTN: from R8,399",
+          "Ray-Ban Meta (Gen 3): from R8,599",
+          "Ray-Ban Meta Optics (Gen 2): from R8,999",
+          "Oakley Meta Vanguard: from R10,599"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These are the companies' \"suggested entry pricing\", reported by TechCentral. The glasses are sold at selected EssilorLuxottica optical retail partners, an Oakley store and online. Meta's Muse personal AI agent is not part of the local launch; in September the companies said it would be available in the US only."
+      },
+      {
+        "type": "paragraph",
+        "text": "Local prices are roughly in line with the US, TechCentral calculated: Meta sells the Gen 3 there from US$449 before sales tax, about R9,100 once South Africa's 15% VAT is added. Until now, parallel-imported pairs cost about R10,745, with warranty support through the retailer rather than Meta."
+      },
+      {
+        "type": "heading",
+        "text": "Where South African law stands"
+      },
+      {
+        "type": "paragraph",
+        "text": "Meta demonstrated the glasses to the Information Regulator in September. The regulator told TechCentral that the Protection of Personal Information Act (Popia) could apply to footage in which people are identifiable, but that there is \"no single law that would regulate such a product\", and that its contact with Meta \"should not be seen as an endorsement\". Popia also excludes processing \"in the course of a purely personal or household activity\", which could cover much everyday use."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "P2jlRzBfzq8",
+        "title": "How next-generation smart glasses are invading your privacy | DW News",
+        "publisher": "DW News",
+        "url": "https://www.youtube.com/watch?v=P2jlRzBfzq8",
+        "channelUrl": "https://www.youtube.com/@dwnews",
+        "relevance": "DW News explainer (June 2026) on the privacy concerns about camera-equipped smart glasses that this story's second half covers.",
+        "attribution": "Video: \"How next-generation smart glasses are invading your privacy | DW News\" by DW News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "The pushback abroad"
+      },
+      {
+        "type": "paragraph",
+        "text": "The local launch arrives as institutions elsewhere move to limit camera glasses, Reuters reported:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Netherlands: a consumer and digital rights group asked a court on 26 November to stop sales of Meta's smart glasses.",
+          "Norway: the government plans to propose a temporary ban on AI glasses in places where the public gathers; Oslo banned them in schools in August.",
+          "Courts: courts in England and Wales prohibit Meta smart glasses, and New York's court system banned smart glasses from its facilities from 20 July.",
+          "Australia: the federal government is considering barring camera glasses from government workplaces.",
+          "France: Paris prosecutors opened a criminal probe in September after harassment complaints linked to covert filming.",
+          "Kenya: the Office of the Data Protection Commissioner opened an investigation in March after reports that workers at a Meta subcontractor in Nairobi had reviewed intimate footage captured by the glasses."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If you buy a pair"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask before filming people, particularly in workplaces, schools, clinics and courts, and check whether a venue has its own rules. Footage of identifiable people that you share beyond personal use may fall under Popia, according to the regulator's comments."
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Ray-Ban and Oakley Meta glasses go on sale in South Africa, by Fanie van Rooyen (November 25, 2026)",
+        "url": "https://techcentral.co.za/meta-ray-ban-oakley-glasses-south-africa-price/288693/"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral / Reuters: The world is getting nervous about smart glasses (November 27, 2026)",
+        "url": "https://techcentral.co.za/world-nervous-smart-glasses/288775/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/meta-smart-glasses-south-africa-privacy.jpg",
+      "alt": "A pair of black Ray-Ban Meta smart glasses in front of their brown leather charging case",
+      "creditText": "Ray-Ban Meta Gen 1 smart glasses, CCadio via Wikimedia Commons, CC BY 4.0 (earlier model, illustrative)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Prices, date, retail and Muse from TechCentral's launch report, which cites a Meta spokesman and the companies' announcement; Bizcommunity and Tech Times also reported the launch (search results). Regulator quotes from TechCentral. International actions from Reuters (via TechCentral), attributed. The last paragraph's Popia point paraphrases the regulator's comment; the editor may prefer to cut it. The image shows a Gen 1 pair, not a model on sale locally.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "How next-generation smart glasses are invading your privacy | DW News",
+        "publisher": "DW News",
+        "channelUrl": "https://www.youtube.com/@dwnews",
+        "videoId": "P2jlRzBfzq8",
+        "url": "https://www.youtube.com/watch?v=P2jlRzBfzq8",
+        "relevance": "DW News explainer (June 2026) on the privacy concerns about camera-equipped smart glasses that this story's second half covers.",
+        "attribution": "Video: \"How next-generation smart glasses are invading your privacy | DW News\" by DW News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
+        "uploaded": "2026-06-22",
+        "length": "14:37"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Ray-Ban Meta glasses South Africa\": only reviewer and creator channels, no broadcaster coverage of the local launch.",
+      "YouTube: \"smart glasses privacy 2026\": DW News, NBC News, CBS 8, CNN and Behind the News."
+    ],
+    "rejectedCandidates": [
+      "TechBytes, Nicoleen De Abreu and other reviewer channels: not news publishers. Rejected.",
+      "NBC News S6pYBEYRRaE: official but over a year old."
+    ],
+    "concerns": [
+      "The video covers privacy concerns generally, not the South African launch. 14:37 long."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "TechCentral: Ray-Ban and Oakley Meta glasses go on sale in South Africa, by Fanie van Rooyen (November 25, 2026)",
+      "url": "https://techcentral.co.za/meta-ray-ban-oakley-glasses-south-africa-price/288693/"
+    },
+    {
+      "title": "TechCentral / Reuters: The world is getting nervous about smart glasses (November 27, 2026)",
+      "url": "https://techcentral.co.za/world-nervous-smart-glasses/288775/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

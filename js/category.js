@@ -80,6 +80,19 @@ const categories = Object.assign(Object.create(null), {
 // FIND CATEGORY
 // ==========================================
 
+// Known categories with published stories have a pre-rendered page at
+// /category/<slug>/ (scripts/build-site.js). Forward old ?category= links.
+if (
+    typeof getCategory === "function" &&
+    typeof articleInCategory === "function" &&
+    getCategory(categoryName) &&
+    articles.some(function (article) {
+        return articleInCategory(article, categoryName);
+    })
+) {
+    window.location.replace(`/category/${encodeURIComponent(categoryName)}/`);
+}
+
 const selectedCategory =
     Object.prototype.hasOwnProperty.call(categories, categoryName)
         ? categories[categoryName]
@@ -100,7 +113,7 @@ if (!selectedCategory) {
 
     categoryStories.innerHTML = `
 
-        <div class="empty-category">
+        <div class="category-empty">
 
             <p>
                 Try choosing another category.
@@ -151,7 +164,7 @@ if (!selectedCategory) {
 
     const canonicalURL =
         new URL(
-            `/pages/category.html?category=${encodeURIComponent(categoryName)}`,
+            `/category/${encodeURIComponent(categoryName)}/`,
             "https://www.mant3chmedia.co.za"
         ).href;
 
@@ -228,9 +241,16 @@ if (!selectedCategory) {
 
     if (filteredArticles.length === 0) {
 
+        const emptyRobots =
+            document.createElement("meta");
+
+        emptyRobots.name = "robots";
+        emptyRobots.content = "noindex,follow";
+        document.head.appendChild(emptyRobots);
+
         categoryStories.innerHTML = `
 
-            <div class="empty-category">
+            <div class="category-empty">
 
                 <h2>
                     No stories yet.
@@ -265,7 +285,7 @@ if (!selectedCategory) {
 
                             <img
                                 src="${escapeHTML(safeContentURL(article.image) || "../assets/images/og-image.jpg")}"
-                                alt="${escapeHTML(article.title)}"
+                                alt="${escapeHTML(article.imageAlt || article.title)}"
                                 loading="lazy"
                             >
 

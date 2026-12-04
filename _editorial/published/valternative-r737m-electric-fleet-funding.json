@@ -1,0 +1,142 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "valternative-r737m-electric-fleet-funding",
+    "title": "The Company Behind Uber's Electric Cars Raises R737 Million to Grow Its Fleet",
+    "description": "Valternative, which supplies Uber Go Electric's cars, plans 3,000 electric cars and 3,000 e-bikes on South African roads by the end of 2027.",
+    "category": "ev-mobility",
+    "topics": [
+      "south-africa",
+      "business",
+      "african-innovation"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Valternative, the South African company that supplies the electric cars for Uber's low-cost electric ride category, has raised R737 million to expand its fleet and build a national charging network."
+      },
+      {
+        "type": "paragraph",
+        "text": "The round combines equity with a growth capital facility. It was led by Standard Bank, Convergence Partners Energy Finance and a group of South African family offices, the company said in a statement this week. It did not say how much of the money is debt, TechCentral noted."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "7X37vv6OgQs",
+        "title": "Uber launches electric offering in South Africa, showcases Moto product",
+        "publisher": "Engineering News",
+        "url": "https://www.youtube.com/watch?v=7X37vv6OgQs",
+        "channelUrl": "https://www.youtube.com/@CreamerMedia",
+        "relevance": "Engineering News coverage of the November 2025 Johannesburg launch of Uber Go Electric, the service that uses Valternative's cars.",
+        "attribution": "Video: \"Uber launches electric offering in South Africa, showcases Moto product\" by Engineering News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "From one parking bay to three cities"
+      },
+      {
+        "type": "paragraph",
+        "text": "Founded in 2022, Valternative started operating in 2023 from a borrowed parking bay in Cape Town. It now runs about 375 electric cars and about 1,200 electric two-wheelers, with more than 200 battery-swap stations and 40 DC fast chargers across Johannesburg, Cape Town and Durban. Another 1,100 cars are on their way. Its target is 3,000 electric cars and 3,000 electric bikes on the road by the end of 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its cars, the Henrey EV4 made by China's Beijing Henrey Automobile Technology, power Uber Go Electric, which launched in Johannesburg in November 2025. The money will also take Valternative beyond ride-hailing into commercial fleets and delivery, Bloomberg reported via BusinessTech; customers and partners include Spar and Woolworths, and Pepkor's logistics unit is piloting its electric light commercial vehicles."
+      },
+      {
+        "type": "quote",
+        "text": "Having Standard Bank, the biggest bank in Africa by assets, as a shareholder and funder, alongside Convergence Partners Energy Finance, means we can scale much faster.",
+        "attribution": "Mahomed Jeewa, founder and CEO of Valternative, in the company's statement, as reported by TechCentral",
+        "url": "https://techcentral.co.za/valternative-uber-electric-cars-r737-million-funding/289029/"
+      },
+      {
+        "type": "heading",
+        "text": "The hard part"
+      },
+      {
+        "type": "paragraph",
+        "text": "Electric cars remain rare in South Africa, where imported EVs face a 25% customs duty, against 18% for petrol and diesel vehicles. Drivers interviewed by Bloomberg in July complained about time lost waiting at chargers, and some said rental and charging costs cut their earnings. Uber's rollout has also been slower than promised: it started with 70 cars and promised 350 by the end of January, but had a little over 120 by the end of March, TechCentral reported."
+      },
+      {
+        "type": "paragraph",
+        "text": "Competition is arriving too. Bolt extended its electric category to Johannesburg in October, using BYD Dolphin Surf cars that the South African Meter Taxi and E-Hailing Association will own and manage."
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: The company behind Uber's electric cars raises R737-million (December 3, 2026)",
+        "url": "https://techcentral.co.za/valternative-uber-electric-cars-r737-million-funding/289029/"
+      },
+      {
+        "type": "source",
+        "text": "BusinessTech / Bloomberg: Huge boost for Uber in South Africa (December 3, 2026)",
+        "url": "https://businesstech.co.za/news/motoring/887436/huge-boost-for-uber-in-south-africa/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/valternative-r737m-electric-fleet-funding.jpg",
+      "alt": "An electric car charging point in a parking bay in Johannesburg",
+      "creditText": "Electric car charger in Johannesburg, TapticInfo via Wikimedia Commons, CC BY-SA 4.0 (illustrative image, not Valternative equipment)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Electric_Wireless_car_charger_in_South_Africa.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Two independent reports (TechCentral; BusinessTech carrying Bloomberg) agree on the amount, investors, fleet numbers and targets. The statement's day differs (BusinessTech: Wednesday; TechCentral: Thursday), so the text says 'this week'. Uber rollout numbers and Bolt detail from TechCentral; import duty and driver complaints from Bloomberg via BusinessTech. The company's own statement was not read directly.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Uber launches electric offering in South Africa, showcases Moto product",
+        "publisher": "Engineering News",
+        "channelUrl": "https://www.youtube.com/@CreamerMedia",
+        "videoId": "7X37vv6OgQs",
+        "url": "https://www.youtube.com/watch?v=7X37vv6OgQs",
+        "relevance": "Engineering News coverage of the November 2025 Johannesburg launch of Uber Go Electric, the service that uses Valternative's cars.",
+        "attribution": "Video: \"Uber launches electric offering in South Africa, showcases Moto product\" by Engineering News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCJgL-9dGxaNliut95UM68Ug",
+        "uploaded": "2025-12-10",
+        "length": "11:09"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Valternative electric Uber\", \"Valternative\": no broadcaster coverage of the funding round. Engineering News launch video selected."
+    ],
+    "rejectedCandidates": [
+      "BEJ Global 4r7T1Na04_4: not an established publisher. Rejected.",
+      "Daddy O Money: creator channel. Rejected.",
+      "TechCentral rrfzX1_nOuk (Watts & Wheels podcast, 1:21:50): official but long and not about the funding."
+    ],
+    "concerns": [
+      "The video is a year old and covers Uber's launch, not the funding round."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "TechCentral: The company behind Uber's electric cars raises R737-million (December 3, 2026)",
+      "url": "https://techcentral.co.za/valternative-uber-electric-cars-r737-million-funding/289029/"
+    },
+    {
+      "title": "BusinessTech / Bloomberg: Huge boost for Uber in South Africa (December 3, 2026)",
+      "url": "https://businesstech.co.za/news/motoring/887436/huge-boost-for-uber-in-south-africa/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

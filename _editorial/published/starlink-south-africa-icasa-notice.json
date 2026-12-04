@@ -1,0 +1,144 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "starlink-south-africa-icasa-notice",
+    "title": "Icasa Has Ordered SpaceX to Stop Starlink Use in South Africa. What It Means for Users",
+    "description": "The regulator issued SpaceX a notice of non-compliance in October. Starlink is still not licensed here, and roaming workarounds are under pressure.",
+    "category": "south-africa",
+    "topics": [
+      "news",
+      "business"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "South Africa's communications regulator has formally told SpaceX to stop Starlink services in the country. According to Communications Minister Solly Malatsi, Icasa issued a formal notice of non-compliance on 14 October, \"demanding that it cease the unauthorised provision and operation of Starlink services in the Republic\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "The minister disclosed the notice in a parliamentary reply to MK Party MP Adil Nchabeleng, reported in mid-November by MyBroadband and IOL."
+      },
+      {
+        "type": "heading",
+        "text": "How people use Starlink without a licence"
+      },
+      {
+        "type": "paragraph",
+        "text": "Starlink is not licensed to operate in South Africa and does not sell kits here. Many users, especially in poorly connected rural areas, have relied on roaming plans for kits registered in neighbouring countries. Starlink has progressively tightened those plans, to a 30-day continuous-use limit for roaming users this year, and since October it requires people registering for roaming to prove their identity and country of origin, MyBroadband reported."
+      },
+      {
+        "type": "paragraph",
+        "text": "The workarounds have been persistent. Starlink first introduced a 60-day continuous-use rule for roaming in mid-2024, meaning a kit registered in Lesotho, for example, had to return to that country regularly to stay connected, MyBroadband reported. Users responded by pausing their service to reset the timer or briefly crossing the border with their kits. MyBroadband's own speed-test platform still recorded a big increase in Starlink tests from South Africa in the months before October."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "E6w-C0oKnpU",
+        "title": "ICASA says Starlink has been offering services in SA illegally",
+        "publisher": "Newzroom Afrika",
+        "url": "https://www.youtube.com/watch?v=E6w-C0oKnpU",
+        "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+        "relevance": "Newzroom Afrika interview (June 2025) in which Icasa chairperson Mothibi Ramusi sets out the regulator's position on unlicensed Starlink use, the background to this story.",
+        "attribution": "Video: \"ICASA says Starlink has been offering services in SA illegally\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What Icasa could do next"
+      },
+      {
+        "type": "paragraph",
+        "text": "Icasa first asked SpaceX for clarification in May 2025, and SpaceX said it had taken steps to stop unauthorised access, including acting against unauthorised resellers, Malatsi said. After further reports, Icasa set up a task team and carried out inspections. Its spokesperson, Ramasela Matlou, told IOL that if unauthorised services persist, the regulator \"may consider further regulatory measures, including lodging a formal complaint with the International Telecommunication Union\"."
+      },
+      {
+        "type": "quote",
+        "text": "They are not selling these products in the South African market. It's people who buy the products through unauthorised or grey market import, or buy them overseas, bring them back, and then use them locally.",
+        "attribution": "Duncan McLeod, technology analyst, speaking to IOL",
+        "url": "https://iol.co.za/capetimes/news/2026-11-17-icasa-orders-spacex-to-stop-unauthorised-starlink-services-in-south-africa/"
+      },
+      {
+        "type": "heading",
+        "text": "Why there is still no licence"
+      },
+      {
+        "type": "paragraph",
+        "text": "The longer-running obstacle is ownership. South Africa's licensing rules require individual licence holders to have 30% ownership by historically disadvantaged groups, which Starlink has said it will not give up; it has backed equity-equivalent investment programmes as an alternative. Until that is resolved, using Starlink in South Africa remains outside the law, and users risk losing service as SpaceX tightens its roaming rules."
+      },
+      {
+        "type": "source",
+        "text": "MyBroadband: Elon Musk's Starlink ordered to cease operations in South Africa (November 16, 2026)",
+        "url": "https://mybroadband.co.za/news/broadband/677999-elon-musks-starlink-ordered-to-cease-operations-in-south-africa.html"
+      },
+      {
+        "type": "source",
+        "text": "IOL / Cape Times: ICASA orders SpaceX to stop unauthorised Starlink services in South Africa (November 17, 2026)",
+        "url": "https://iol.co.za/capetimes/news/2026-11-17-icasa-orders-spacex-to-stop-unauthorised-starlink-services-in-south-africa/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/starlink-south-africa-icasa-notice.jpg",
+      "alt": "A flat Starlink satellite dish mounted on the roof of an overland truck",
+      "creditText": "Starlink dish on a truck roof, Tony Webster via Wikimedia Commons, CC BY 2.0 (illustrative image)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Starlink_Flat_Panel_Dish_on_Roof_of_Truck_(53371298608).jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Notice date and quotes from Malatsi's parliamentary reply as reported by MyBroadband and IOL (both agree). Roaming limits from MyBroadband. Matlou and McLeod quotes from IOL. The 30% ownership rule and Starlink's equity-equivalent position are background from search-result summaries (CIO Africa, Further Africa, Tech In Africa), not read in full: confirm wording before approval. The parliamentary reply itself was not read. The story is about three weeks old; framed as an explainer. No December development found.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "ICASA says Starlink has been offering services in SA illegally",
+        "publisher": "Newzroom Afrika",
+        "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+        "videoId": "E6w-C0oKnpU",
+        "url": "https://www.youtube.com/watch?v=E6w-C0oKnpU",
+        "relevance": "Newzroom Afrika interview (June 2025) in which Icasa chairperson Mothibi Ramusi sets out the regulator's position on unlicensed Starlink use, the background to this story.",
+        "attribution": "Video: \"ICASA says Starlink has been offering services in SA illegally\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCQMML3hAsx-Mz9j9ZN0tThQ",
+        "uploaded": "2025-06-03",
+        "length": "17:42"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Icasa Starlink cease and desist\", \"Starlink South Africa Icasa notice SpaceX\": no broadcaster coverage of the October 2026 notice; recent results are creator channels."
+    ],
+    "rejectedCandidates": [
+      "Jono, Technomenal, PaperTwist2D, MuskVerse, Dani Explains and others: creator channels, not publishers. Rejected.",
+      "eNCA gSxYjYxc4DI (2025): official but about service providers generally; 1:08."
+    ],
+    "concerns": [
+      "The video is from June 2025 and predates the October 2026 notice; it gives Icasa's position in its chairperson's words."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "MyBroadband: Elon Musk's Starlink ordered to cease operations in South Africa (November 16, 2026)",
+      "url": "https://mybroadband.co.za/news/broadband/677999-elon-musks-starlink-ordered-to-cease-operations-in-south-africa.html"
+    },
+    {
+      "title": "IOL / Cape Times: ICASA orders SpaceX to stop unauthorised Starlink services in South Africa (November 17, 2026)",
+      "url": "https://iol.co.za/capetimes/news/2026-11-17-icasa-orders-spacex-to-stop-unauthorised-starlink-services-in-south-africa/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

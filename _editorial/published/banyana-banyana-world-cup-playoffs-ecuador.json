@@ -1,0 +1,140 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "banyana-banyana-world-cup-playoffs-ecuador",
+    "title": "Banyana Banyana Beat Ecuador to Stay on Course for the 2027 World Cup",
+    "description": "Thembi Kgatlana's goal gave South Africa a second 1-0 win at the World Cup play-off tournament in Morocco. Uzbekistan are next on Saturday.",
+    "category": "international-football",
+    "topics": [
+      "football",
+      "south-african-football",
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Banyana Banyana have won both of their matches at the FIFA Women's World Cup play-off tournament in Morocco, and one more good result could take them into the final round of qualifying for Brazil 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "On Tuesday 1 December in Rabat, Thembi Kgatlana scored two minutes into the second half to beat Ecuador 1-0. Midfielder Noxolo Cesane played her in, and Desiree Ellis's side held on, helped by a red card for Ecuador's Mayerli Rodriguez, who was sent off for a second booking, SABC Sport reported. Ecuador had earlier hit the crossbar through Ligia Moreira's header. The win followed a 1-0 victory over Chinese Taipei in their opening match."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "XNBENygo258",
+        "title": "South Africa vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+        "publisher": "FIFA",
+        "url": "https://www.youtube.com/watch?v=XNBENygo258",
+        "channelUrl": "https://www.youtube.com/@fifa",
+        "relevance": "FIFA's official highlights of Banyana Banyana's 1-0 win over Ecuador on 1 December 2026, the match this story reports.",
+        "attribution": "Video: \"South Africa vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament\" by FIFA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "quote",
+        "text": "Defensively we were really sound, had a few chances but I think we controlled everything.",
+        "attribution": "Desiree Ellis, Banyana Banyana coach, quoted by SAFA",
+        "url": "https://www.safa.net/general-news/banyana-keep-world-cup-hopes-alive-with-win-over-ecuador/"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ellis made one change from the team that beat Chinese Taipei: captain Refiloe Kgamphe-Jane returned from a one-match suspension in place of Ronnel Donnelly, who started on the bench, SAFA said. Ellis said her side \"didn't play as well as we know we can\" in the opening win but \"really showed what we're capable of\" against Ecuador, and credited the team's analysts."
+      },
+      {
+        "type": "heading",
+        "text": "Where they stand"
+      },
+      {
+        "type": "paragraph",
+        "text": "According to SAFA, the two wins put South Africa second on the six-team table, level on points with Ghana, who lead on goal difference. Ecuador were eliminated by the result after losing their first two matches. Ellis also thanked Ghana's players, who supported Banyana from the stands."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ecuador had already lost 2-1 to Ghana in their opening match, SAFA noted, so the defeat ended their hopes with a round to spare. For Banyana, the 2022 African champions, the target now is simple: avoid slipping out of the top two on the final day, when Ghana play Papua New Guinea and Chinese Taipei meet Ecuador."
+      },
+      {
+        "type": "heading",
+        "text": "What comes next"
+      },
+      {
+        "type": "paragraph",
+        "text": "Banyana Banyana play Uzbekistan on Saturday 5 December. The top two teams in the tournament advance to the final play-off round in February, SAFA said, where six teams will play single-elimination matches and the last three standing will qualify for the 2027 Women's World Cup in Brazil."
+      },
+      {
+        "type": "source",
+        "text": "South African Football Association: Banyana keep World Cup hopes alive with win over Ecuador (December 2, 2026)",
+        "url": "https://www.safa.net/general-news/banyana-keep-world-cup-hopes-alive-with-win-over-ecuador/"
+      },
+      {
+        "type": "source",
+        "text": "SABC News: Kgatlana nets winner as Banyana get vital victory against Ecuador (December 2, 2026)",
+        "url": "https://www.sabcnews.com/sabcnews/kgatlana-nets-winner-as-banyana-get-vital-victory-against-ecuador/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/banyana-banyana-world-cup-playoffs-ecuador.jpg",
+      "alt": "The South Africa women's national team lined up for a team photo before a match in 2022",
+      "creditText": "South Africa women's team, July 2022, Happiraphael via Wikimedia Commons, CC BY-SA 4.0 (archive photo)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Equipe_sud_africaine.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Results, scorer, assist, table position, Ellis quote and format from SAFA's 2 December report; red card, crossbar and Rabat venue from SABC Sport. Both agree on all shared facts. Removed 4 December 2026: the Chinese Taipei match date and its scorer, which came only from a search-result summary; SAFA confirms the 1-0 result and that Donnelly started on the bench against Ecuador. The Uzbekistan date is from SAFA ('Saturday'). The photo is from July 2022 (Commons categories name Kgatlana, Jane, Ramalepe and Cesane) and shows the team then, not the current squad. Update the story after Saturday's match if published later.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "South Africa vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+        "publisher": "FIFA",
+        "channelUrl": "https://www.youtube.com/@fifa",
+        "videoId": "XNBENygo258",
+        "url": "https://www.youtube.com/watch?v=XNBENygo258",
+        "relevance": "FIFA's official highlights of Banyana Banyana's 1-0 win over Ecuador on 1 December 2026, the match this story reports.",
+        "attribution": "Video: \"South Africa vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament\" by FIFA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCpcTrCXblq78GZrTUTLWeBw",
+        "uploaded": "2026-12-01",
+        "length": "2:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Banyana Banyana Ecuador\": FIFA official highlights XNBENygo258 and Sasol's Kgatlana reaction found.",
+      "YouTube: \"Banyana Banyana Uzbekistan play-off\": FIFA highlights of other group matches."
+    ],
+    "rejectedCandidates": [
+      "Diskie Comp7, Diskie Highlights, PitchsideTV (full match), Tswelopele and others: unofficial uploads of FIFA footage. Rejected.",
+      "Sasol zj2TnDx0dms (Kgatlana reaction): sponsor channel; possible secondary video."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "South African Football Association: Banyana keep World Cup hopes alive with win over Ecuador (December 2, 2026)",
+      "url": "https://www.safa.net/general-news/banyana-keep-world-cup-hopes-alive-with-win-over-ecuador/"
+    },
+    {
+      "title": "SABC News: Kgatlana nets winner as Banyana get vital victory against Ecuador (December 2, 2026)",
+      "url": "https://www.sabcnews.com/sabcnews/kgatlana-nets-winner-as-banyana-get-vital-victory-against-ecuador/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

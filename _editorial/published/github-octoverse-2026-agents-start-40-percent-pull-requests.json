@@ -1,0 +1,175 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "github-octoverse-2026-agents-start-40-percent-pull-requests",
+    "title": "AI Agents Now Start 40% of GitHub Pull Requests: What Octoverse 2026 Means for Developers",
+    "description": "GitHub's annual report shows record activity, agent-drafted code going mainstream and TypeScript still on top. What changes for developers.",
+    "category": "software-development",
+    "topics": [
+      "artificial-intelligence"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "For a growing share of software work, the first step is no longer writing code. It is telling an agent what to write. That is the headline of GitHub's Octoverse 2026 report, published on 28 October and covering the 12 months to 30 September: by September, more than 40% of pull requests on GitHub started with an AI agent's first draft, up from 17% in March."
+      },
+      {
+        "type": "paragraph",
+        "text": "That was about 110 million agent-started pull requests in September alone, roughly six times March's volume, GitHub said."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "xbCa0aa4tRM",
+        "title": "Everything announced at GitHub Universe 2026: opening keynote recap",
+        "publisher": "GitHub",
+        "url": "https://www.youtube.com/watch?v=xbCa0aa4tRM",
+        "channelUrl": "https://www.youtube.com/@GitHub",
+        "relevance": "GitHub's own recap of its October 2026 Universe keynote, where it launched the agent and multi-model tools behind the trends in its Octoverse report.",
+        "attribution": "Video: \"Everything announced at GitHub Universe 2026: opening keynote recap\" by GitHub, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "A record year by every measure"
+      },
+      {
+        "type": "list",
+        "items": [
+          "17.9 billion pushes, more than 2024 and 2025 combined.",
+          "34.3 billion commits across public and private repositories, more than three times the figure two years earlier.",
+          "1.3 billion merged pull requests, an average of 3.5 million a day.",
+          "GitHub Actions ran 1,440 jobs every second, about 124 million a day.",
+          "Public contributions to open source rose to 2.5 billion, from 1.12 billion in 2025.",
+          "More than 225 million developers on GitHub; the United States (38.3 million) and India (32 million) remain the largest communities."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "GitHub says activity bent sharply upward around June, when better models, the tools built around them and longer-running agents arrived together. Agents moved from single sessions to persistent tools that track progress across days and can direct other agents, often running in the cloud rather than on a developer's machine."
+      },
+      {
+        "type": "heading",
+        "text": "Review is the new bottleneck"
+      },
+      {
+        "type": "paragraph",
+        "text": "If agents write the first draft, people have to check it. GitHub's own data reflects that shift: use of AI-assisted code review and of GitHub Advanced Security, its security-scanning suite, both grew more than 90% year on year, and stacked pull requests, a feature that splits large changes into smaller ones reviewed in sequence, were used by more than 264,000 developers within two months of their July preview."
+      },
+      {
+        "type": "paragraph",
+        "text": "Agent-started pull requests also tend to be broader: about 87% change multiple files, compared with 79% of pull requests without detected agent involvement. By September, 90% of agent-involved pull requests were merged within two weeks, against about 86% for the rest."
+      },
+      {
+        "type": "paragraph",
+        "text": "Visual Studio Magazine offered a useful caution: these are GitHub's platform measurements, and a faster merge rate is not proof that agent-written changes are more reliable. Similarly, GitHub's finding that new repositories with an agent configuration file logged eight times as many commits as those without one is a correlation, not evidence that agents caused the difference."
+      },
+      {
+        "type": "heading",
+        "text": "Languages: TypeScript stays first"
+      },
+      {
+        "type": "paragraph",
+        "text": "TypeScript remained the most used language by contributors, ahead of Python and JavaScript, and added 3.62 million monthly contributors in the year. Rust grew fastest by percentage among the top languages. GitHub found the highest share of AI involvement in the fastest-growing communities, TypeScript, Python and Rust, at about 40% to 44% of merged pull requests, against roughly 21% to 34% for Java, C# and C++."
+      },
+      {
+        "type": "paragraph",
+        "text": "GitHub raises an intriguing possibility: that the language an agent picks when a developer does not specify one is becoming a fourth influence on language choice, alongside what developers want to build, what their teams know and what existing systems require. Among repositories created in 2026 with a detected agent signal, TypeScript was the primary language in 35%, against 24% without one."
+      },
+      {
+        "type": "heading",
+        "text": "Many models, not one"
+      },
+      {
+        "type": "paragraph",
+        "text": "Developers are also spreading their work across models. In September, 61% of GitHub Copilot users who chose models themselves used more than one, and developers on paid Copilot plans used 47 distinct models that month, up from 29 in May. No single model carried more than 25% of requests."
+      },
+      {
+        "type": "heading",
+        "text": "What it means for developers"
+      },
+      {
+        "type": "paragraph",
+        "text": "For working developers, including South Africa's, the practical lesson is that the skills in demand are shifting towards specifying work clearly, reviewing changes rigorously and securing the pipeline: dependency updates, secret scanning and code review. GitHub's public report does not break out South African figures, so local teams should treat the global numbers as a direction of travel rather than a description of their own market."
+      },
+      {
+        "type": "source",
+        "text": "GitHub: Octoverse, commits and pushes reach new highs in 2026 as developers build with agents (October 28, 2026)",
+        "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+      },
+      {
+        "type": "source",
+        "text": "Visual Studio Magazine: GitHub Octoverse, agents started more than 40% of September pull requests (October 29, 2026)",
+        "url": "https://visualstudiomagazine.com/articles/2026/10/29/github-octoverse-agents-started-more-than-40-percent-of-september-pull-requests.aspx"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/github-octoverse-2026-agents-start-40-percent-pull-requests.jpg",
+      "alt": "Lines of colour-highlighted source code on a computer monitor",
+      "creditText": "Code on a computer monitor, Markus Spiske via Wikimedia Commons (Unsplash), CC0 (illustrative image)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg",
+      "rights": "public-domain"
+    },
+    "researchNotes": "All figures read in GitHub's Octoverse 2026 post on github.blog (read 4 December 2026), the primary source; Visual Studio Magazine's report confirms the main numbers and supplies the reliability caveat, attributed. 'No South African breakout' refers to the public post as read; the full report may include regional data: the editor may wish to check. The last section is Mantech's editorial view. Image CC0 (recorded as public-domain).",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Everything announced at GitHub Universe 2026: opening keynote recap",
+        "publisher": "GitHub",
+        "channelUrl": "https://www.youtube.com/@GitHub",
+        "videoId": "xbCa0aa4tRM",
+        "url": "https://www.youtube.com/watch?v=xbCa0aa4tRM",
+        "relevance": "GitHub's own recap of its October 2026 Universe keynote, where it launched the agent and multi-model tools behind the trends in its Octoverse report.",
+        "attribution": "Video: \"Everything announced at GitHub Universe 2026: opening keynote recap\" by GitHub, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "uploaded": "2026-10-29",
+        "length": "7:54"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube (4 Dec 2026): \"GitHub Octoverse 2026\", \"Octoverse 2026 report agents pull requests\": GitHub has no Octoverse 2026 video (its latest Octoverse video, jV570EFcC9o, covers 2025).",
+      "YouTube: \"GitHub Universe 2026 keynote\": GitHub's keynote (42:00), recap xbCa0aa4tRM (7:55) and closing keynote."
+    ],
+    "rejectedCandidates": [
+      "Applied AI Daily ro2uedu0LVY, Ecotrustia Solutions 02HdSA547a8, VizoraLabs EQbXibwp0WA, Alpha works vpgHRrAEigY, Ali and Things LLkFvHoeEyE: summaries of the report by small creator channels, not the publisher or an established outlet. Rejected.",
+      "GitHub jV570EFcC9o (Octoverse 2025): official, but last year's report.",
+      "GitHub AArI948SDz8 (full Universe keynote, 42:00): official but long; the recap is preferred.",
+      "Syntax XPnpzSA8RlI: independent podcast, not the publisher."
+    ],
+    "concerns": [
+      "Kept after a second search on 4 December 2026: GitHub's own keynote recap is the most direct official video. It shows the agent and multi-model tools behind the report's trends, not the Octoverse figures themselves."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "GitHub: Octoverse, commits and pushes reach new highs in 2026 as developers build with agents (October 28, 2026)",
+      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+    },
+    {
+      "title": "Visual Studio Magazine: GitHub Octoverse, agents started more than 40% of September pull requests (October 29, 2026)",
+      "url": "https://visualstudiomagazine.com/articles/2026/10/29/github-octoverse-agents-started-more-than-40-percent-of-september-pull-requests.aspx"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

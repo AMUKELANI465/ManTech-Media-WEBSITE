@@ -1,0 +1,148 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "benni-mccarthy-kenya-exit-fifa-claim",
+    "title": "Benni McCarthy Out as Kenya Coach, and the Dispute Has Gone to FIFA",
+    "description": "The Football Kenya Federation parted ways with McCarthy on 1 December. SABC Sport reports he has lodged a second case over termination fees.",
+    "category": "african-football",
+    "topics": [
+      "football",
+      "south-african-football",
+      "international-football"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Benni McCarthy's time in charge of Kenya is over. The Football Kenya Federation (FKF) announced on Tuesday 1 December that it had \"parted ways with Harambee Stars Head Coach Benni McCarthy and his entire technical bench, with immediate effect\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "The federation gave no reason and did not say who would take charge. It said it was focused on putting a new technical leadership team in place \"as quickly as possible\", The Star reported. McCarthy, the former Bafana Bafana striker, was appointed in March 2025 on a two-year contract intended to run through the 2027 Africa Cup of Nations, which Kenya will co-host with Tanzania and Uganda."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "U3y846ZkhDo",
+        "title": "FKF parts ways with Harambee Stars coach Benni McCarthy",
+        "publisher": "The Star Kenya",
+        "url": "https://www.youtube.com/watch?v=U3y846ZkhDo",
+        "channelUrl": "https://www.youtube.com/@TheStarKenyaOfficial",
+        "relevance": "The Star (Kenya) report of 1 December 2026 on the Football Kenya Federation's announcement that it had parted ways with McCarthy.",
+        "attribution": "Video: \"FKF parts ways with Harambee Stars coach Benni McCarthy\" by The Star Kenya, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "A dispute over money"
+      },
+      {
+        "type": "paragraph",
+        "text": "The split followed months of tension. SABC Sport reported on 1 December that McCarthy had taken the FKF to FIFA over unpaid bonuses and prize money, and that his lawyers had given the federation's head of communications, Jeff Kinyanjui, seven days to retract radio comments in which he said the coach was using the money dispute to deflect attention. Kinyanjui had claimed McCarthy was in fact paid in advance."
+      },
+      {
+        "type": "paragraph",
+        "text": "McCarthy's camp argued in November that the team was moving in the right direction, SABC Sport reported, pointing to Kenya's run to the quarter-finals of CHAN 2025 with home-based players and to a scouting plan, submitted in August, to identify Europe-based players eligible for Kenya, including FC Köln's Linton Maina and NEC Nijmegen's Clement Bischoff. According to SABC Sport, the federation did not act on that plan. These are the coach's representatives' accounts; the FKF has not responded to them publicly."
+      },
+      {
+        "type": "paragraph",
+        "text": "On 4 December, SABC Sport reported that McCarthy had started a second case, over termination fees the federation allegedly failed to pay when it ended his contract early. Neither claim has been decided."
+      },
+      {
+        "type": "quote",
+        "text": "FKF, whatever, they'll get what's coming to them. So, we'll talk about it when it's time to talk about it.",
+        "attribution": "Benni McCarthy, speaking to reporters at the CAF Awards in Lagos, as reported by SABC Sport",
+        "url": "https://www.sabcnews.com/sabcnews/benni-mccarthy-launches-second-fifa-legal-battle-against-fkf/"
+      },
+      {
+        "type": "heading",
+        "text": "What it means"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kenya now need a new coach for a home Afcon. For South Africans, it is a notable end to the international coaching career of one of Bafana Bafana's best-known strikers, so far: McCarthy was in charge of Kenya when they met South Africa in Afcon qualifying in November."
+      },
+      {
+        "type": "source",
+        "text": "The Star (Kenya): FKF parts ways with Harambee Stars coach Benni McCarthy (December 1, 2026)",
+        "url": "https://www.the-star.co.ke/news/2026-12-01-fkf-parts-ways-with-coach-benni-mccarthy"
+      },
+      {
+        "type": "source",
+        "text": "SABC News: McCarthy's relationship with FKF hits new low as coach turns to FIFA (December 1, 2026)",
+        "url": "https://www.sabcnews.com/sabcnews/mccarthys-relationship-with-fkf-hits-new-low-as-coach-turns-to-fifa/"
+      },
+      {
+        "type": "source",
+        "text": "SABC News: Benni McCarthy launches second FIFA legal battle against FKF (December 4, 2026)",
+        "url": "https://www.sabcnews.com/sabcnews/benni-mccarthy-launches-second-fifa-legal-battle-against-fkf/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/benni-mccarthy-kenya-exit-fifa-claim.jpg",
+      "alt": "Benni McCarthy warming up before a West Ham United match",
+      "creditText": "Benni McCarthy at West Ham United, May 2010, East Ham Bull via Wikimedia Commons, CC BY 2.0 (archive photo)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:BenniMcCarthy.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "FKF statement wording from The Star (Kenya), which quotes it; other Kenyan outlets in search results agree. FIFA complaints, Kinyanjui dispute and McCarthy quote from SABC Sport (two reports), attributed; 'allegedly' kept because the termination-fee claim is McCarthy's side. The November meeting with South Africa relies on the bafana-bafana-afcon-2027-qualifiers-kenya draft's sources. The FKF statement was not read on FKF's own channels. The photo is from 2010.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "FKF parts ways with Harambee Stars coach Benni McCarthy",
+        "publisher": "The Star Kenya",
+        "channelUrl": "https://www.youtube.com/@TheStarKenyaOfficial",
+        "videoId": "U3y846ZkhDo",
+        "url": "https://www.youtube.com/watch?v=U3y846ZkhDo",
+        "relevance": "The Star (Kenya) report of 1 December 2026 on the Football Kenya Federation's announcement that it had parted ways with McCarthy.",
+        "attribution": "Video: \"FKF parts ways with Harambee Stars coach Benni McCarthy\" by The Star Kenya, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC-aT2XsRXmTHxnCeUiMNvTw",
+        "uploaded": "2026-12-01",
+        "length": "2:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Benni McCarthy FIFA FKF\": The Star Kenya U3y846ZkhDo, KTN News Kenya aQYBfWXL_c8, Hope TV Kenya and others."
+    ],
+    "rejectedCandidates": [
+      "KTN News Kenya aQYBfWXL_c8: established broadcaster, verified embeddable; good alternative.",
+      "Bra Sam Reactions, Uzalendo News, Loudhaus Sports HQ: commentary or aggregator channels. Rejected."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "The Star (Kenya): FKF parts ways with Harambee Stars coach Benni McCarthy (December 1, 2026)",
+      "url": "https://www.the-star.co.ke/news/2026-12-01-fkf-parts-ways-with-coach-benni-mccarthy"
+    },
+    {
+      "title": "SABC News: McCarthy's relationship with FKF hits new low as coach turns to FIFA (December 1, 2026)",
+      "url": "https://www.sabcnews.com/sabcnews/mccarthys-relationship-with-fkf-hits-new-low-as-coach-turns-to-fifa/"
+    },
+    {
+      "title": "SABC News: Benni McCarthy launches second FIFA legal battle against FKF (December 4, 2026)",
+      "url": "https://www.sabcnews.com/sabcnews/benni-mccarthy-launches-second-fifa-legal-battle-against-fkf/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

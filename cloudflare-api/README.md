@@ -1,7 +1,9 @@
 # Mantech Media API
 
-This is a separate Cloudflare Worker. The public website remains a static
-GitHub Pages site. The Worker has two routes:
+This is a separate Cloudflare Worker (editorial workflow, Reactions, drafts,
+enquiries). The public website remains a static
+GitHub Pages site. Its original routes (the editorial and Reactions routes
+are described below):
 
 - `POST /api/drafts` — requires a valid Clerk session and an editor user ID
   allowlist; sends source notes to OpenAI and returns a structured,
@@ -11,7 +13,8 @@ GitHub Pages site. The Worker has two routes:
   enquiry through Resend.
 - `GET /health` — returns a minimal health response.
 
-Drafts are not stored or published. The OpenAI Responses request sets
+Generated drafts are saved to the editorial desk as Draft when the D1
+database is configured, and are never published automatically. The OpenAI Responses request sets
 `store: false`, does not use browsing tools, and attaches only the exact
 source URLs entered by the editor. Each draft still needs human fact-checking,
 editing, a unique ID and a properly licensed image with credit.
@@ -52,9 +55,10 @@ you want to exercise live provider requests. Never commit `.dev.vars`.
 
 5. Set the public Worker URL and Clerk publishable key in
    `js/api-config.js`. These are browser-visible values, not secrets.
-6. Confirm `SITE_ORIGINS` in `wrangler.jsonc` exactly lists the production
-   site origin and the local development origin you use. Keep the matching
-   Clerk authorized-party origins in sync.
+6. Confirm `SITE_ORIGINS` in `wrangler.jsonc` lists only the production
+   site origin. Local origins (for example `http://localhost:5500`) belong in
+   `.dev.vars`, which `wrangler dev` reads and `wrangler deploy` never
+   uploads. The same list is used as Clerk's authorized parties.
 7. Check that the two numeric rate-limit namespace IDs are unique in your
    Cloudflare account. The configured limits are five draft requests and
    three enquiry submissions per minute. Cloudflare's Worker rate-limit
@@ -85,3 +89,52 @@ Worker origin. Deploy the static website separately to GitHub Pages. Do not
 enable the online enquiry button until the Worker, Turnstile widget,
 Cloudflare secrets, Clerk allowlist, Resend sender and browser configuration
 are all in place.
+
+## Editorial database and Reactions (Cloudflare D1)
+
+The editorial workflow and ManTech Reactions store data in a D1 database
+bound as `EDITORIAL_DB`. Migration `migrations/0001_editorial_and_reactions.sql`
+only creates new tables; `migrations/0002_video_requirement.sql` adds two
+columns (`video_check_json`, `video_exception_json`) for the mandatory-video
+rule. Apply both before deploying this version of the Worker.
+
+```sh
+npx wrangler d1 create mantech-editorial          # paste database_id into wrangler.jsonc
+npx wrangler d1 migrations apply mantech-editorial --local
+npx wrangler d1 migrations apply mantech-editorial --remote   # after review
+npx wrangler secret put REACTION_HASH_SECRET      # 32+ random characters
+```
+
+- `EDITOR_USER_IDS`: Clerk user IDs that may research, draft, edit and submit.
+- `APPROVER_USER_IDS`: Clerk user IDs that may also request changes, approve,
+  reject and publish. Keep this list to the human editors who sign off.
+- `SITE_URL`: the public site; Reactions accept only story IDs listed in its
+  `/data/article-ids.json`.
+- `REACTION_LIMITER`: 20 reaction changes per minute per IP address.
+
+Editorial routes (all require a Clerk session on the allowlists):
+`GET /api/editorial/me`, `GET|POST /api/editorial/articles`,
+`GET|PUT /api/editorial/articles/:id`,
+`POST /api/editorial/articles/:id/transition` (`submit`, `request_changes`,
+`approve`, `reject`, `publish`, `reopen`, `start_drafting`),
+`POST /api/editorial/articles/:id/comments`,
+`GET /api/editorial/articles/:id/export` (published stories only),
+`POST /api/editorial/articles/:id/video-check` (checks every video block with
+YouTube oEmbed and stores the result for the current revision),
+`POST /api/editorial/articles/:id/video-exception` (approvers only;
+`{ "grant": true|false, "revision": n, "note": "searches made…" }`).
+
+Mandatory video: submit, approve and publish re-run the video check live and
+are refused unless every video verifies (exists, embedding enabled, channel
+and title match the block) or, for a story with no video, an approver has
+granted a logged exception. Verification is recorded only by the Worker; a
+client cannot send it. The Worker makes outbound requests to
+`www.youtube.com/oembed` for this; if YouTube cannot be reached the check
+fails closed.
+
+Reactions: `GET|PUT /api/reactions?article=<id>` with an anonymous
+`X-Reaction-Voter` token; only an HMAC of the token is stored.
+
+After deploying, set `apiBaseUrl` in `js/api-config.js` and run
+`node scripts/build-site.js` so the article pages' Content-Security-Policy
+allows the API origin. Reactions stay hidden until then.

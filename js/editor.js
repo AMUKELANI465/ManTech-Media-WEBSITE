@@ -188,8 +188,13 @@ async function submitDraft(event) {
 
         renderReviewChecks(payload.editorialReview);
         draftResult.hidden = false;
-        editorStatus.textContent =
-            "Draft generated. Review the sources, verify every claim, and edit before publication.";
+        editorStatus.textContent = payload.saved
+            ? `Draft saved to the editorial desk as "${payload.saved.id}" (status: Draft). Verify every claim, edit it, and submit it for approval.`
+            : "Draft generated. Review the sources, verify every claim, and edit before publication.";
+
+        if (payload.saved) {
+            document.dispatchEvent(new CustomEvent("mantech:draft-saved", { detail: payload.saved }));
+        }
         draftResult.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (error) {
         editorStatus.textContent =
@@ -238,6 +243,7 @@ async function initializeEditor() {
             window.Clerk.mountUserButton(clerkUserButton);
             editorStatus.textContent =
                 "Signed in. Only authorised editor accounts can generate drafts.";
+            document.dispatchEvent(new CustomEvent("mantech:editor-ready"));
         } else {
             editorSignIn.hidden = false;
             window.Clerk.mountSignIn(clerkSignIn);
@@ -287,6 +293,16 @@ document.getElementById("copyDraft").addEventListener("click", async function ()
         editorStatus.textContent = "Copy failed. Select the draft JSON and copy it manually.";
     }
 });
+
+if (typeof categoryTaxonomy !== "undefined") {
+    const draftCategory = document.getElementById("draftCategory");
+    draftCategory.replaceChildren(...categoryTaxonomy.map(function (category) {
+        const option = document.createElement("option");
+        option.value = category.slug;
+        option.textContent = category.parent ? `Football — ${category.name}` : category.title;
+        return option;
+    }));
+}
 
 updateSourceControls();
 initializeEditor();

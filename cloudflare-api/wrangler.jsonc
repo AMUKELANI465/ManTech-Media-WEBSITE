@@ -7,17 +7,42 @@
   "workers_dev": true,
   "vars": {
     "OPENAI_MODEL": "gpt-6.1-sol",
-    "SITE_ORIGINS": "https://www.mant3chmedia.co.za,http://localhost:5500,http://127.0.0.1:5500",
+    // Production origins only. Local origins (http://localhost:5500) go in
+    // .dev.vars, which overrides these vars under `wrangler dev` and is never
+    // deployed.
+    "SITE_ORIGINS": "https://www.mant3chmedia.co.za",
     "EDITOR_USER_IDS": "",
+    "APPROVER_USER_IDS": "",
+    "SITE_URL": "https://www.mant3chmedia.co.za",
     "ENQUIRY_TO_EMAIL": "mabasaamu0@gmail.com",
     "RESEND_FROM_EMAIL": ""
   },
+  // Editorial workflow + ManTech Reactions. Create the database first:
+  //   npx wrangler d1 create mantech-editorial
+  // then paste the returned database_id below. Until then, deploy fails
+  // instead of silently running without a database.
+  "d1_databases": [
+    {
+      "binding": "EDITORIAL_DB",
+      "database_name": "mantech-editorial",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
   "ratelimits": [
     {
       "name": "DRAFT_LIMITER",
       "namespace_id": "2026101201",
       "simple": {
         "limit": 5,
+        "period": 60
+      }
+    },
+    {
+      "name": "REACTION_LIMITER",
+      "namespace_id": "2026101203",
+      "simple": {
+        "limit": 20,
         "period": 60
       }
     },

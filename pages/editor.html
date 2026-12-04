@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex,nofollow">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.clerk.accounts.dev https://*.clerk.com; script-src 'self' https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za; style-src 'self' 'unsafe-inline'; connect-src 'self' https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za https://*.workers.dev; frame-src https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za; base-uri 'self'; form-action 'self'; object-src 'none';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.clerk.accounts.dev https://*.clerk.com; script-src 'self' https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za; style-src 'self' 'unsafe-inline'; connect-src 'self' https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za https://*.workers.dev; frame-src https://*.clerk.accounts.dev https://*.clerk.com https://clerk.mant3chmedia.co.za https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self'; object-src 'none';">
     <meta name="description" content="Private editorial draft tool for Mantech Media.">
     <meta name="google-adsense-account" content="ca-pub-3879026011895933">
 
-    <title>Editorial Draft Tool — Mantech Media</title>
+    <title>Editorial Desk — Mantech Media</title>
 
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png" media="(prefers-color-scheme: light)">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32-dark.png" media="(prefers-color-scheme: dark)">
@@ -39,8 +39,8 @@
                 <div class="category-hero-number"><span>—</span></div>
                 <div class="category-hero-content">
                     <span class="category-kicker">EDITORIAL WORKSPACE</span>
-                    <h1>Prepare a sourced draft.</h1>
-                    <p>AI-assisted copy is a starting point for an editor—not a finished or published story.</p>
+                    <h1>Editorial desk.</h1>
+                    <p>Research, draft, review and approve stories. Nothing is published without an approver's explicit decision.</p>
                 </div>
             </div>
         </section>
@@ -73,10 +73,6 @@
                         <label for="draftCategory">Category</label>
                         <select id="draftCategory" name="category" required>
                             <option value="news">News</option>
-                            <option value="apple">Apple</option>
-                            <option value="devices">Devices</option>
-                            <option value="business">Business</option>
-                            <option value="south-africa">South Africa</option>
                         </select>
 
                         <div class="editor-source-heading">
@@ -119,6 +115,152 @@
                 </section>
             </div>
         </section>
+
+        <section class="content-section">
+            <div class="article-content editor-tool">
+                <section id="editorialDesk" class="editor-panel" hidden>
+                    <div class="editor-account">
+                        <div>
+                            <h2>Stories in the pipeline</h2>
+                            <p id="deskRole" class="editor-privacy-note"></p>
+                        </div>
+                        <div class="desk-header-actions">
+                            <button id="deskImportOpen" class="editor-secondary-button" type="button" aria-controls="deskImport" aria-expanded="false">Import drafts</button>
+                            <button id="deskNew" class="editor-secondary-button" type="button">New story</button>
+                        </div>
+                    </div>
+
+                    <section id="deskImport" class="desk-import" hidden aria-labelledby="deskImportHeading">
+                        <h3 id="deskImportHeading">Import prepared drafts</h3>
+                        <p class="editor-privacy-note">Choose the bundle made by <code>node scripts/import-drafts.mjs --bundle drafts-bundle.json</code>. Each story is created as an unapproved <strong>Draft</strong> under your account. Nothing is submitted, approved or published, and stories already in the desk are left unchanged. After importing, open each story, run "Check videos with YouTube", read it, then submit and approve it as usual.</p>
+                        <div class="editor-form">
+                            <label for="deskImportFile">Bundle file (.json)</label>
+                            <input id="deskImportFile" type="file" accept="application/json,.json">
+                        </div>
+                        <p id="deskImportSummary" class="editor-privacy-note" aria-live="polite"></p>
+                        <ul id="deskImportPlan" class="desk-import-plan"></ul>
+                        <button id="deskImportRun" class="editor-secondary-button" type="button" disabled>Import as drafts</button>
+                    </section>
+
+                    <div class="editor-form">
+                        <label for="deskFilter">Show</label>
+                        <select id="deskFilter">
+                            <option value="">All stories</option>
+                            <option value="awaiting_approval">Awaiting editorial approval</option>
+                            <option value="changes_requested">Changes requested</option>
+                            <option value="researching">Researching</option>
+                            <option value="draft">Draft</option>
+                            <option value="approved">Approved</option>
+                            <option value="published">Published</option>
+                            <option value="rejected">Rejected</option>
+                        </select>
+                    </div>
+                    <ul id="deskList" class="desk-list" aria-live="polite"></ul>
+                </section>
+
+                <section id="deskStory" class="editor-panel" hidden>
+                    <div class="editor-account">
+                        <div>
+                            <h2 id="deskStoryHeading">Story</h2>
+                            <p id="deskStoryMeta" class="editor-privacy-note"></p>
+                        </div>
+                        <span id="deskStatus" class="desk-status"></span>
+                    </div>
+
+                    <form id="deskForm" class="editor-form">
+                        <label>Story ID (URL slug)
+                            <input id="deskId" type="text" maxlength="80" pattern="[a-z0-9]+(-[a-z0-9]+)*" required>
+                        </label>
+                        <label>Headline
+                            <input id="deskTitle" type="text" maxlength="140">
+                        </label>
+                        <label>Summary (50–160 characters; used for search results)
+                            <textarea id="deskDescription" rows="2" maxlength="200"></textarea>
+                        </label>
+                        <label>Primary category
+                            <select id="deskCategory"></select>
+                        </label>
+                        <fieldset class="editor-source-entry">
+                            <legend>Also list under</legend>
+                            <div id="deskTopics" class="desk-topics"></div>
+                        </fieldset>
+                        <label>Story body
+                            <textarea id="deskBody" rows="22" spellcheck="true"></textarea>
+                        </label>
+                        <p class="editor-privacy-note">Separate paragraphs with a blank line. <code>## Heading</code>, <code>### Subheading</code>, <code>&gt; Quote — Attribution | https://source</code>, <code>- list item</code>, <code>! Editor's note</code>, <code>[youtube VIDEO_ID | Video title | Publisher | Why it is relevant | https://youtube.com/@channel]</code>. Every new story needs at least one relevant video from the original publisher's official YouTube channel. Title and publisher must match YouTube exactly; the video check confirms the video exists, the channel and that embedding is enabled. Never guess a video ID.</p>
+                        <label>Sources (one per line: <code>Description | https://url</code>)
+                            <textarea id="deskSources" rows="5"></textarea>
+                        </label>
+                        <fieldset class="editor-source-entry">
+                            <legend>Featured image</legend>
+                            <label>Image URL (HTTPS or /assets/…)
+                                <input id="deskImageUrl" type="text" maxlength="2048">
+                            </label>
+                            <label>Alt text (describe the image)
+                                <input id="deskImageAlt" type="text" maxlength="300">
+                            </label>
+                            <label>Credit
+                                <input id="deskImageCredit" type="text" maxlength="200">
+                            </label>
+                            <label>Credit / licence link
+                                <input id="deskImageCreditUrl" type="url" maxlength="2048">
+                            </label>
+                            <label>Usage rights
+                                <select id="deskImageRights">
+                                    <option value="unverified">Unverified — needs review (blocks approval)</option>
+                                    <option value="owned">Our own image</option>
+                                    <option value="licensed">Licensed (agency or paid)</option>
+                                    <option value="press-use">Provided for press use</option>
+                                    <option value="public-domain">Public domain</option>
+                                    <option value="creative-commons">Creative Commons (attribution given)</option>
+                                    <option value="stock-licence">Stock licence (e.g. Pexels, Unsplash)</option>
+                                </select>
+                            </label>
+                        </fieldset>
+                        <label>Research notes and verification log (private)
+                            <textarea id="deskNotes" rows="6"></textarea>
+                        </label>
+                        <label class="desk-checkbox"><input id="deskAiAssisted" type="checkbox"> AI-assisted research or drafting</label>
+                        <button id="deskSave" class="advertising-submit" type="submit">Save</button>
+                    </form>
+
+                    <div class="desk-review">
+                        <h3>Readiness</h3>
+                        <ul id="deskReadiness"></ul>
+
+                        <h3>Video <span id="deskVideoBadge" class="desk-video-badge"></span></h3>
+                        <div id="deskVideos" class="desk-videos"></div>
+                        <div class="desk-actions">
+                            <button id="deskVideoCheck" class="editor-secondary-button" type="button">Check videos with YouTube</button>
+                        </div>
+                        <div id="deskVideoException" class="desk-video-exception" hidden>
+                            <p class="editor-privacy-note">Approvers only: if no suitable publisher video exists, you may grant an exception. Write in the note above which searches were made and which sources were checked. The exception is logged.</p>
+                            <div class="desk-actions">
+                                <button id="deskVideoExceptionGrant" class="editor-secondary-button" type="button">Grant video exception</button>
+                                <button id="deskVideoExceptionRevoke" class="editor-secondary-button" type="button">Revoke video exception</button>
+                            </div>
+                        </div>
+
+                        <h3>Review</h3>
+                        <label for="deskNote">Note to the editor or approver</label>
+                        <textarea id="deskNote" rows="3" maxlength="4000"></textarea>
+                        <div class="desk-actions" id="deskActions"></div>
+
+                        <h3>Preview</h3>
+                        <div id="deskPreview" class="desk-preview"></div>
+
+                        <h3>History</h3>
+                        <ol id="deskHistory" class="desk-history"></ol>
+
+                        <div id="deskExport" hidden>
+                            <h3>Add to the website</h3>
+                            <p>This story is published in the editorial system. Copy this record into <code>data/articles.js</code> (or save it and run <code>node scripts/import-approved.js file.json</code>), then rebuild and deploy the site.</p>
+                            <textarea id="deskExportOutput" rows="14" readonly spellcheck="false"></textarea>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
     </main>
 
     <template id="draftSourceTemplate">
@@ -137,7 +279,10 @@
         </fieldset>
     </template>
 
+    <script src="../data/categories.js"></script>
     <script src="../js/api-config.js"></script>
     <script src="../js/editor.js"></script>
+    <script src="../js/draft-import.js"></script>
+    <script src="../js/editorial-desk.js"></script>
 </body>
 </html>

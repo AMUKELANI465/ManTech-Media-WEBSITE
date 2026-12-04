@@ -1,0 +1,219 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "merge",
+    "keepId": "foldable-phone-repairability",
+    "replaces": [
+      "foldable-phone-repairability",
+      "iphone-duo-folding-screen-repairs"
+    ],
+    "onApproval": [
+      "Replace the text of foldable-phone-repairability with the article below (same ID and URL), adding an 'updated' date and a short editor's note.",
+      "Retire iphone-duo-folding-screen-repairs and forward its URLs to /articles/foldable-phone-repairability/. The merged story keeps the iPhone Duo material, tagged with the Apple topic.",
+      "Nothing is changed until the editor approves this exact text."
+    ]
+  },
+  "overlap": [
+    "Both stories are built on the same TechCentral report of 28 October 2026 and used the same photograph.",
+    "Both explain the defect-versus-accident distinction, the Samsung and Huawei cover plans, and end with the same 'ask the retailer in writing' advice."
+  ],
+  "uniqueRetained": [
+    "From iphone-duo-folding-screen-repairs: the iPhone Duo reports and Apple's statement (9to5Mac); iStore's cover terms; the Consumer Protection Act point.",
+    "From foldable-phone-repairability: Samsung Z Fold8 warranty exclusions (drops, pressure cracks) and Care+ cover; turnaround and 'only phone' advice.",
+    "Added from the sources and not in either story: the actual plan prices and claim fees; the Huawei uncovered repair price; the iStore iCarePlus value and what its screen repair covers; the CPA section 56(2) and 56(3) rules, checked against the Act's text; 9to5Mac's notes that AppleCare+ is not needed and that some online reports were fake."
+  ],
+  "removedRepetition": [
+    "The defect-versus-accident explanation, written twice, now appears once.",
+    "Two versions of the 'get it in writing' advice are combined into one checklist."
+  ],
+  "unsupportedOrUnverified": [
+    "Apple's US$999 US inner-display repair price: Apple's repair page loads prices dynamically and could not be confirmed directly. Attributed to TechCentral. The ~R24,000 South African figure is TechCentral's estimate and is labelled as such.",
+    "Samsung, Huawei and iStore plan prices and fees: as reported by TechCentral on 28 October 2026, not re-checked on the brands' sites. The text says prices may have changed. Re-check before approval if possible.",
+    "Wendy Knowler's view that s56 applies to used goods is her interpretation, attributed to her. It is not stated as law.",
+    "CPA text was checked against the Act as published on gov.za (Government Gazette 32186). Later amendments were not reviewed; the general summary is labelled as not legal advice.",
+    "Removed from the old stories: 'Samsung and Huawei sell separate plans... each with its own fees' was vague and has been replaced with the reported figures."
+  ],
+  "article": {
+    "id": "foldable-phone-repairability",
+    "title": "Foldable Phone Repairs in South Africa: What iStore, Samsung and Huawei Cover",
+    "description": "Inner-screen cracks on early iPhone Duo units put foldable repair terms in focus. What warranties, cover plans and the Consumer Protection Act say.",
+    "category": "devices",
+    "topics": [
+      "apple",
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A foldable phone's large inner screen is the reason to buy one and its most delicate part. That trade-off came into focus in late October 2026, when early iPhone Duo owners abroad reported inner displays cracking along the hinge. Apple told 9to5Mac on 26 October that it was aware of \"an issue impacting the inner display on a small number of iPhone Duo units\" and that affected users \"should contact AppleCare for a replacement\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "9to5Mac reported that most units are not affected, that an AppleCare+ plan is not needed to get a replacement for this problem, and that some reports circulating online were fake, AI-generated images. TechCentral noted that Apple's statement did not mention South Africa."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "qald7K5lkoU",
+        "title": "Apple confirms some reports of iPhone Duo cracking near the seam",
+        "publisher": "CBS News",
+        "url": "https://www.youtube.com/watch?v=qald7K5lkoU",
+        "channelUrl": "https://www.youtube.com/@CBSNews",
+        "relevance": "CBS News report (26 October 2026) on Apple confirming that some iPhone Duo inner screens are cracking near the seam: the event that opens this story.",
+        "attribution": "Video: \"Apple confirms some reports of iPhone Duo cracking near the seam\" by CBS News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Defects and accidents are covered differently"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every policy below turns on one distinction. A manufacturing defect is covered by the warranty; a drop, a pressure crack or other physical damage usually is not, unless you have paid for accidental-damage cover. TechCentral asked the main foldable sellers in South Africa what they cover, and the figures below come from its report of 28 October 2026. Prices were those quoted at the time and may have changed."
+      },
+      {
+        "type": "heading",
+        "text": "iPhone Duo at iStore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every iPhone Duo bought from iStore comes with its iCarePlus cover, which the retailer values at R1,999. It extends Apple's one-year warranty on manufacturing defects to two years and includes one screen repair that, iStore said, covers the front screen and back glass. Accidental damage to the inner screen is excluded. iStore told TechCentral it was awaiting confirmation of the inner-screen replacement cost. It did not say why the inner screen is excluded, or whether a screen that cracks on its own would be treated as a defect."
+      },
+      {
+        "type": "paragraph",
+        "text": "There is no official South African repair price yet. TechCentral reported that Apple's US repair page listed inner-display damage at US$999 for an out-of-warranty repair, about half the phone's US$1,999 starting price. It estimated that the same ratio would put an uncovered repair on the entry-level R47,999 model at about R24,000. That is an estimate, not a quoted price."
+      },
+      {
+        "type": "heading",
+        "text": "Samsung Galaxy Z Fold8"
+      },
+      {
+        "type": "paragraph",
+        "text": "Samsung's Galaxy Z Fold8 series carries a 24-month warranty for manufacturing defects. It excludes drops, physical impact and \"pressure cracks along the crease that are classified by Samsung\". If the crease deepens through normal use, Samsung said it will treat it as a warranty defect if a formal technical assessment finds a manufacturing defect."
+      },
+      {
+        "type": "paragraph",
+        "text": "Paid Samsung Care+ plans cover the inner screen. TechCentral reported a 12-month plan with one screen repair at R1,699 (listed at a promotional R1,299 at the time), with a R1,499 fee per claim, and Premium accidental-damage plans at R3,449 for 24 months, R4,999 for 36 months or R249 a month. Samsung did not give an uncovered inner-screen repair price, saying the cost may vary with the service partner and the damage."
+      },
+      {
+        "type": "heading",
+        "text": "Huawei Mate X7"
+      },
+      {
+        "type": "paragraph",
+        "text": "Huawei said the inner screen of the Mate X7, its latest foldable on sale in South Africa, is covered by the standard two-year warranty for manufacturing defects, provided there is no external or accidental damage, and that a crease that deepens within two years will be assessed as a warranty claim. Huawei Care+ is sold separately at R3,099 for one year or R6,039 for two, reduced from R3,599 and R6,999, with a R1,999 fee per claim and one repair a year. Huawei was the only brand to give TechCentral an uncovered price: about R15,000 for an inner screen, excluding labour."
+      },
+      {
+        "type": "heading",
+        "text": "What the Consumer Protection Act adds"
+      },
+      {
+        "type": "paragraph",
+        "text": "Store cover is not the whole picture. Under section 56(2) of the Consumer Protection Act, a consumer may return goods that fail the Act's quality standards within six months of delivery, at the supplier's risk and expense, and the supplier must, as the consumer directs, repair or replace them or refund the price. Section 56(3) adds that if a repair has not fixed the problem within three months, the supplier must replace the goods or refund the consumer. The Act says these rights apply in addition to any warranty the producer, distributor or retailer offers."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consumer journalist Wendy Knowler told TechCentral that if an inner screen cracks because of a defect, rather than a drop or other damage, within six months, the Act \"would most definitely apply\", and a supplier could not rely on an inner-screen exclusion. She advised going back to the store of purchase and, if a claim is refused, complaining to the Consumer Goods and Services Ombud. This is a general summary, not legal advice about a specific claim."
+      },
+      {
+        "type": "heading",
+        "text": "Before you buy a foldable"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ask for the inner-screen repair price in writing, with and without cover.",
+          "Ask how the seller tells a manufacturing defect from accidental damage, and who makes that assessment.",
+          "Check the claim fee, the number of repairs allowed and the cover period of any plan.",
+          "Ask about turnaround time, and decide what you would use if the phone were away for repair.",
+          "Keep proof of purchase and the delivery date: the Act's six-month period runs from delivery."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Huawei's figures show what is at stake: at about R15,000 before labour, a single uncovered inner-screen repair costs far more than any of the cover plans reported. For a foldable, the repair plan belongs in the purchase decision, not the small print."
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: The hidden cost of owning a folding phone (October 28, 2026, updated October 30)",
+        "url": "https://techcentral.co.za/hidden-cost-folding-phone-inner-screen/287741/"
+      },
+      {
+        "type": "source",
+        "text": "9to5Mac: Apple responds to reports of iPhone Duo inner-display cracking (October 26, 2026)",
+        "url": "https://9to5mac.com/2026/10/26/apple-responds-to-reports-of-iphone-duos-inner-display-cracking/"
+      },
+      {
+        "type": "source",
+        "text": "Consumer Protection Act 68 of 2008, section 56 (Government of South Africa)",
+        "url": "https://www.gov.za/documents/consumer-protection-act"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/foldable-phone-repairability.jpg",
+      "alt": "A closed Samsung Galaxy Z Fold 7 standing upright on a shop display stand",
+      "creditText": "Samsung Galaxy Z Fold 7 in a store, Ivebeenhacked via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Fold_7_(cropped).jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Merged from foldable-phone-repairability and iphone-duo-folding-screen-repairs. Checked against the full TechCentral report (including its correction note), 9to5Mac's report with Apple's statement, and the text of CPA s56 from the Act on gov.za (all fetched 4 December 2026).",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission; it re-runs the oEmbed check.",
+    "videos": [
+      {
+        "title": "Apple confirms some reports of iPhone Duo cracking near the seam",
+        "publisher": "CBS News",
+        "channelUrl": "https://www.youtube.com/@CBSNews",
+        "videoId": "qald7K5lkoU",
+        "url": "https://www.youtube.com/watch?v=qald7K5lkoU",
+        "relevance": "CBS News report (26 October 2026) on Apple confirming that some iPhone Duo inner screens are cracking near the seam: the event that opens this story.",
+        "attribution": "Video: \"Apple confirms some reports of iPhone Duo cracking near the seam\" by CBS News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
+        "uploaded": "2026-10-26",
+        "length": "3:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed (https://www.youtube.com/oembed) returned HTTP 200 with the author name and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"iPhone Duo inner display crack\", \"Apple iPhone Duo\" — mostly creator reviews and teardowns.",
+      "YouTube: \"iPhone Duo Apple confirms inner display issue\" — CBS News qald7K5lkoU selected.",
+      "YouTube: \"iPhone Duo screen cracking 9to5Mac\" — also found NBC News PwAq6RPd28o and CBS Boston sRgKZLagI1Q.",
+      "YouTube: \"Consumer Protection Act defective goods South Africa\", \"Wendy Knowler foldable phone\" — no South African video on foldable repairs."
+    ],
+    "rejectedCandidates": [
+      "NBC News PwAq6RPd28o (\"Screens crack on Apple's new foldable iPhone\"): suitable backup from an established broadcaster; CBS chosen because it reports Apple's confirmation, which the story quotes.",
+      "Creator reviews and teardowns (JerryRigEverything, iFixit and others): commentary rather than news reporting of the event."
+    ],
+    "concerns": [
+      "The video is about the US iPhone Duo reports; the South African repair-cover detail in the story comes from TechCentral, which has no video."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story, is the publisher's own upload, and is not presented as Mantech Media footage."
+  },
+  "sources": [
+    {
+      "title": "TechCentral: The hidden cost of owning a folding phone (October 28, 2026, updated October 30)",
+      "url": "https://techcentral.co.za/hidden-cost-folding-phone-inner-screen/287741/"
+    },
+    {
+      "title": "9to5Mac: Apple responds to reports of iPhone Duo inner-display cracking (October 26, 2026)",
+      "url": "https://9to5mac.com/2026/10/26/apple-responds-to-reports-of-iphone-duos-inner-display-cracking/"
+    },
+    {
+      "title": "Consumer Protection Act 68 of 2008, section 56 (Government of South Africa)",
+      "url": "https://www.gov.za/documents/consumer-protection-act"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

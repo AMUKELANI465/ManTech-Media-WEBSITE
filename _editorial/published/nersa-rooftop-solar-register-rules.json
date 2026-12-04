@@ -1,0 +1,147 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "nersa-rooftop-solar-register-rules",
+    "title": "Rooftop Solar Owners Must Now Register Grid-Tied Systems: What Nersa's New Rules Say",
+    "description": "Nersa's new rules require Eskom and municipalities to register grid-connected solar systems of up to 100kW, including existing installations.",
+    "category": "south-africa",
+    "topics": [
+      "news",
+      "science-emerging-tech"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "If your rooftop solar system is connected to the grid, the energy regulator now expects it to be on a register. The National Energy Regulator of South Africa (Nersa) has published rules requiring electricity distributors, Eskom and municipalities, to keep a register of all customers' generation facilities of up to 100kW in their areas."
+      },
+      {
+        "type": "paragraph",
+        "text": "The \"Rules for Distributors to Keep a Register of Facilities with Capacities of Not More than 100kW\" were published in Government Gazette No. 55793 on 27 November. Nersa says the registers are \"essential to provide the System Operator with visibility of where SSEGs are located and how much they generate\", SSEG being small-scale embedded generation."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "_GX3QXuR5ow",
+        "title": "NERSA introduces new rules for solar users",
+        "publisher": "SABC News",
+        "url": "https://www.youtube.com/watch?v=_GX3QXuR5ow",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "relevance": "SABC News interview (3 December 2026) with Nersa's executive manager for electricity, Rhulani Mathebula, about the rooftop solar registration rules this story explains.",
+        "attribution": "Video: \"NERSA introduces new rules for solar users\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What the rules require"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Customers are responsible for \"initiating and completing the registration\" of their systems; distributors must support the process and verify and approve registrations.",
+          "Existing systems count: distributors must register customers with inverters installed before the rules were gazetted, even if the distributor keeps its own list of preferred inverters.",
+          "Customers must update their details if they upgrade or decommission a system, and must comply with their distributor's own conditions, such as municipal electricity bylaws.",
+          "Distributors may disconnect grid-tied systems at any time if they threaten the power system or the safety of staff and the public.",
+          "Registers must be kept in line with the Protection of Personal Information Act (POPIA).",
+          "Distributors must report register data to Nersa annually, by 31 October for municipalities and 31 March for Eskom."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What the rules do not say"
+      },
+      {
+        "type": "paragraph",
+        "text": "TechCentral, which reported the rules, noted that they set no deadline for existing systems, no fees and no penalties. That does not rule out charges: fees or penalties could still come from distributors' own conditions and bylaws, which the rules require customers to follow."
+      },
+      {
+        "type": "heading",
+        "text": "Supporters and critics"
+      },
+      {
+        "type": "paragraph",
+        "text": "The South African Photovoltaic Industry Association (Sapvia) welcomed the rules, with CEO Rethabile Melamu telling TechCentral that most owners \"have not yet registered systems due to regulatory uncertainty\". Civil-society groups are less convinced. AfriForum said the registers \"could provide municipalities with the information needed to introduce additional fixed charges\" and that it would consult lawyers about a challenge, while Outa CEO Wayne Duvenage questioned why a household should be compelled to register a safe, compliant system behind its meter, according to TechCentral."
+      },
+      {
+        "type": "heading",
+        "text": "What to do if you have solar"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check whether your system is grid-tied: the duty depends on whether an installation has a point of connection to the grid. If it does, contact Eskom or your municipality about its registration process, and keep your certificate of compliance and inverter documentation ready, because distributors will ask for them. Off-grid systems with no connection to the grid fall outside the rules."
+      },
+      {
+        "type": "source",
+        "text": "Nersa: Rules for distributors to keep a register of facilities with capacities of not more than 100kW, Government Gazette No. 55793, notice 8215 (November 27, 2026; copy hosted by Green Building Africa)",
+        "url": "https://www.greenbuildingafrica.co.za/wp-content/uploads/2026/11/NERSA-Gazette-.pdf"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: New rules for rooftop solar in South Africa gazetted, by Fanie van Rooyen (December 3, 2026)",
+        "url": "https://techcentral.co.za/rooftop-solar-rules-south-africa-gazetted/289048/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/nersa-rooftop-solar-register-rules.jpg",
+      "alt": "Rows of dark photovoltaic solar panels mounted on the sloping roof of a house",
+      "creditText": "Solar panels on a house roof, Gray Watson via Wikimedia Commons, CC BY-SA 3.0 (illustrative image, taken in the US)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_on_house_roof.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Rule content (title, gazette number 55793, notice 8215, 27 November 2026, customer responsibility, existing inverters, bylaws, disconnection, POPIA, reporting deadlines, 'visibility' quote) read in the gazette text itself (PDF copy hosted on greenbuildingafrica.co.za; text extracted 4 December 2026). The official copy is on gpwonline.co.za; replace the source URL with the official link if available. 'No deadline, fees or penalties' and stakeholder reactions from TechCentral, attributed. The point-of-connection test is Nersa's statement as reported by TechCentral. The certificate-of-compliance requirement is from TechCentral's summary; confirm in the gazette's registration section before approval.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "NERSA introduces new rules for solar users",
+        "publisher": "SABC News",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "videoId": "_GX3QXuR5ow",
+        "url": "https://www.youtube.com/watch?v=_GX3QXuR5ow",
+        "relevance": "SABC News interview (3 December 2026) with Nersa's executive manager for electricity, Rhulani Mathebula, about the rooftop solar registration rules this story explains.",
+        "attribution": "Video: \"NERSA introduces new rules for solar users\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+        "uploaded": "2026-12-03",
+        "length": "6:36"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"rooftop solar registration Nersa rules\", \"solar panels register municipality South Africa\": SABC News _GX3QXuR5ow selected (interview with Nersa)."
+    ],
+    "rejectedCandidates": [
+      "Radio 702 1wyjEVZnTNQ: established broadcaster; good alternative.",
+      "Riaan Roux, Willem Petzer, Everything South Africa, Lopile Tech: commentary channels, not news publishers. Rejected."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Nersa: Rules for distributors to keep a register of facilities with capacities of not more than 100kW, Government Gazette No. 55793, notice 8215 (November 27, 2026; copy hosted by Green Building Africa)",
+      "url": "https://www.greenbuildingafrica.co.za/wp-content/uploads/2026/11/NERSA-Gazette-.pdf"
+    },
+    {
+      "title": "TechCentral: New rules for rooftop solar in South Africa gazetted, by Fanie van Rooyen (December 3, 2026)",
+      "url": "https://techcentral.co.za/rooftop-solar-rules-south-africa-gazetted/289048/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "humanoid-robots-leave-the-lab-china-lg",
+    "title": "From Robot Soldiers to Home Helpers: Humanoid Robots Are Leaving the Lab, Slowly",
+    "description": "China showed a humanoid military robot and LG will unveil a two-legged home robot at CES. What the demos show, and what they leave out.",
+    "category": "robotics",
+    "topics": [
+      "artificial-intelligence",
+      "science-emerging-tech"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Two very different visions of the humanoid robot surfaced this week. In China, state television showed a robot soldier. In South Korea, LG said it will unveil a two-legged home robot in January. Both say a great deal about where the technology is heading, and both are still prototypes."
+      },
+      {
+        "type": "heading",
+        "text": "China's robot soldier"
+      },
+      {
+        "type": "paragraph",
+        "text": "On Thursday 3 December, China unveiled a life-size humanoid military robot for the first time, Reuters reported. Footage aired by state broadcaster CCTV's military channel showed a helmeted, armour-clad robot crawling and placing a dummy demolition charge, and kneeling to signal to robotic \"wolves\", four-legged machines, that the route ahead was safe."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "ou7z6Dn-QgE",
+        "title": "China Unveils Humanoid Military Robot: Latest Armoured Unit Heads To Zhuhai Air Show | WION News",
+        "publisher": "WION",
+        "url": "https://www.youtube.com/watch?v=ou7z6Dn-QgE",
+        "channelUrl": "https://www.youtube.com/@WION",
+        "relevance": "WION news report (4 December 2026) on China's humanoid military robot and its planned debut at the Zhuhai air show, the first development this story examines.",
+        "attribution": "Video: \"China Unveils Humanoid Military Robot: Latest Armoured Unit Heads To Zhuhai Air Show | WION News\" by WION, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "paragraph",
+        "text": "According to CCTV, prototype versions have been developed for engineering, reconnaissance, and chemical, biological, radiological and nuclear defence, and the robot can exchange information with quadruped machines through onboard communication nodes. A miniature robotic wolf designed to carry explosive payloads for unmanned demolition missions is due to be shown alongside it at China's largest air show, in Zhuhai, which Reuters reported would open the following week."
+      },
+      {
+        "type": "paragraph",
+        "text": "Two details matter more than the armour. In one demonstration, the robot was remotely controlled by an operator wearing a motion-tracking suit, copying the operator's movements. And, as Reuters noted, it was not immediately clear whether China's military has deployed such robots with operational units at all."
+      },
+      {
+        "type": "heading",
+        "text": "LG's two-legged CLOiD"
+      },
+      {
+        "type": "paragraph",
+        "text": "LG Electronics, meanwhile, plans to unveil a bipedal version of its CLOiD humanoid at CES 2027 in Las Vegas, during its press conference on 5 January, the day before the show opens, Robotics & Automation News reported. LG's theme is \"physical AI\": technology that can perceive, think and act in the real world, aimed at everyday life at home."
+      },
+      {
+        "type": "paragraph",
+        "text": "The company has not disclosed technical specifications, capabilities, availability or pricing for the new robot. The earlier CLOiD, shown at CES 2026, was presented as a household helper able to fold laundry and handle kitchen tasks; reviewers who tried it, including PCMag, described it as a prototype with clear limitations."
+      },
+      {
+        "type": "heading",
+        "text": "What the demos leave out"
+      },
+      {
+        "type": "paragraph",
+        "text": "Set side by side, the two announcements show the same pattern. Humanoid robots are attracting serious money and national ambition because a human-shaped machine can, in principle, work in spaces built for people, from homes to battlefields. But public demonstrations still tend to show short, controlled tasks, often with a human in the loop: China's robot was shown both acting on its own and being teleoperated, and LG has yet to say what its bipedal model can do unaided."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ask whether a demo is autonomous or remote-controlled. Teleoperation is useful, for example in hazardous environments, but it is not the same as a robot deciding for itself.",
+          "Look for deployment, not debuts. A trade-show unveiling is not evidence that a robot is in service.",
+          "Watch for prices and specifications. Until a company publishes them, availability claims are marketing."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For now, the most credible near-term uses are narrow and repetitive: carrying, sorting and inspecting in controlled settings. The robot soldier and the laundry-folding helper are signals of intent. How quickly either becomes routine will depend on reliability, cost and safety, none of which this week's announcements addressed."
+      },
+      {
+        "type": "source",
+        "text": "TimesLIVE / Reuters: China unveils humanoid military robot (December 3, 2026)",
+        "url": "https://www.timeslive.co.za/news/world/2026-12-03-china-unveils-humanoid-military-robot/"
+      },
+      {
+        "type": "source",
+        "text": "Robotics & Automation News: LG to unveil bipedal humanoid robot CLOiD at CES 2027 (December 3, 2026)",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/humanoid-robots-leave-the-lab-china-lg.jpg",
+      "alt": "Several humanoid robots on display in a museum exhibition about robots",
+      "creditText": "Humanoid robots in the 'Robots' exhibition at MNACTEC, Terrassa, Enric via Wikimedia Commons, CC BY-SA 4.0 (illustrative image)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:045_MNACTEC_(Terrassa),_exposició_temporal_Robots,_àmbit_dels_robots_humanoides.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "China facts from Reuters (carried by TimesLIVE, read 4 December 2026), describing CCTV footage; NBC News, WION and CGTN video titles (4 December) independently show the same footage. LG facts from Robotics & Automation News (3 December), which reports LG's announcement; LG's own press release was not read: link it if available. The CES 2026 CLOiD description ('fold laundry', 'kitchen tasks', 'prototype limitations') is from PCMag's video description (DHL3I9xLmAk), attributed. The analysis section and checklist are Mantech's own editorial view, not reported fact. Image: CC BY-SA 4.0, illustrative; none of the robots shown are those in the story.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "China Unveils Humanoid Military Robot: Latest Armoured Unit Heads To Zhuhai Air Show | WION News",
+        "publisher": "WION",
+        "channelUrl": "https://www.youtube.com/@WION",
+        "videoId": "ou7z6Dn-QgE",
+        "url": "https://www.youtube.com/watch?v=ou7z6Dn-QgE",
+        "relevance": "WION news report (4 December 2026) on China's humanoid military robot and its planned debut at the Zhuhai air show, the first development this story examines.",
+        "attribution": "Video: \"China Unveils Humanoid Military Robot: Latest Armoured Unit Heads To Zhuhai Air Show | WION News\" by WION, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
+        "uploaded": "2026-12-04",
+        "length": "1:18"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube (4 Dec 2026): \"China humanoid military robot CCTV Zhuhai\", \"China humanoid robot soldier Zhuhai\", \"China humanoid military robot Reuters\".",
+      "YouTube: \"LG CLOiD humanoid robot\": PCMag DHL3I9xLmAk (CES 2026), LG Global Pnwis1cAYdc."
+    ],
+    "rejectedCandidates": [
+      "NBC News RjPcC9uIS6U (27 seconds): verified embeddable, but only a short clip of the footage with no context. Replaced by WION's fuller report.",
+      "Reuters g14dK1Ec_wM (\"China humanoid makers face challenge of putting robots to work\", September 2026): strong on the story's wider argument, but not about this week's developments. Possible second video.",
+      "CGTN Europe Q6OgVaZCxdU and ShanghaiEye rX9ygTVoa2w: Chinese state media. NBC and WION preferred for independence.",
+      "India Global Review, Times Now World shorts, YouthVision, Alienoster: not established publishers or short-form reposts. Rejected."
+    ],
+    "concerns": [
+      "The underlying footage is from Chinese state television (CCTV), presented by WION."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "TimesLIVE / Reuters: China unveils humanoid military robot (December 3, 2026)",
+      "url": "https://www.timeslive.co.za/news/world/2026-12-03-china-unveils-humanoid-military-robot/"
+    },
+    {
+      "title": "Robotics & Automation News: LG to unveil bipedal humanoid robot CLOiD at CES 2027 (December 3, 2026)",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

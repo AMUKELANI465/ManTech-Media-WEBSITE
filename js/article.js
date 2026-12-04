@@ -26,10 +26,26 @@ const articleId =
 // FIND ARTICLE
 // ==========================================
 
+// Retired story IDs whose subject is covered by a current story live in
+// data/redirects.js. Every other unknown ID keeps the noindex "story not
+// found" page below.
+const retiredStoryReplacements =
+    typeof retiredStories !== "undefined" ? retiredStories : {};
+
+const replacementId =
+    Object.prototype.hasOwnProperty.call(retiredStoryReplacements, articleId)
+        ? retiredStoryReplacements[articleId]
+        : "";
+
 const article =
     articles.find(function (item) {
 
         return item.id === articleId;
+
+    }) ||
+    articles.find(function (item) {
+
+        return replacementId !== "" && item.id === replacementId;
 
     });
 
@@ -133,6 +149,18 @@ if (!article) {
 else {
 
     // ==========================================
+    // LEGACY URL → CANONICAL STATIC PAGE
+    // ==========================================
+    // Every published story is pre-rendered at /articles/<id>/ by
+    // scripts/build-site.js. Old ?id= links keep working and forward
+    // there; GitHub Pages cannot issue server-side redirects.
+
+    window.location.replace(
+        `/articles/${encodeURIComponent(article.id)}/`
+    );
+
+
+    // ==========================================
     // PAGE TITLE
     // ==========================================
 
@@ -141,7 +169,7 @@ else {
 
     const canonicalURL =
         new URL(
-            `/pages/article.html?id=${encodeURIComponent(article.id)}`,
+            `/articles/${encodeURIComponent(article.id)}/`,
             "https://www.mant3chmedia.co.za"
         ).href;
 
@@ -343,7 +371,7 @@ else {
 
 
     image.alt =
-        article.title;
+        article.imageAlt || article.title;
 
     if (imageCredit && article.imageCredit) {
 
@@ -353,6 +381,15 @@ else {
         imageCredit.innerHTML = creditURL
             ? `Image: <a href="${escapeHTML(creditURL)}" target="_blank" rel="noopener noreferrer">${escapeHTML(article.imageCredit.text)}</a>`
             : `Image: ${escapeHTML(article.imageCredit.text)}`;
+
+        const licenceURL =
+            safeExternalURL(article.imageCredit.licenceUrl);
+
+        if (article.imageCredit.licence) {
+            imageCredit.innerHTML += licenceURL
+                ? `, <a href="${escapeHTML(licenceURL)}" target="_blank" rel="noopener noreferrer license">${escapeHTML(article.imageCredit.licence)}</a>`
+                : `, ${escapeHTML(article.imageCredit.licence)}`;
+        }
 
     }
 
@@ -466,7 +503,7 @@ else {
 
                                     <img
                                         src="${escapeHTML(safeContentURL(item.image) || "../assets/images/og-image.jpg")}"
-                                        alt="${escapeHTML(item.title)}"
+                                        alt="${escapeHTML(item.imageAlt || item.title)}"
                                         loading="lazy"
                                     >
 

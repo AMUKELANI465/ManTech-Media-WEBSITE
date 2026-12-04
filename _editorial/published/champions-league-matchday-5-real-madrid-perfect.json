@@ -1,0 +1,159 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk (or scripts/import-approved.js after the desk export). Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "champions-league-matchday-5-real-madrid-perfect",
+    "title": "Real Madrid Stay Perfect as the Champions League Reaches Its Decisive Stretch",
+    "description": "Real Madrid are the only side with 15 points after Matchday 5. Results, standings and the Matchday 6 fixtures, including Arsenal v Real Madrid.",
+    "category": "champions-league",
+    "topics": [
+      "football"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Five rounds into the 2026/27 Champions League league phase, one club has won every match. Real Madrid beat PSV Eindhoven 5-1 at the Bernabéu on Tuesday 24 November, and Stadium Rant, in a Matchday 5 review syndicated by Yahoo Sports, reported that the result made Real Madrid \"the only club to collect all 15 available points\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "It was not a straightforward night. Real Madrid's own match report says the team trailed 0-1 at half-time after a goal by Ivan Perišić, before Federico Valverde equalised and Jude Bellingham, with what the club called \"a stunning goal\", put them ahead. Kylian Mbappé then scored twice, and Vinícius Júnior made it 5-1. The club noted that Mbappé has scored in every match of the competition so far."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "uJUN2WCrxuU",
+        "title": "EVERY Champions League Goal From Matchday 5 | Highlights",
+        "publisher": "UEFA",
+        "url": "https://www.youtube.com/watch?v=uJUN2WCrxuU",
+        "channelUrl": "https://www.youtube.com/@UEFA",
+        "relevance": "UEFA's official compilation of every goal from Matchday 5 (24-25 November 2026), the round this story reports, including Real Madrid 5-1 PSV.",
+        "attribution": "Video: \"EVERY Champions League Goal From Matchday 5 | Highlights\" by UEFA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "The Matchday 5 results"
+      },
+      {
+        "type": "paragraph",
+        "text": "UEFA's official results list shows how tight the rest of the table is. On Tuesday 24 November: Bodø/Glimt 1-0 LASK, Galatasaray 1-0 Aston Villa, Arsenal 1-1 Borussia Dortmund, Como 1-0 AEK Athens, Feyenoord 0-1 Porto, Manchester City 2-2 Napoli, Leipzig 3-1 Lens, Real Madrid 5-1 PSV and Slovan Bratislava 0-2 Real Betis."
+      },
+      {
+        "type": "paragraph",
+        "text": "On Wednesday 25 November: Sabah 1-4 Barcelona, Slavia Praha 0-1 Villarreal, Atlético de Madrid 2-0 Viking, Club Brugge 0-3 Liverpool, Inter 2-0 Stuttgart, Shakhtar Donetsk 0-1 Fenerbahçe, Lille 2-1 Bayern München, Paris Saint-Germain 2-2 Roma and Sporting CP 2-2 Manchester United."
+      },
+      {
+        "type": "paragraph",
+        "text": "Stadium Rant's review named the scorers in several of those games: Alexander Isak scored twice and Florian Wirtz once in Liverpool's win in Bruges; Anthony Gordon scored twice for Barcelona in Baku; Cucho Hernández scored both of Real Betis's goals in Bratislava; and Bruno Fernandes scored twice for Manchester United in a 2-2 draw in Lisbon that, the review said, included three penalties and two disallowed United goals. Lille's win was Bayern's first defeat in this season's competition."
+      },
+      {
+        "type": "heading",
+        "text": "Where the table stands"
+      },
+      {
+        "type": "paragraph",
+        "text": "According to Stadium Rant's standings after Matchday 5, Paris Saint-Germain were second on 13 points, with Liverpool, Barcelona, Como and Real Betis on 12. Arsenal, unbeaten but held by Dortmund, had 11; Manchester City, Sporting and Dortmund had 10; and Bayern had dropped to 15th with eight. Como, managed by Cesc Fàbregas, are in their first Champions League campaign. These points totals are consistent with UEFA's published results, but UEFA's results page does not include a table, so they are reported as Stadium Rant gave them."
+      },
+      {
+        "type": "paragraph",
+        "text": "The format makes these totals matter. In the single 36-team league phase, the top eight qualify directly for the round of 16, while the teams from ninth to 24th go into a knockout play-off round. With three matchdays left, the margin between those two routes is a few points."
+      },
+      {
+        "type": "heading",
+        "text": "Matchday 6: Arsenal v Real Madrid headlines"
+      },
+      {
+        "type": "paragraph",
+        "text": "Matchday 6 is on Tuesday 8 and Wednesday 9 December. UEFA lists kick-offs at 21:00 CET (22:00 in South Africa) unless stated otherwise. The standout fixtures are Barcelona v Manchester City and Aston Villa v Paris Saint-Germain on Tuesday, and Arsenal v Real Madrid on Wednesday, when the only perfect record goes to the Emirates. Liverpool host Porto, Borussia Dortmund host Inter, and Real Betis, level on points with Liverpool, host Como."
+      },
+      {
+        "type": "paragraph",
+        "text": "The league phase then pauses for the winter. UEFA's calendar puts Matchday 7 on 19 and 20 January 2027 and the final round, Matchday 8, on Wednesday 27 January 2027, when all 18 matches kick off at the same time."
+      },
+      {
+        "type": "source",
+        "text": "UEFA: 2026/27 Champions League, all the league phase fixtures and results (updated November 29, 2026)",
+        "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
+      },
+      {
+        "type": "source",
+        "text": "Yahoo Sports / Stadium Rant: Champions League Matchday 5 takeaways (November 26, 2026)",
+        "url": "https://sports.yahoo.com/soccer/articles/champions-league-matchday-5-takeaways-201341139.html"
+      },
+      {
+        "type": "source",
+        "text": "Real Madrid (official YouTube channel): Highlights, Real Madrid 5-1 PSV, with the club's match summary (November 24, 2026)",
+        "url": "https://www.youtube.com/watch?v=f6J5uTffqso"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/champions-league-matchday-5-real-madrid-perfect.jpg",
+      "alt": "Inside the Santiago Bernabéu before a Champions League semi-final against Bayern Munich, with fans holding up white and purple cards",
+      "creditText": "Estadio Santiago Bernabéu before an earlier Champions League semi-final, Zoser via Wikimedia Commons, CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Results and Matchday 6-8 dates checked against UEFA's official fixtures and results page (fetched 4 December 2026). Real Madrid scorers and the half-time score from the club's own match summary on its official YouTube channel. Other scorers and the standings are from the Stadium Rant review syndicated by Yahoo Sports and are attributed; every score it gives matches UEFA's list. Not checked: individual goal minutes; exact table positions (Stadium Rant's ranking text was internally inconsistent, so only points are reported). The statements on the league-phase format (top eight to round of 16, 9th-24th to play-offs; simultaneous final round) describe the format introduced in 2024/25 and should be confirmed against UEFA's 2026/27 regulations before approval. Mourinho is named as Real Madrid coach in the club's video description but was not mentioned in the article because no second source was checked.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "EVERY Champions League Goal From Matchday 5 | Highlights",
+        "publisher": "UEFA",
+        "channelUrl": "https://www.youtube.com/@UEFA",
+        "videoId": "uJUN2WCrxuU",
+        "url": "https://www.youtube.com/watch?v=uJUN2WCrxuU",
+        "relevance": "UEFA's official compilation of every goal from Matchday 5 (24-25 November 2026), the round this story reports, including Real Madrid 5-1 PSV.",
+        "attribution": "Video: \"EVERY Champions League Goal From Matchday 5 | Highlights\" by UEFA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCyGa1YEx9ST66rYrJTGIKOw",
+        "uploaded": "2026-11-26",
+        "length": "23:37"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Real Madrid PSV highlights Champions League\": Real Madrid's official highlights (f6J5uTffqso, 1:21) and UEFA's Matchday 5 goals compilation found; five other results were unofficial re-uploads.",
+      "YouTube: \"Champions League matchday 5 highlights 2026\": UEFA uJUN2WCrxuU selected; the rest were unofficial compilations."
+    ],
+    "rejectedCandidates": [
+      "Real Madrid f6J5uTffqso: official and embeddable (verified the same day), but covers only one match; kept as a source and as a possible second video.",
+      "Channels such as FOOTBALL MANIA, REAL SPORTS1, SPORTS EXTRA, Football Rush, Wigans, Nexus Football, Grab SPORT, Football J&R HD and Football Plus TV: not rights holders (unauthorised re-uploads). Rejected."
+    ],
+    "concerns": [
+      "The compilation is 23 minutes long; the embed is click-to-load and does not autoplay."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "UEFA: 2026/27 Champions League, all the league phase fixtures and results (updated November 29, 2026)",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
+    },
+    {
+      "title": "Yahoo Sports / Stadium Rant: Champions League Matchday 5 takeaways (November 26, 2026)",
+      "url": "https://sports.yahoo.com/soccer/articles/champions-league-matchday-5-takeaways-201341139.html"
+    },
+    {
+      "title": "Real Madrid (official YouTube channel): Highlights, Real Madrid 5-1 PSV, with the club's match summary (November 24, 2026)",
+      "url": "https://www.youtube.com/watch?v=f6J5uTffqso"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

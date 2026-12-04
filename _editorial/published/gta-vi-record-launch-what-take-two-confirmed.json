@@ -1,0 +1,153 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "gta-vi-record-launch-what-take-two-confirmed",
+    "title": "GTA VI's Record Launch: What Take-Two Has Confirmed, and What Is Still Estimate",
+    "description": "Take-Two says GTA VI made $3.79 billion on day one and sold 32.5 million copies before release. What those company figures do and do not show.",
+    "category": "business",
+    "topics": [
+      "devices",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Grand Theft Auto VI went on sale on Thursday 19 November, and its publisher wasted no time declaring a record. Take-Two Interactive and its Rockstar Games label said the game's day-one retail sales reached $3.79 billion, which they called \"the biggest entertainment launch in history\" across any medium."
+      },
+      {
+        "type": "paragraph",
+        "text": "Take-Two also said the game sold 32.5 million units before release, a record across all platforms, and that it had reached a Metacritic score of 99."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "rz1B4B2yBZY",
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "publisher": "Rockstar Games",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+        "channelUrl": "https://www.youtube.com/@RockstarGames",
+        "relevance": "Rockstar Games' own launch trailer for Grand Theft Auto VI, the game whose launch figures this story examines.",
+        "attribution": "Video: \"Grand Theft Auto VI Launch Trailer\" by Rockstar Games, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What the numbers are, and are not"
+      },
+      {
+        "type": "paragraph",
+        "text": "Both headline figures are the company's own. The press release footnotes the $3.79 billion as \"based on company estimates through end of day November 19th worldwide\", and Take-Two did not say how it was calculated, The Next Web noted. It is a launch-day figure that includes pre-release sales, not a first-week total. Higher numbers circulating online come from third-party analytics firms, not from Take-Two."
+      },
+      {
+        "type": "paragraph",
+        "text": "For comparison, Grand Theft Auto V took about $800 million in its first 24 hours in 2013, Bloomberg reported at the time, according to The Next Web. Game Developer put GTA V's first-day sales at an estimated $815 million."
+      },
+      {
+        "type": "paragraph",
+        "text": "The scale of the bet explains the attention. According to Take-Two's announcement, Grand Theft Auto V has sold in nearly 235 million units on its own, and the series as a whole nearly 480 million. GTA VI is Rockstar's first new main entry in the series since 2013, which is why Houser described it as \"a new chapter\" for the studio."
+      },
+      {
+        "type": "quote",
+        "text": "We are incredibly humbled by the response from players around the world and we couldn't be more excited to share this moment with you.",
+        "attribution": "Sam Houser, president and founder of Rockstar Games, in Take-Two's announcement",
+        "url": "https://finviz.com/news/425859/grand-theft-auto-vi-shatters-entertainment-box-office-records-with-379-billion-in-day-one-retail-sales"
+      },
+      {
+        "type": "heading",
+        "text": "What it means for Take-Two"
+      },
+      {
+        "type": "paragraph",
+        "text": "Game Developer noted that the launch puts Take-Two on course for its projected $3.35 billion to $3.5 billion in net bookings for the quarter. The company's next scheduled financial update is its results for the quarter to 31 December, which should give the first audited view of how GTA VI is selling."
+      },
+      {
+        "type": "paragraph",
+        "text": "The game costs $80, or $100 for an edition with extra in-game items. A PC version and an online mode will follow later, The Next Web reported. Take-Two's announcement did not include South African pricing; check local retailers."
+      },
+      {
+        "type": "source",
+        "text": "Take-Two Interactive / Rockstar Games: Grand Theft Auto VI shatters entertainment box office records with $3.79 billion in day one retail sales (Business Wire, November 20, 2026)",
+        "url": "https://finviz.com/news/425859/grand-theft-auto-vi-shatters-entertainment-box-office-records-with-379-billion-in-day-one-retail-sales"
+      },
+      {
+        "type": "source",
+        "text": "Game Developer: Grand Theft Auto VI is the biggest video game launch of all time, by Bryant Francis (November 20, 2026)",
+        "url": "https://www.gamedeveloper.com/business/grand-theft-auto-vi-is-officially-the-biggest-video-game-launch-ever"
+      },
+      {
+        "type": "source",
+        "text": "The Next Web: GTA VI made $3.79B on launch day, Take-Two says (November 20, 2026)",
+        "url": "https://thenextweb.com/news/gta-vi-3-79b-day-one-sales-biggest-launch"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/gta-vi-record-launch-what-take-two-confirmed.jpg",
+      "alt": "A black PlayStation 5 DualSense controller photographed from the front",
+      "creditText": "PlayStation 5 DualSense controller, Chris Woodrich via Wikimedia Commons, CC BY-SA 4.0 (illustrative image)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Playstation_5_DualSense_controller_in_Midnight_Black,_2026-02-07_(front).jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Figures and Houser quote read in Take-Two's Business Wire release (copy on finviz.com; the official copy is on Business Wire and take2games.com, swap in if preferred). Launch date 19 November from the release footnote. GTA V comparisons attributed (The Next Web citing Bloomberg; Game Developer). Bookings guidance from Game Developer, attributed. 'Next scheduled update: quarter to 31 December' from search-result summaries; confirm on Take-Two's investor site. Price and PC/online from The Next Web. Third-party estimates (e.g. Alinea Analytics) deliberately not quoted as fact. Image is illustrative (no GTA artwork used, to avoid rights issues).",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Grand Theft Auto VI Launch Trailer",
+        "publisher": "Rockstar Games",
+        "channelUrl": "https://www.youtube.com/@RockstarGames",
+        "videoId": "rz1B4B2yBZY",
+        "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+        "relevance": "Rockstar Games' own launch trailer for Grand Theft Auto VI, the game whose launch figures this story examines.",
+        "attribution": "Video: \"Grand Theft Auto VI Launch Trailer\" by Rockstar Games, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC6VcWc1rAoWdBCM0JxrRQ3A",
+        "uploaded": "2026-10-15",
+        "length": "1:30"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Grand Theft Auto VI launch trailer Rockstar\": Rockstar Games official uploads (Launch Trailer, Out Now spot, Trailers 1-2) and PlayStation's re-post."
+    ],
+    "rejectedCandidates": [
+      "PlayStation Qqzj-j4qk0E: official partner channel but a re-post; the publisher's own upload preferred.",
+      "Rockstar Mag' v8RVieJ_1gM: fan channel. Rejected."
+    ],
+    "concerns": [
+      "A trailer, not news coverage: it shows the product, not the sales figures. The game is rated M (mature) and the trailer may contain mature content; the editor should judge suitability."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Take-Two Interactive / Rockstar Games: Grand Theft Auto VI shatters entertainment box office records with $3.79 billion in day one retail sales (Business Wire, November 20, 2026)",
+      "url": "https://finviz.com/news/425859/grand-theft-auto-vi-shatters-entertainment-box-office-records-with-379-billion-in-day-one-retail-sales"
+    },
+    {
+      "title": "Game Developer: Grand Theft Auto VI is the biggest video game launch of all time, by Bryant Francis (November 20, 2026)",
+      "url": "https://www.gamedeveloper.com/business/grand-theft-auto-vi-is-officially-the-biggest-video-game-launch-ever"
+    },
+    {
+      "title": "The Next Web: GTA VI made $3.79B on launch day, Take-Two says (November 20, 2026)",
+      "url": "https://thenextweb.com/news/gta-vi-3-79b-day-one-sales-biggest-launch"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

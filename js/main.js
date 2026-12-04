@@ -126,595 +126,9 @@ if (todayDate) {
 // ==========================================
 // HOMEPAGE CONTENT
 // ==========================================
-
-const featuredStory =
-    document.getElementById("featuredStory");
-
-const latestList =
-    document.getElementById("latestList");
-
-
-if (
-    typeof articles !== "undefined"
-) {
-
-    // ==========================================
-    // SORT ARTICLES
-    // NEWEST FIRST
-    // ==========================================
-
-    const sortedArticles =
-        [...articles].sort(function (a, b) {
-
-            return new Date(b.date) -
-                   new Date(a.date);
-
-        });
-
-    const featured =
-        articles.find(function (article) {
-
-                    return article.id === "tesla-roadster-flying-claim";
-
-        }) || sortedArticles[0];
-
-
-    // ==========================================
-    // FEATURED STORY
-    // ==========================================
-
-    if (
-        featuredStory &&
-        featured
-    ) {
-
-
-        featuredStory.innerHTML = `
-
-            <a
-                href="pages/article.html?id=${encodeURIComponent(featured.id)}"
-                class="featured-image"
-            >
-
-                <img
-                    src="${escapeHTML(safeContentURL(featured.image) || "assets/images/og-image.jpg")}"
-                    alt="${escapeHTML(featured.title)}"
-                >
-
-            </a>
-
-
-            <div class="featured-information">
-
-                <div class="story-meta">
-
-                    <span>
-                        ${escapeHTML(featured.categoryName)}
-                    </span>
-
-                    <span>
-                        ${escapeHTML(featured.readTime)}
-                    </span>
-
-                </div>
-
-
-                <h2>
-
-                    <a
-                        href="pages/article.html?id=${encodeURIComponent(featured.id)}"
-                    >
-
-                        ${escapeHTML(featured.title)}
-
-                    </a>
-
-                </h2>
-
-
-                <p>
-
-                    ${escapeHTML(featured.description)}
-
-                </p>
-
-
-                <a
-                    href="pages/article.html?id=${encodeURIComponent(featured.id)}"
-                    class="text-link"
-                >
-
-                    Read story
-
-                    <span>
-                        →
-                    </span>
-
-                </a>
-
-            </div>
-
-        `;
-
-    }
-
-
-    // ==========================================
-    // LATEST STORIES
-    // ==========================================
-
-    if (latestList) {
-
-        const latestArticles =
-            sortedArticles
-                .filter(function (article) {
-
-                    return article.id !== featured.id;
-
-                })
-                .slice(0, 3);
-
-
-        latestList.innerHTML =
-            latestArticles
-                .map(function (article) {
-
-                    return `
-
-                        <article class="latest-story">
-
-                            <a
-                                href="pages/article.html?id=${encodeURIComponent(article.id)}"
-                                class="latest-image"
-                            >
-
-                                <img
-                                    src="${escapeHTML(safeContentURL(article.image) || "assets/images/og-image.jpg")}"
-                                    alt="${escapeHTML(article.title)}"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-
-                            <div class="latest-information">
-
-                                <div class="story-meta">
-
-                                    <span>
-                                        ${escapeHTML(article.categoryName)}
-                                    </span>
-
-                                    <span>
-                                        ${escapeHTML(article.readTime)}
-                                    </span>
-
-                                </div>
-
-
-                                <h3>
-
-                                    <a
-                                        href="pages/article.html?id=${encodeURIComponent(article.id)}"
-                                    >
-
-                                        ${escapeHTML(article.title)}
-
-                                    </a>
-
-                                </h3>
-
-
-                                <p>
-
-                                    ${escapeHTML(article.description)}
-
-                                </p>
-
-
-                                <time datetime="${escapeHTML(article.date)}">
-                                    ${escapeHTML(article.date)}
-                                </time>
-
-                            </div>
-
-                        </article>
-
-                    `;
-
-                })
-                .join("");
-
-    }
-
-}
-
-// ==========================================
-// SOUTH AFRICA
-// ==========================================
-
-const southAfricaLayout =
-    document.getElementById("southAfricaLayout");
-
-
-if (
-    southAfricaLayout &&
-    typeof articles !== "undefined"
-) {
-
-    const southAfricaArticles =
-        articles.filter(function (article) {
-
-            return article.category === "south-africa";
-
-        });
-
-
-    southAfricaArticles.sort(function (a, b) {
-
-        return new Date(b.date) -
-               new Date(a.date);
-
-    });
-
-
-    if (southAfricaArticles.length > 0) {
-
-        const mainStory =
-            southAfricaArticles[0];
-
-        const sideStories =
-            southAfricaArticles.slice(1, 4);
-
-
-        southAfricaLayout.innerHTML = `
-
-            <article class="sa-main-story">
-
-                <a
-                    href="pages/article.html?id=${encodeURIComponent(mainStory.id)}"
-                    class="sa-image"
-                >
-
-                    <img
-                        src="${escapeHTML(safeContentURL(mainStory.image) || "assets/images/og-image.jpg")}"
-                        alt="${escapeHTML(mainStory.title)}"
-                    >
-
-                </a>
-
-
-                <div class="story-meta">
-
-                    <span>
-                        ${escapeHTML(mainStory.categoryName)}
-                    </span>
-
-                    <span>
-                        ${escapeHTML(mainStory.readTime)}
-                    </span>
-
-                </div>
-
-
-                <h3>
-
-                    <a
-                        href="pages/article.html?id=${encodeURIComponent(mainStory.id)}"
-                    >
-
-                        ${escapeHTML(mainStory.title)}
-
-                    </a>
-
-                </h3>
-
-
-                <p>
-                    ${escapeHTML(mainStory.description)}
-                </p>
-
-            </article>
-
-
-            <div class="sa-side-stories">
-
-                ${sideStories.map(function (article) {
-
-                    return `
-
-                        <article class="compact-story">
-
-                            <div>
-
-                                <span class="compact-category">
-
-                                    ${escapeHTML(article.categoryName)}
-
-                                </span>
-
-
-                                <h3>
-
-                                    <a
-                                        href="pages/article.html?id=${encodeURIComponent(article.id)}"
-                                    >
-
-                                        ${escapeHTML(article.title)}
-
-                                    </a>
-
-                                </h3>
-
-                            </div>
-
-
-                            <span class="story-arrow">
-                                ↗
-                            </span>
-
-                        </article>
-
-                    `;
-
-                }).join("")}
-
-            </div>
-
-        `;
-
-    }
-
-}
-
-
-// ==========================================
-// DEVICES
-// ==========================================
-
-const deviceLayout =
-    document.getElementById("deviceLayout");
-
-
-if (
-    deviceLayout &&
-    typeof articles !== "undefined"
-) {
-
-    const deviceArticles =
-        articles.filter(function (article) {
-
-            return article.category === "devices";
-
-        });
-
-
-    deviceArticles.sort(function (a, b) {
-
-        return new Date(b.date) -
-               new Date(a.date);
-
-    });
-
-
-    if (deviceArticles.length > 0) {
-
-        const mainDevice =
-            deviceArticles[0];
-
-        const sideDevices =
-            deviceArticles.slice(1, 3);
-
-
-        deviceLayout.innerHTML = `
-
-            <article class="device-main">
-
-                <a
-                    href="pages/article.html?id=${encodeURIComponent(mainDevice.id)}"
-                    class="device-main-image"
-                >
-
-                    <img
-                        src="${escapeHTML(safeContentURL(mainDevice.image) || "assets/images/og-image.jpg")}"
-                        alt="${escapeHTML(mainDevice.title)}"
-                    >
-
-                </a>
-
-
-                <div class="story-meta">
-
-                    <span>
-                        ${escapeHTML(mainDevice.categoryName)}
-                    </span>
-
-                </div>
-
-
-                <h3>
-
-                    <a
-                        href="pages/article.html?id=${encodeURIComponent(mainDevice.id)}"
-                    >
-
-                        ${escapeHTML(mainDevice.title)}
-
-                    </a>
-
-                </h3>
-
-            </article>
-
-
-            <div class="device-side">
-
-                ${sideDevices.map(function (article) {
-
-                    return `
-
-                        <article class="device-small">
-
-                            <a
-                                href="pages/article.html?id=${encodeURIComponent(article.id)}"
-                            >
-
-                                <img
-                                    src="${escapeHTML(safeContentURL(article.image) || "assets/images/og-image.jpg")}"
-                                    alt="${escapeHTML(article.title)}"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-
-                            <div>
-
-                                <span>
-                                    ${escapeHTML(article.categoryName)}
-                                </span>
-
-
-                                <h3>
-
-                                    <a
-                                        href="pages/article.html?id=${encodeURIComponent(article.id)}"
-                                    >
-
-                                        ${escapeHTML(article.title)}
-
-                                    </a>
-
-                                </h3>
-
-                            </div>
-
-                        </article>
-
-                    `;
-
-                }).join("")}
-
-            </div>
-
-        `;
-
-    }
-
-}
-
-
-// ==========================================
-// BUSINESS
-// ==========================================
-
-const businessStories =
-    document.getElementById("businessStories");
-
-
-if (
-    businessStories &&
-    typeof articles !== "undefined"
-) {
-
-    const businessArticles =
-        articles.filter(function (article) {
-
-            return article.category === "business";
-
-        });
-
-
-    businessArticles.sort(function (a, b) {
-
-        return new Date(b.date) -
-               new Date(a.date);
-
-    });
-
-
-    // The grid holds 3 slots. We fill 2 with real business stories
-    // and reserve the last one for a quiet Mantech Studio mention —
-    // same card style as the stories around it, just a different
-    // destination. This is the site's one subtle, native "ad" slot.
-    businessStories.innerHTML =
-        businessArticles
-            .slice(0, 2)
-            .map(function (article) {
-
-                return `
-
-                    <article>
-
-                        <span>
-                            ${escapeHTML(article.categoryName)}
-                        </span>
-
-
-                        <h3>
-
-                            <a
-                                href="pages/article.html?id=${encodeURIComponent(article.id)}"
-                            >
-
-                                ${escapeHTML(article.title)}
-
-                            </a>
-
-                        </h3>
-
-
-                        <a
-                            href="pages/article.html?id=${encodeURIComponent(article.id)}"
-                            class="text-link"
-                        >
-
-                            Read story →
-
-                        </a>
-
-                    </article>
-
-                `;
-
-            })
-            .join("")
-
-        +
-
-        `
-            <article class="studio-promo-card">
-
-                <span>
-                    Mantech Studio
-                </span>
-
-
-                <h3>
-
-                    <a href="pages/studio.html">
-
-                        Need a website, product or IT
-                        support? That's us too.
-
-                    </a>
-
-                </h3>
-
-
-                <a
-                    href="pages/studio.html"
-                    class="text-link"
-                >
-
-                    See our work →
-
-                </a>
-
-            </article>
-        `;
-
-}
+// The homepage sections (lead story, Trending Now, Football, Latest, South
+// Africa, the topic desks and Business) are pre-rendered into index.html by
+// scripts/build-site.js, so they work without JavaScript.
 
 
 // ==========================================
@@ -974,7 +388,7 @@ function performSearch() {
                     return `
 
                         <a
-                            href="pages/article.html?id=${encodeURIComponent(article.id)}"
+                            href="/articles/${encodeURIComponent(article.id)}/"
                             class="search-result"
                         >
 
@@ -1030,153 +444,282 @@ if (searchInput) {
 }
 
 // ==========================================================
-// Load MailerLite only on pages that contain its embedded signup form.
-const mailerLiteMount =
-    document.querySelector(".ml-embedded");
+// NEWSLETTER SIGNUP (MailerLite)
+// ==========================================================
+// The form posts to the subscribe endpoint of the MailerLite embedded form
+// "UE3dbl" (the form's action attribute). No MailerLite script is loaded:
+// the request is made here, so the site's Content-Security-Policy can stay
+// strict ('self' scripts only) and the visitor sees exactly what MailerLite
+// answered. MailerLite returns HTTP 200 for both outcomes, so success means
+// {"success": true} in the response body and nothing else. The list uses
+// double opt-in: a successful request sends a confirmation email.
+// Without JavaScript the form still submits directly to MailerLite.
+document.querySelectorAll("form[data-newsletter-form]").forEach(function (form) {
 
-if (mailerLiteMount) {
+    const section = form.closest(".newsletter-inner") || form.parentElement;
+    const input = form.querySelector('input[type="email"]');
+    const button = form.querySelector('button[type="submit"]');
+    const status = form.querySelector(".newsletter-status");
+    const consent = section.querySelector(".newsletter-consent");
+    const done = section.querySelector(".newsletter-done");
+    const reset = section.querySelector(".newsletter-reset");
+    const buttonLabel = button.textContent;
+    const storageKey = "mantechNewsletterPending";
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    let busy = false;
 
-    const mailerLiteSubscribedKey =
-        "mantechMailerLiteSubscribed";
+    form.noValidate = true;
 
-    const newsletterSection =
-        mailerLiteMount.closest(".newsletter-inner");
-
-    const newsletterConsent =
-        newsletterSection?.querySelector(".newsletter-consent");
-
-    const newsletterSubscribedStatus =
-        newsletterSection?.querySelector(".newsletter-subscribed");
-
-    const showNewsletterFormButton =
-        newsletterSection?.querySelector(".newsletter-reset");
-
-    function showSubscribedState() {
-
-        mailerLiteMount.hidden = true;
-
-        if (newsletterConsent) {
-            newsletterConsent.hidden = true;
-        }
-
-        if (newsletterSubscribedStatus) {
-            newsletterSubscribedStatus.hidden = false;
-        }
-
-        try {
-            localStorage.setItem(mailerLiteSubscribedKey, "true");
-        } catch {
-            // The form still hides for this visit when storage is unavailable.
-        }
-
-        successObserver.disconnect();
-
+    function setStatus(state, message) {
+        status.dataset.state = state;
+        status.textContent = message;
     }
 
-    const successObserver =
-        new MutationObserver(function () {
+    function showDone(focus) {
+        form.hidden = true;
+        if (consent) { consent.hidden = true; }
+        if (done) {
+            done.hidden = false;
+            if (focus) { done.focus(); }
+        }
+    }
 
-            const successPanel =
-                mailerLiteMount.querySelector(".ml-form-successBody");
+    function showForm() {
+        form.hidden = false;
+        if (consent) { consent.hidden = false; }
+        if (done) { done.hidden = true; }
+        setStatus("", "");
+        input.value = "";
+        input.removeAttribute("aria-invalid");
+        input.focus();
+    }
 
-            if (
-                successPanel &&
-                getComputedStyle(successPanel).display !== "none"
-            ) {
-                showSubscribedState();
-            }
+    function setBusy(value) {
+        busy = value;
+        button.disabled = value;
+        form.setAttribute("aria-busy", value ? "true" : "false");
+        button.textContent = value ? "Subscribing…" : buttonLabel;
+    }
 
-        });
+    // A visitor who signed up on this device sees the reminder to confirm
+    // instead of the form. This is only a local note; MailerLite holds the list.
+    try {
+        if (localStorage.getItem(storageKey) === "true") {
+            showDone(false);
+        }
+    } catch {
+        // Storage unavailable: show the form.
+    }
 
-    function loadMailerLiteForm() {
+    input.addEventListener("input", function () {
+        if (input.getAttribute("aria-invalid") === "true" && emailPattern.test(input.value.trim())) {
+            input.removeAttribute("aria-invalid");
+            setStatus("", "");
+        }
+    });
 
-        if (mailerLiteMount.dataset.mailerLiteLoaded === "true") {
+    form.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        if (busy) {
             return;
         }
 
-        mailerLiteMount.dataset.mailerLiteLoaded = "true";
+        const email = input.value.trim();
+        input.value = email;
 
-        window.ml = window.ml || function () {
-            (window.ml.q = window.ml.q || []).push(arguments);
-        };
-
-        window.ml("account", "2709829");
-
-        const mailerLiteScript =
-            document.createElement("script");
-
-        mailerLiteScript.src =
-            "https://assets.mailerlite.com/js/universal.js";
-
-        mailerLiteScript.async = true;
-
-        document.head.appendChild(mailerLiteScript);
-
-    }
-
-    let alreadySubscribed = false;
-
-    try {
-        alreadySubscribed =
-            localStorage.getItem(mailerLiteSubscribedKey) === "true";
-    } catch {
-        alreadySubscribed = false;
-    }
-
-    if (alreadySubscribed) {
-
-        mailerLiteMount.hidden = true;
-
-        if (newsletterConsent) {
-            newsletterConsent.hidden = true;
+        if (!email || !emailPattern.test(email) || !input.checkValidity()) {
+            input.setAttribute("aria-invalid", "true");
+            setStatus("error", email ? "That doesn't look like a complete email address. Check it and try again." : "Enter your email address to subscribe.");
+            input.focus();
+            return;
         }
 
-        if (newsletterSubscribedStatus) {
-            newsletterSubscribedStatus.hidden = false;
-        }
+        input.removeAttribute("aria-invalid");
+        setBusy(true);
+        setStatus("pending", "Sending your signup to MailerLite…");
 
-    } else {
+        const controller = new AbortController();
+        const timer = setTimeout(function () { controller.abort(); }, 15000);
 
-        successObserver.observe(
-            mailerLiteMount,
-            {
-                attributes: true,
-                attributeFilter: ["class", "style"],
-                childList: true,
-                subtree: true
+        try {
+            const response = await fetch(form.action, {
+                method: "POST",
+                body: new FormData(form),
+                headers: { Accept: "application/json" },
+                credentials: "omit",
+                referrerPolicy: "strict-origin-when-cross-origin",
+                signal: controller.signal
+            });
+
+            let result = null;
+            try {
+                result = await response.json();
+            } catch {
+                result = null;
             }
-        );
 
-        loadMailerLiteForm();
-
-    }
-
-    if (showNewsletterFormButton) {
-
-        showNewsletterFormButton.addEventListener(
-            "click",
-            function () {
-
+            if (response.ok && result && result.success === true) {
                 try {
-                    localStorage.removeItem(mailerLiteSubscribedKey);
+                    localStorage.setItem(storageKey, "true");
                 } catch {
-                    // The current page can still reveal the form.
+                    // The confirmation message still shows for this visit.
                 }
-
-                if (newsletterSubscribedStatus) {
-                    newsletterSubscribedStatus.hidden = true;
-                }
-
-                if (newsletterConsent) {
-                    newsletterConsent.hidden = false;
-                }
-
-                mailerLiteMount.hidden = false;
-                loadMailerLiteForm();
-
+                setStatus("success", "");
+                showDone(true);
+                return;
             }
-        );
 
+            const fieldErrors = result && result.errors && result.errors.fields;
+            const emailError = fieldErrors && Array.isArray(fieldErrors.email) ? fieldErrors.email[0] : "";
+
+            if (emailError) {
+                input.setAttribute("aria-invalid", "true");
+                setStatus("error", `MailerLite didn't accept that address: ${emailError}`);
+                input.focus();
+            } else if (response.status === 429) {
+                setStatus("error", "Too many signup attempts. Please wait a minute and try again.");
+            } else {
+                setStatus("error", "The signup wasn't accepted. Please try again in a moment.");
+            }
+
+        } catch (error) {
+            setStatus("error", error && error.name === "AbortError"
+                ? "The newsletter service took too long to answer. Please try again."
+                : "We couldn't reach the newsletter service. Check your connection and try again.");
+        } finally {
+            clearTimeout(timer);
+            setBusy(false);
+        }
+
+    });
+
+    if (reset) {
+        reset.addEventListener("click", function () {
+            try {
+                localStorage.removeItem(storageKey);
+            } catch {
+                // Nothing stored.
+            }
+            showForm();
+        });
+    }
+
+});
+
+
+// ==========================================================
+// BROKEN-IMAGE FALLBACK
+// ==========================================================
+// Story images may be hosted by publishers or image providers. If one fails
+// to load, swap in the Mantech placeholder once instead of showing a broken
+// image. (Inline onerror handlers are blocked by the page CSP.)
+// A YouTube thumbnail can also arrive as a small grey "not found" image
+// rather than an error; images with data-min-width treat that as a failure.
+// data-fallback-class swaps the class with the source (for example, removing
+// the letterbox crop when a video thumbnail falls back to the story photo).
+function applyImageFallback(image) {
+
+    if (image.dataset.fallbackApplied === "true") {
+        return;
+    }
+
+    image.dataset.fallbackApplied = "true";
+
+    if (image.dataset.fallbackClass !== undefined) {
+        image.className = image.dataset.fallbackClass;
+    }
+
+    image.src =
+        image.dataset.fallback || "/assets/images/og-image.jpg";
+
+}
+
+function checkImageWidth(image) {
+
+    const minimum =
+        Number(image.dataset.minWidth || 0);
+
+    if (minimum && image.naturalWidth && image.naturalWidth < minimum) {
+        applyImageFallback(image);
     }
 
 }
+
+document.querySelectorAll("img[data-min-width]").forEach(function (image) {
+    if (image.complete) {
+        checkImageWidth(image);
+    }
+});
+
+document.addEventListener(
+    "load",
+    function (event) {
+        if (event.target instanceof HTMLImageElement) {
+            checkImageWidth(event.target);
+        }
+    },
+    true
+);
+
+document.addEventListener(
+    "error",
+    function (event) {
+
+        if (event.target instanceof HTMLImageElement) {
+            applyImageFallback(event.target);
+        }
+
+    },
+    true
+);
+
+
+// ==========================================================
+// VIDEO EMBEDS (click to load)
+// ==========================================================
+// Article videos are official publisher uploads embedded from YouTube.
+// Nothing loads from YouTube until the reader presses play. The iframe URL
+// is built only from a validated 11-character YouTube video ID; no other
+// iframe source is ever inserted.
+document.querySelectorAll(".article-video[data-youtube-id]").forEach(function (figure) {
+
+    const videoId =
+        figure.dataset.youtubeId || "";
+
+    const playButton =
+        figure.querySelector(".article-video-play");
+
+    if (!/^[A-Za-z0-9_-]{11}$/.test(videoId) || !playButton) {
+        return;
+    }
+
+    // The control is a link to YouTube (the no-JavaScript fallback); with
+    // JavaScript it loads the privacy-enhanced embed in place instead.
+    playButton.addEventListener("click", function (event) {
+
+        event.preventDefault();
+
+        const iframe =
+            document.createElement("iframe");
+
+        iframe.src =
+            `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+
+        iframe.title =
+            figure.dataset.videoTitle || "Embedded video";
+
+        iframe.allow =
+            "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.loading = "lazy";
+
+        playButton.replaceWith(iframe);
+        iframe.focus();
+
+    });
+
+});

@@ -1,0 +1,137 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "nvidia-rtx-spark-desktops-on-sale",
+    "title": "Nvidia's RTX Spark Mini Desktops Are on Sale: What They Are and Who They're For",
+    "description": "Compact Windows PCs from ASUS, Dell and MSI pair Nvidia's Grace CPU with a Blackwell GPU and up to 128GB of memory, aimed at running AI locally.",
+    "category": "devices",
+    "topics": [
+      "artificial-intelligence"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Nvidia's push into Windows PCs has reached the desktop. Compact desktops built on its RTX Spark platform went on sale from ASUS, Dell and MSI on 18 November, Nvidia said, joining the RTX Spark laptops that arrived in October. Mini PCs from Acer, GIGABYTE and HP are coming, along with Microsoft's Surface RTX Spark Dev Box."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "_tsiWjmWEZ8",
+        "title": "NVIDIA RTX Spark | A New Beginning for Windows PCs",
+        "publisher": "NVIDIA",
+        "url": "https://www.youtube.com/watch?v=_tsiWjmWEZ8",
+        "channelUrl": "https://www.youtube.com/@NVIDIA",
+        "relevance": "NVIDIA's own introduction to RTX Spark, the chip platform in the compact desktops this story covers.",
+        "attribution": "Video: \"NVIDIA RTX Spark | A New Beginning for Windows PCs\" by NVIDIA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What is inside"
+      },
+      {
+        "type": "paragraph",
+        "text": "According to Nvidia, the desktops pair a 20-core Nvidia Grace CPU with a Blackwell RTX GPU with 6,144 CUDA cores and up to 128GB of unified memory, rated at up to 1 petaflop of AI performance, with 10-gigabit Ethernet. Nvidia says that is enough to run AI models with 120 billion parameters on the machine itself."
+      },
+      {
+        "type": "heading",
+        "text": "Who they are for"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nvidia is pitching them as always-on boxes for developers, creators and AI enthusiasts: machines that keep local AI agents and scheduled tasks running while a laptop travels. Running supported models locally keeps code and files on the PC and avoids per-token cloud charges for those tasks, it says. Adobe's Illustrator and InDesign now run natively on RTX Spark's Arm-based chip, and Blender 5.3 adds Nvidia's DLSS Ray Reconstruction to its viewport."
+      },
+      {
+        "type": "heading",
+        "text": "The price"
+      },
+      {
+        "type": "paragraph",
+        "text": "They are not cheap. The ASUS ProArt GR1X starts at $4,499, and MSI's EdgeMesa N AI+ costs $4,399 with 64GB of memory and $7,499 with 128GB, The Next Web reported, citing Notebookcheck. Reported prices for the MSI machine vary between outlets, and Nvidia's announcement lists none. South African pricing and availability have not been announced."
+      },
+      {
+        "type": "paragraph",
+        "text": "Windows Central's review of the ASUS model, as summarised by The Next Web, found graphics performance up to 22% higher than the laptop chip but only about 5% more processor speed, for about $700 more than RTX Spark laptops."
+      },
+      {
+        "type": "paragraph",
+        "text": "The desktops arrive a month after the platform's first laptops. RTX Spark was unveiled at Computex in June, and the first RTX Spark laptops went on sale in October from $2,599, including Microsoft's Surface Laptop Ultra, The Next Web reported. Microsoft is also widening support for local AI on Windows: at its Ignite conference it said developers can now run GGUF-format models from Hugging Face inside Windows ML, according to Nvidia."
+      },
+      {
+        "type": "source",
+        "text": "NVIDIA blog: NVIDIA RTX Spark compact desktops out now (November 18, 2026)",
+        "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/"
+      },
+      {
+        "type": "source",
+        "text": "The Next Web: Nvidia's RTX Spark mini PCs go on sale for local AI, from $4,399 (November 18, 2026)",
+        "url": "https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/nvidia-rtx-spark-desktops-on-sale.jpg",
+      "alt": "A server board carrying eight Nvidia Blackwell GPUs",
+      "creditText": "Nvidia B200 GPU board, Javils00 via Wikimedia Commons, CC0 (illustrative image: a data-centre Blackwell board, not an RTX Spark desktop)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+      "rights": "public-domain"
+    },
+    "researchNotes": "Specs, availability, partners and software from Nvidia's own blog post (read 4 December 2026). Prices from The Next Web (citing Notebookcheck) and Windows Central's review via The Next Web, attributed; search results showed conflicting MSI prices, so the variance is flagged in the text. South African availability not found. Image is CC0 (recorded as public-domain) and is illustrative.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "NVIDIA RTX Spark | A New Beginning for Windows PCs",
+        "publisher": "NVIDIA",
+        "channelUrl": "https://www.youtube.com/@NVIDIA",
+        "videoId": "_tsiWjmWEZ8",
+        "url": "https://www.youtube.com/watch?v=_tsiWjmWEZ8",
+        "relevance": "NVIDIA's own introduction to RTX Spark, the chip platform in the compact desktops this story covers.",
+        "attribution": "Video: \"NVIDIA RTX Spark | A New Beginning for Windows PCs\" by NVIDIA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCHuiy8bXnmK5nisYHUd1J5g",
+        "uploaded": "2026-10-16",
+        "length": "1:15"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Nvidia RTX Spark mini PC\", \"Nvidia RTX Spark launch Asus Dell MSI\": NVIDIA _tsiWjmWEZ8, NVIDIA GeForce En5vhDNLspU, ASUS S19t_3p5cyA, plus reviewer channels."
+    ],
+    "rejectedCandidates": [
+      "ASUS S19t_3p5cyA: official, verified embeddable; covers ASUS's ProArt range only. Good alternative.",
+      "ETA PRIME, KitGuruTech, Linus Tech Tips, Tech Notice: independent reviewers, not the publisher. Rejected for the mandatory slot."
+    ],
+    "concerns": [
+      "A promotional video from Nvidia itself; it introduces the platform, not the desktops specifically."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "NVIDIA blog: NVIDIA RTX Spark compact desktops out now (November 18, 2026)",
+      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/"
+    },
+    {
+      "title": "The Next Web: Nvidia's RTX Spark mini PCs go on sale for local AI, from $4,399 (November 18, 2026)",
+      "url": "https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

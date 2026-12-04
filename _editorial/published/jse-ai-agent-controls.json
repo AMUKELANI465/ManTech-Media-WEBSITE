@@ -1,0 +1,187 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "merge",
+    "keepId": "jse-ai-agent-controls",
+    "replaces": [
+      "jse-ai-agent-controls",
+      "vodacom-ai-and-enterprise-controls"
+    ],
+    "onApproval": [
+      "Replace the text of jse-ai-agent-controls with the article below (same ID and URL), adding an 'updated' date and a short editor's note.",
+      "Retire vodacom-ai-and-enterprise-controls (its ID names Vodacom, but the story is about the JSE) and forward /articles/vodacom-ai-and-enterprise-controls/ and its old ?id= URL to /articles/jse-ai-agent-controls/.",
+      "Nothing is changed until the editor approves this exact text."
+    ]
+  },
+  "overlap": [
+    "Both stories rely on the same single source: Alicia Greenwood's TechCentral column of 30 October 2026.",
+    "Both report the same facts: agents tested on market data, outputs limited to advisory/informational use, controls tested first, outcomes measured rather than pilots counted, and 'experimentation should not create an obligation to implement'.",
+    "Both used the same TechCentral photograph."
+  ],
+  "uniqueRetained": [
+    "From vodacom-ai-and-enterprise-controls: the specific controls being tested (identity, access, data governance, audit); AI competing for capital like other investments; the questions to ask before granting access (who approves, what is logged, how errors are reversed, who is accountable).",
+    "From jse-ai-agent-controls: least-privilege permissions, logging, human accountability and expanding autonomy only once safeguards are clear; the gap between expected autonomy and controls in place.",
+    "Added from the source and not in either story: the three current JSE uses of AI, the equity-trade data detail, the McKinsey and BCG figures Greenwood cited, the forum examples, and the 58-fold cost example."
+  ],
+  "removedRepetition": [
+    "The advisory-only description, repeated in both stories, now appears once.",
+    "Two near-identical closing checklists are merged into one analysis paragraph."
+  ],
+  "unsupportedOrUnverified": [
+    "McKinsey 2026 State of AI figures (80% / 37%) and BCG figures (AI spending tripled to 3.3% of revenue; 80% outside IT budgets; 42% expect autonomous agents by 2030; 5% have controls): verified only as cited in Greenwood's column. The underlying reports were not checked. The article says so. Verify against the original reports or keep the attribution.",
+    "Forum examples (half of servicing interactions moved to AI; 95% fewer fraud losses; US$100m savings; costs up 58-fold then down 90%): unnamed companies' own claims as relayed by Greenwood. Labelled as such.",
+    "There is no JSE press release or independent report on the agent trial. The single source is the executive's own account, labelled as an opinion column.",
+    "Removed from the old stories: nothing unsupported was found, but the old phrase 'figures and examples cited in an opinion article' was vague and has been replaced with specific attribution."
+  ],
+  "article": {
+    "id": "jse-ai-agent-controls",
+    "title": "The JSE Is Testing AI Agents, but Only as Advisers for Now",
+    "description": "The exchange's COO says its AI agents are limited to advisory output while controls are tested, and that AI projects must prove business value.",
+    "category": "business",
+    "topics": [
+      "artificial-intelligence",
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Alicia Greenwood, the JSE's chief operating officer, has set out how the exchange is approaching agentic AI, and the short version is caution by design. In an opinion column published by TechCentral on 30 October 2026, she wrote that the JSE is testing how AI agents could securely interrogate market data, starting with equity-trade data. Before that capability is allowed to scale, the exchange is testing the identity, access, data-governance and audit controls around it, and the agents' outputs are limited to advisory and informational purposes."
+      },
+      {
+        "type": "paragraph",
+        "text": "The distinction she draws is between a tool that helps an employee research or draft something and an agent that can take an action inside a market process. Markets depend on confidence in the integrity of their infrastructure, information and decision-making, she argued, so controls have to tighten as autonomy grows."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "K64Uwn80CyE",
+        "title": "Finance leaders weigh promise and risks of agentic AI",
+        "publisher": "Reuters",
+        "url": "https://www.youtube.com/watch?v=K64Uwn80CyE",
+        "channelUrl": "https://www.youtube.com/@Reuters",
+        "relevance": "Reuters report from the Singapore FinTech Festival (November 2026) on financial-sector executives weighing agentic AI against trust, security and fraud risks: the same controls-before-autonomy question Greenwood raises.",
+        "attribution": "Video: \"Finance leaders weigh promise and risks of agentic AI\" by Reuters, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "quote",
+        "text": "As autonomy increases, the boundaries within which AI can operate, the ability to audit its actions and human accountability for the outcomes all need to become correspondingly stronger.",
+        "attribution": "Alicia Greenwood, JSE chief operating officer, in TechCentral",
+        "url": "https://techcentral.co.za/jse-ai-agents-governance-alicia-greenwood/287872/"
+      },
+      {
+        "type": "heading",
+        "text": "Where the JSE says it already uses AI"
+      },
+      {
+        "type": "paragraph",
+        "text": "Greenwood described three kinds of use. Generic productivity tools are available across the organisation and, she wrote, are materially improving the productivity and quality of specific tasks. AI is also helping to modernise one of the JSE's core exchange systems by analysing complex legacy code, deriving business requirements and generating test cases. A third initiative is exploring how AI can extract and interpret information from public sources and announcements more efficiently."
+      },
+      {
+        "type": "heading",
+        "text": "Counting pilots is not the same as measuring value"
+      },
+      {
+        "type": "paragraph",
+        "text": "Her central argument is that adoption is easy to measure and value is not. She cited McKinsey's 2026 State of AI survey, in which 80% of respondents said AI had improved their individual productivity but only 37% reported any impact on earnings before interest and tax. She also cited a Boston Consulting Group estimate that corporate AI spending has more than tripled in two years to 3.3% of revenue, with 80% of it now outside enterprise IT budgets. Mantech Media has not independently checked these survey figures; they are reported here as Greenwood cited them."
+      },
+      {
+        "type": "paragraph",
+        "text": "As the sums grow, she argued, AI should compete for capital like any other strategic investment. That means defining the intended outcome, whether lower costs, higher revenue, better client experience, better risk management or new products, and then checking whether it was achieved, rather than counting use cases, licences or users."
+      },
+      {
+        "type": "paragraph",
+        "text": "She pointed to examples shared at the JSE's Future Competitiveness Forum. A large South African financial services group reported that about half of the servicing interactions in one of its businesses moved from voice to AI within three months, and that AI contributed to a 95% reduction in client fraud losses in certain areas. A technology investor cited about US$100 million in AI-related cost savings at one portfolio company. The companies were not named and the figures are their own: examples, not audited results."
+      },
+      {
+        "type": "paragraph",
+        "text": "Scale can change the economics, too. One technology investor at the forum said its AI costs rose 58-fold in a year as usage expanded, before optimisation cut them by 90% while, by its account, maintaining product quality. A pilot's economics, Greenwood wrote, may look very different at enterprise scale."
+      },
+      {
+        "type": "heading",
+        "text": "The governance gap"
+      },
+      {
+        "type": "paragraph",
+        "text": "Greenwood cited a second BCG finding: 42% of companies expect AI agents to act autonomously, without human approval, by 2030, yet only 5% have the relevant controls in place. The JSE's response, as she describes it, is to start with the business outcome rather than the technology, and to defer projects where questions about data, legal considerations, implementation costs or the business case have not been resolved. \"Experimentation should not create an obligation to implement,\" she wrote."
+      },
+      {
+        "type": "heading",
+        "text": "Analysis: questions to ask before an agent can act"
+      },
+      {
+        "type": "paragraph",
+        "text": "The JSE's approach translates into a short set of questions any organisation can ask before an agent touches customer data, market systems or payments. Who approves an action the agent proposes? What is logged, and who reviews the log? How is a wrong action reversed? Which person is accountable for the outcome? And what measurable result is the project meant to deliver, at what cost once usage grows?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The limits of this account matter as well. It is one executive's description of her own organisation's work, published as an opinion column; the JSE has not published results from its agent trials, and the forum examples come from unnamed companies. What it does offer is a clear benchmark: an agent that advises while its controls are tested is a different proposition from one that acts on its own."
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Alicia Greenwood (JSE COO), opinion column on AI value and agent governance (October 30, 2026)",
+        "url": "https://techcentral.co.za/jse-ai-agents-governance-alicia-greenwood/287872/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/jse-ai-agent-controls.jpg",
+      "alt": "The Johannesburg Stock Exchange building at Exchange Square in Sandton, photographed from street level",
+      "creditText": "Johannesburg Stock Exchange building, Andres de Wet via Wikimedia Commons, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Johannesburg_Stock_Exchange.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Merged from jse-ai-agent-controls and vodacom-ai-and-enterprise-controls. Every factual statement was checked against the full text of the TechCentral column (fetched 4 December 2026). Survey figures are attributed and were not independently verified.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission; it re-runs the oEmbed check.",
+    "videos": [
+      {
+        "title": "Finance leaders weigh promise and risks of agentic AI",
+        "publisher": "Reuters",
+        "channelUrl": "https://www.youtube.com/@Reuters",
+        "videoId": "K64Uwn80CyE",
+        "url": "https://www.youtube.com/watch?v=K64Uwn80CyE",
+        "relevance": "Reuters report from the Singapore FinTech Festival (November 2026) on financial-sector executives weighing agentic AI against trust, security and fraud risks: the same controls-before-autonomy question Greenwood raises.",
+        "attribution": "Video: \"Finance leaders weigh promise and risks of agentic AI\" by Reuters, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
+        "uploaded": "2026-11-19",
+        "length": "1:58"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed (https://www.youtube.com/oembed) returned HTTP 200 with the author name and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"JSE Alicia Greenwood AI\" — no JSE or Greenwood video; results were unrelated AI talks.",
+      "YouTube: \"Johannesburg Stock Exchange artificial intelligence\" — older SABC/BusinessDayTV items about the Optasia listing (2025), not this story.",
+      "YouTube: \"JSE Future Competitiveness Forum\" — official JSE channel has investment-forum streams but no Future Competitiveness Forum video.",
+      "YouTube: \"JSE Limited AI agents\" — generic tutorials only.",
+      "YouTube: \"Alicia Greenwood JSE\" — FSCA South Africa panel (eL41w4z5Qwo, 1:01:45, about South African financial markets; not about AI agents).",
+      "YouTube: \"agentic AI governance financial markets South Africa\" — Reuters K64Uwn80CyE selected."
+    ],
+    "rejectedCandidates": [
+      "FSCA South Africa eL41w4z5Qwo: official regulator channel, but an hour-long general markets panel uploaded about five months before the column. Its title does not mention AI and its content was not reviewed for AI-agent discussion.",
+      "Explainer and tutorial channels (not news publishers, not about the JSE)."
+    ],
+    "concerns": [
+      "Relevance is thematic, not specific: the Reuters video covers finance executives at the Singapore FinTech Festival, not the JSE or Alicia Greenwood. No JSE, Greenwood or TechCentral video about the agent trial was found. The editor should decide whether this is relevant enough or grant an exception instead."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story, is the publisher's own upload, and is not presented as Mantech Media footage."
+  },
+  "sources": [
+    {
+      "title": "TechCentral: Alicia Greenwood (JSE COO), opinion column on AI value and agent governance (October 30, 2026)",
+      "url": "https://techcentral.co.za/jse-ai-agents-governance-alicia-greenwood/287872/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

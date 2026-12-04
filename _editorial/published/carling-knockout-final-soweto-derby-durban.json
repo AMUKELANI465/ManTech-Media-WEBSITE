@@ -1,0 +1,162 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk (or scripts/import-approved.js after the desk export). Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "carling-knockout-final-soweto-derby-durban",
+    "title": "Chiefs and Pirates Meet in a Durban Cup Final as Sundowns Lead the League",
+    "description": "Kaizer Chiefs face Orlando Pirates in the Carling Knockout final on 12 December, while Mamelodi Sundowns lead the Betway Premiership.",
+    "category": "south-african-football",
+    "topics": [
+      "football",
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The first trophy of the South African season will be decided by a Soweto derby. Kaizer Chiefs and Orlando Pirates meet in the Carling Knockout final on Saturday 12 December at Moses Mabhida Stadium in Durban, a fixture reported by both SABC News and The National."
+      },
+      {
+        "type": "paragraph",
+        "text": "The two finalists arrive in very different form. SABC News reported that Pirates, the defending champions, reached the final without conceding a goal, while Chiefs \"battled through two tight knockout rounds\". The tightest of those was the semi-final against Mamelodi Sundowns at Loftus Versfeld, which Chiefs won to knock the league leaders out of the competition. SuperSport's official highlights of that semi-final are on its YouTube channel."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "k5mpuFJMDpw",
+        "title": "Battle for the Carling Knockout Cup",
+        "publisher": "SABC News",
+        "url": "https://www.youtube.com/watch?v=k5mpuFJMDpw",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "relevance": "SABC News preview (4 December 2026) of the Carling Knockout final between Orlando Pirates and Kaizer Chiefs on 12 December at Moses Mabhida Stadium, the match this story previews.",
+        "attribution": "Video: \"Battle for the Carling Knockout Cup\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Chiefs' form problem"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiefs' cup run sits awkwardly beside their league form. The National reported that Fernando da Cruz's side arrived in Durban after a 1-0 defeat to Chippa United in Gqeberha, extending a winless run in the Betway Premiership to five matches, three draws and two defeats. Chiefs are sixth on 14 points from 10 matches."
+      },
+      {
+        "type": "paragraph",
+        "text": "The final is part of what The National called a \"defining 10-day spell\" in Durban for da Cruz. Chiefs play Milford FC at Chatsworth Stadium this weekend (The National lists Saturday at 3.30pm; fixture times can change, so check the PSL's official listing), then the final on 12 December, and then return to Moses Mabhida to host TS Galaxy in the league on 15 December."
+      },
+      {
+        "type": "heading",
+        "text": "The title race: Sundowns ahead, Pirates with a game in hand"
+      },
+      {
+        "type": "paragraph",
+        "text": "In the league, Mamelodi Sundowns lead with 29 points from 11 matches, from nine wins and two draws, having scored 32 goals and conceded 10, the best goal difference in the division. Pirates, who won the 2025/26 league title by a point from Sundowns, are one point behind with a game in hand. Their league match this weekend, against Stellenbosch, has been postponed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Miguel Cardoso's Sundowns beat Kruger United 5-1 last weekend and host Polokwane City at Loftus Versfeld on Saturday at 6pm. Polokwane are 12th, with eight points from 10 matches and one win all season, according to The National. Behind the top two, AmaZulu are third with 22 points from nine matches, and Milford FC, Chiefs' opponents this weekend, are fourth with 18 from 10."
+      },
+      {
+        "type": "heading",
+        "text": "What to watch"
+      },
+      {
+        "type": "paragraph",
+        "text": "For Chiefs, the final is a chance to win a trophy against their oldest rivals while their league campaign stalls. For Pirates, it is a chance to retain a cup they have defended without conceding. And the league table means the weekend before the final matters as well: a Sundowns win over Polokwane would put them four points clear, with Pirates still holding their game in hand."
+      },
+      {
+        "type": "source",
+        "text": "The National: Kaizer Chiefs face defining Durban test as Mamelodi Sundowns host Polokwane City, by Smiso Msomi (December 4, 2026)",
+        "url": "https://thenational.co.za/sport/2026-12-04-kaizer-chiefs-face-defining-durban-test-as-mamelodi-sundowns-host-polokwane-city/"
+      },
+      {
+        "type": "source",
+        "text": "The National: Mamelodi Sundowns eye bigger lead as Kaizer Chiefs face tricky Milford FC test, by Lance Fredericks (December 4, 2026)",
+        "url": "https://thenational.co.za/sport/2026-12-04-mamelodi-sundowns-eye-bigger-lead-as-kaizer-chiefs-face-tricky-milford-fc-test-in-betway-premiership/"
+      },
+      {
+        "type": "source",
+        "text": "SABC News (official YouTube channel): Battle for the Carling Knockout Cup (December 4, 2026)",
+        "url": "https://www.youtube.com/watch?v=k5mpuFJMDpw"
+      },
+      {
+        "type": "source",
+        "text": "SuperSport (official YouTube channel): Mamelodi Sundowns v Kaizer Chiefs, Carling Knockout semi-final highlights (November 22, 2026)",
+        "url": "https://www.youtube.com/watch?v=jiqxaKbu3oM"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/carling-knockout-final-soweto-derby-durban.jpg",
+      "alt": "The empty pitch and white roof of Moses Mabhida Stadium in Durban, seen from low inside the bowl on a sunny day with the arch overhead",
+      "creditText": "Moses Mabhida Stadium, Durban, South African Tourism via Wikimedia Commons, CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Moses_Mabhida_Stadium,_Durban,_KwaZulu-Natal,_South_Africa_(20504803572).jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Final date, venue and pairing confirmed by two independent publishers (The National's 4 December reports and SABC News's 4 December video description). Standings, form, coaches and fixtures from The National's two 4 December reports (different authors). 'Reached the final without conceding' and 'two tight knockout rounds' from SABC News, attributed. The 2025/26 title by one point is from Wikipedia's Soweto-derby/Premiership articles via search and should be confirmed against the PSL before approval. Not included because they could not be verified: the semi-final score (only unofficial uploads state 2-1; SuperSport's highlights title gives no score), the kick-off time of the final, Pirates' coach, and Sundowns' reported FIFA Intercontinental Cup fixture changes (Kickoff's page returned 403). Inconsistency noted: SuperSport's fixture list (via search) showed Milford v Chiefs on Friday 4 December at 13:30, while The National lists Saturday at 3.30pm, so the text tells readers to check the PSL listing. The National's second report says Chiefs are '14 points behind Sundowns', which does not match 29 v 14; not used.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Battle for the Carling Knockout Cup",
+        "publisher": "SABC News",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "videoId": "k5mpuFJMDpw",
+        "url": "https://www.youtube.com/watch?v=k5mpuFJMDpw",
+        "relevance": "SABC News preview (4 December 2026) of the Carling Knockout final between Orlando Pirates and Kaizer Chiefs on 12 December at Moses Mabhida Stadium, the match this story previews.",
+        "attribution": "Video: \"Battle for the Carling Knockout Cup\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+        "uploaded": "2026-12-04",
+        "length": "8:10"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Carling Knockout final Kaizer Chiefs Orlando Pirates\": SABC News k5mpuFJMDpw selected; other results were old finals or unofficial uploads.",
+      "YouTube: \"Kaizer Chiefs Mamelodi Sundowns Carling Knockout semi-final highlights\": SuperSport jiqxaKbu3oM (official, embeddable; used as a source).",
+      "YouTube: \"Mamelodi Sundowns Kruger United highlights\": SuperSport h4L1YlvbV4M (official, embeddable; not used)."
+    ],
+    "rejectedCandidates": [
+      "SuperSport jiqxaKbu3oM (semi-final highlights): official and embeddable, a good second video; SABC chosen because it previews the final itself. Note that SuperSport's video is geo-limited to 49 countries (South Africa included).",
+      "NTOKOTO, Diski Premiership, LYRON SPORTS, PitchsideTV, Full Match and other channels: unauthorised re-uploads of broadcast footage. Rejected."
+    ],
+    "concerns": [
+      "The SABC video features Itumeleng Khune, described by SABC as a Carling ambassador (the competition sponsor). It is news coverage, but the editor may want to note the sponsor link."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "The National: Kaizer Chiefs face defining Durban test as Mamelodi Sundowns host Polokwane City, by Smiso Msomi (December 4, 2026)",
+      "url": "https://thenational.co.za/sport/2026-12-04-kaizer-chiefs-face-defining-durban-test-as-mamelodi-sundowns-host-polokwane-city/"
+    },
+    {
+      "title": "The National: Mamelodi Sundowns eye bigger lead as Kaizer Chiefs face tricky Milford FC test, by Lance Fredericks (December 4, 2026)",
+      "url": "https://thenational.co.za/sport/2026-12-04-mamelodi-sundowns-eye-bigger-lead-as-kaizer-chiefs-face-tricky-milford-fc-test-in-betway-premiership/"
+    },
+    {
+      "title": "SABC News (official YouTube channel): Battle for the Carling Knockout Cup (December 4, 2026)",
+      "url": "https://www.youtube.com/watch?v=k5mpuFJMDpw"
+    },
+    {
+      "title": "SuperSport (official YouTube channel): Mamelodi Sundowns v Kaizer Chiefs, Carling Knockout semi-final highlights (November 22, 2026)",
+      "url": "https://www.youtube.com/watch?v=jiqxaKbu3oM"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

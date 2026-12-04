@@ -1,0 +1,151 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "bafana-bafana-afcon-2027-qualifiers-kenya",
+    "title": "Mofokeng Puts Bafana Back on Top After a Week of Drama Against Kenya",
+    "description": "A 2-2 draw in Soweto and a 2-1 win in Nairobi leave Bafana Bafana top of AFCON 2027 qualifying Group D with Guinea and Eritrea still to play.",
+    "category": "international-football",
+    "topics": [
+      "football",
+      "south-african-football",
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Bafana Bafana go into the new year top of their Africa Cup of Nations qualifying group, thanks largely to Relebohile Mofokeng. Over a double-header against Kenya in November, Pitso Mosimane's side dropped their first points of the campaign at home and then won away, with Mofokeng scoring in both matches."
+      },
+      {
+        "type": "heading",
+        "text": "Soweto: a lead lost late"
+      },
+      {
+        "type": "paragraph",
+        "text": "The first match, on Friday 13 November at Orlando Amstel Arena in Soweto, ended 2-2. PanAfrica Football reported that South Africa led through an own goal by Amos Wanjala in the ninth minute, Michael Olunga equalised in the 35th, and Mofokeng restored the lead in the 77th minute before Kenya equalised in the dying minutes. It was the first time South Africa had dropped points in the group, after wins over Guinea and Eritrea."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "2RysFLcEYWY",
+        "title": "South Africa v Kenya | Match Highlights | Africa Cup Of Nations Qualifier",
+        "publisher": "SuperSport",
+        "url": "https://www.youtube.com/watch?v=2RysFLcEYWY",
+        "channelUrl": "https://www.youtube.com/@supersport",
+        "relevance": "SuperSport's official highlights of Bafana Bafana's 2-2 draw with Kenya at Orlando Amstel Arena on 13 November 2026, the first of the two qualifiers this story covers.",
+        "attribution": "Video: \"South Africa v Kenya | Match Highlights | Africa Cup Of Nations Qualifier\" by SuperSport, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Nairobi: Mofokeng's double"
+      },
+      {
+        "type": "paragraph",
+        "text": "The return match in Nairobi on Tuesday 17 November went South Africa's way. ESPN reported that Mofokeng scored in the 68th and 86th minutes, and that Ryan Ogam pulled a goal back for Kenya three minutes later, but \"South Africa held on for a vital three points\". Kenya were then coached by former Bafana striker Benni McCarthy, who left the post on 1 December when the Football Kenya Federation parted ways with him."
+      },
+      {
+        "type": "paragraph",
+        "text": "ESPN reported that South Africa went into the match with seven points from three games and that Guinea had nine from four. The win, it said, sent Bafana \"back to the top of Group D\", which by those figures puts them on 10 points from four games, one ahead of Guinea."
+      },
+      {
+        "type": "heading",
+        "text": "What Bafana still need"
+      },
+      {
+        "type": "paragraph",
+        "text": "The final two qualifiers are in the March international break: Guinea away and Eritrea at home. Kenya will qualify automatically as co-hosts of the 2027 tournament with Tanzania and Uganda, so, according to ESPN, Mosimane's side need to finish above Guinea and Eritrea to secure their place. The trip to Guinea, the only other side with a realistic chance of first place, is likely to decide the group."
+      },
+      {
+        "type": "paragraph",
+        "text": "For Mofokeng, the double-header confirmed his importance. He scored three of South Africa's four goals across the two matches against Kenya, with the other coming from a Kenyan own goal."
+      },
+      {
+        "type": "source",
+        "text": "ESPN: Kenya vs South Africa, Bafana's AFCON qualifying win as it happened, by Leonard Solms (November 17, 2026)",
+        "url": "https://www.espn.com/espn/story/_/id/50510841/kenya-vs-south-africa-bafana-afcon-qualifying-win-happened"
+      },
+      {
+        "type": "source",
+        "text": "PanAfrica Football: Kenya net last-gasp goal to hold Bafana to frustrating draw, by Ace Ndlovu (November 13, 2026)",
+        "url": "https://panafricafootball.com/article/bafana-bafana-kenya-draw"
+      },
+      {
+        "type": "source",
+        "text": "Vodacom Soccer: Kenya vs Bafana Bafana, five takeaways from the AFCON 2027 qualifiers return clash, by Spelz Mbuyisa (November 18, 2026)",
+        "url": "https://vodacomsoccer.com/news/kenya-vs-bafana-bafana-five-takeaways-from-afcon-2027-qualifiers-return-clash"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/bafana-bafana-afcon-2027-qualifiers-kenya.jpg",
+      "alt": "An earlier Bafana Bafana squad in yellow and green kit posing for a team photo with coaching staff in green tracksuits",
+      "creditText": "Bafana Bafana squad before an earlier AFCON qualifier in Durban, Joshmsmith86 via Wikimedia Commons, CC BY-SA 4.0 (archive photo; not the current squad)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Bafana_joshua_smith.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "First match (2-2; Wanjala own goal 9', Olunga 35', Mofokeng 77', Kenya late equaliser with no scorer given) from PanAfrica Football; search snippets disagreed on the late scorer, so none is named. Second match (Mofokeng 68', 86'; Ogam about 89') from ESPN. Points: SA 7 from 3 before the Nairobi match and Guinea 9 from 4 are ESPN's; 10 points is Mantech's arithmetic and is worded as such. Co-hosts and the March fixtures from ESPN. 'The trip to Guinea ... is likely to decide the group' is analysis. News24 and Briefly reports returned 403 and were not read. Eritrea's points were not found.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "South Africa v Kenya | Match Highlights | Africa Cup Of Nations Qualifier",
+        "publisher": "SuperSport",
+        "channelUrl": "https://www.youtube.com/@supersport",
+        "videoId": "2RysFLcEYWY",
+        "url": "https://www.youtube.com/watch?v=2RysFLcEYWY",
+        "relevance": "SuperSport's official highlights of Bafana Bafana's 2-2 draw with Kenya at Orlando Amstel Arena on 13 November 2026, the first of the two qualifiers this story covers.",
+        "attribution": "Video: \"South Africa v Kenya | Match Highlights | Africa Cup Of Nations Qualifier\" by SuperSport, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UCZH6G3Z5XINU6r92QN1l5Lw",
+        "uploaded": "2026-11-14",
+        "length": "6:54"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Kenya South Africa AFCON qualifier highlights Mofokeng\": no results.",
+      "YouTube: \"Kenya vs Bafana Bafana highlights\", \"Bafana Bafana Kenya Nairobi Mofokeng\": only unauthorised uploads.",
+      "YouTube: \"SABC News Bafana Bafana Kenya\": SABC News reports and SuperSport 2RysFLcEYWY found; SuperSport selected."
+    ],
+    "rejectedCandidates": [
+      "SABC News fwTW_pCANu4 (studio discussion of the draw): official and embeddable; a reasonable alternative.",
+      "Full Match, only90mins AFRICA, NTOKOTO, Diski Premiership, Diski' Nation and others: unauthorised re-uploads, including full matches. Rejected.",
+      "No official highlights of the Nairobi match were found from SuperSport, CAF TV or SABC in these searches."
+    ],
+    "concerns": [
+      "SuperSport's video covers only the first (Soweto) match. It is geo-limited to 49 countries (South Africa included)."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "ESPN: Kenya vs South Africa, Bafana's AFCON qualifying win as it happened, by Leonard Solms (November 17, 2026)",
+      "url": "https://www.espn.com/espn/story/_/id/50510841/kenya-vs-south-africa-bafana-afcon-qualifying-win-happened"
+    },
+    {
+      "title": "PanAfrica Football: Kenya net last-gasp goal to hold Bafana to frustrating draw, by Ace Ndlovu (November 13, 2026)",
+      "url": "https://panafricafootball.com/article/bafana-bafana-kenya-draw"
+    },
+    {
+      "title": "Vodacom Soccer: Kenya vs Bafana Bafana, five takeaways from the AFCON 2027 qualifiers return clash, by Spelz Mbuyisa (November 18, 2026)",
+      "url": "https://vodacomsoccer.com/news/kenya-vs-bafana-bafana-five-takeaways-from-afcon-2027-qualifiers-return-clash"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "financial-regulators-ai-discussion-paper",
+    "title": "SA Financial Regulators Ask How AI in Banking and Insurance Should Be Governed",
+    "description": "The FSCA, Prudential Authority and Reserve Bank have published a discussion paper on AI in finance. Comments close on 26 February 2027.",
+    "category": "business",
+    "topics": [
+      "artificial-intelligence",
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "South Africa's financial regulators want to know how artificial intelligence used by banks, insurers and investment firms should be governed, and whether a handful of AI providers have become too important to the financial system."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Financial Sector Conduct Authority (FSCA), the Prudential Authority (PA) and the South African Reserve Bank have published a discussion paper, \"Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector\". They invite written submissions from financial institutions, industry bodies, technology providers, academics, civil society and individuals by Friday 26 February 2027."
+      },
+      {
+        "type": "heading",
+        "text": "What the regulators found"
+      },
+      {
+        "type": "paragraph",
+        "text": "The paper builds on a 2024 survey in which the FSCA and PA questioned more than 2 080 financial institutions, 220 of which reported active AI adoption. It describes a sector \"adopting AI at pace, deriving benefits, and simultaneously grappling with governance gaps that are difficult to ignore\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "The gaps are specific. According to the paper, only 30% of AI-adopting institutions have board-level oversight of AI, 28% have model-validation processes, 45% lack data-governance frameworks, and 34% use no method to explain the decisions of AI systems that may influence customer outcomes. Insufficient talent and skills is the leading barrier that is not about regulation."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "cZ2f1rmMCxQ",
+        "title": "Artificial Intelligence in the South African Financial Sector",
+        "publisher": "SAReserveBank",
+        "url": "https://www.youtube.com/watch?v=cZ2f1rmMCxQ",
+        "channelUrl": "https://www.youtube.com/@SAReserveBank",
+        "relevance": "The Reserve Bank's own explainer on the FSCA and Prudential Authority's AI survey report, the research on which the new discussion paper builds.",
+        "attribution": "Video: \"Artificial Intelligence in the South African Financial Sector\" by SAReserveBank, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Too few AI providers?"
+      },
+      {
+        "type": "paragraph",
+        "text": "One idea stands out. The paper suggests there \"may be merit in exploring whether a category of systemically important AI service providers can be identified\" in the South African financial sector, by analogy with the designation of systemically important banks, and whether such providers should face enhanced oversight. The concern is concentration: if many institutions depend on the same few model providers or cloud platforms, a failure at one could spread across the system."
+      },
+      {
+        "type": "paragraph",
+        "text": "TechCentral, which first reported the paper, said it sets out 11 considerations for comment, from a three-tier classification of AI risk to accountability, data protection under POPIA, the risks of large language models and agentic AI, cybersecurity, consumer disclosure, fairness, and whether ombud and complaints systems can cope with AI-related disputes."
+      },
+      {
+        "type": "heading",
+        "text": "Not rules, yet"
+      },
+      {
+        "type": "paragraph",
+        "text": "The paper does not make rules. The regulators say feedback will inform their decisions on future regulatory or supervisory approaches, and TechCentral reported that any formal response would go through separate consultation. For financial firms, the practical message is that board oversight, data governance and the ability to explain AI-driven decisions are where regulators have found the weakest practice, and where scrutiny is likely to start."
+      },
+      {
+        "type": "source",
+        "text": "FSCA, Prudential Authority and SARB: Discussion paper, Governance and regulatory considerations for artificial intelligence in the South African financial sector (December 2026)",
+        "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Regulators want answers on use of AI in financial sector, by Fanie van Rooyen (December 4, 2026)",
+        "url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/financial-regulators-ai-discussion-paper.jpg",
+      "alt": "The tall, dark South African Reserve Bank tower in Pretoria, photographed from street level",
+      "creditText": "South African Reserve Bank building, Pretoria, Raw stuff via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:South_African_Reserve_Bank_Building_in_Pretoria.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Title, issuers, deadline (Friday 26 February 2027), survey figures (2 080 / 220; 30%, 28%, 45%, 34%; skills as leading non-regulatory barrier) and the 'systemically important AI service providers' passage were read in the regulators' own PDF (58 pages, text extracted 4 December 2026). The list of 11 considerations is TechCentral's summary and is attributed. The 52.4% bank deployment figure in TechCentral was not found in the PDF and was not used. The publication date (1 December) is from TechCentral; the PDF says 'December 2026'.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Artificial Intelligence in the South African Financial Sector",
+        "publisher": "SAReserveBank",
+        "channelUrl": "https://www.youtube.com/@SAReserveBank",
+        "videoId": "cZ2f1rmMCxQ",
+        "url": "https://www.youtube.com/watch?v=cZ2f1rmMCxQ",
+        "relevance": "The Reserve Bank's own explainer on the FSCA and Prudential Authority's AI survey report, the research on which the new discussion paper builds.",
+        "attribution": "Video: \"Artificial Intelligence in the South African Financial Sector\" by SAReserveBank, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC9CwbgbcJT1HQoOq_EeYCQQ",
+        "uploaded": "2026-02-25",
+        "length": "3:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"AI financial sector South Africa FSCA discussion paper\": FSCA and SARB official channels; no video about the December discussion paper itself; SARB's explainer of the underlying survey report selected."
+    ],
+    "rejectedCandidates": [
+      "FSCA panels (CGJV8bsRW_4, 1:01:33) and SARB public lecture (W1dprm1BCxs, 55 min): official but long and less directly related."
+    ],
+    "concerns": [
+      "The video (February 2026) explains the survey report, not the December discussion paper. Relevant background from the regulator itself; the editor should decide whether it is close enough."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "FSCA, Prudential Authority and SARB: Discussion paper, Governance and regulatory considerations for artificial intelligence in the South African financial sector (December 2026)",
+      "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf"
+    },
+    {
+      "title": "TechCentral: Regulators want answers on use of AI in financial sector, by Fanie van Rooyen (December 4, 2026)",
+      "url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "easyequities-cyberattack-what-we-know",
+    "title": "EasyEquities Is Back Online After a Week-Long Cyberattack Outage: What We Know",
+    "description": "Purple Group says no client funds were lost and the attack was not ransomware. What happened, what is still unknown and what users should do.",
+    "category": "south-africa",
+    "topics": [
+      "business",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "EasyEquities, one of South Africa's most popular retail investment platforms, is back online after a cyberattack kept clients locked out for a week. Its owner, JSE-listed Purple Group, says no client funds were taken, but it has not yet said what information may have been exposed in the small number of accounts the attacker targeted."
+      },
+      {
+        "type": "heading",
+        "text": "What happened"
+      },
+      {
+        "type": "paragraph",
+        "text": "In a stock-exchange announcement on 27 November, Purple Group said it had identified \"a cybersecurity incident involving unauthorised access to part of its systems\" on 25 November, activated its incident-response plans and taken EasyEquities and associated platforms offline as a precaution. It said all client funds were accounted for and that the relevant regulators had been notified."
+      },
+      {
+        "type": "paragraph",
+        "text": "A second announcement on 30 November said the group had confirmed that assets and positions in client accounts matched the records of the custodian and the central securities depository. \"While a small number of accounts (approximately 0.03% of registered client accounts across the platforms) were accessed or targeted, no client funds were impacted,\" it said, adding that the incident \"was not a ransomware attack\" and that its data was not encrypted. Restoration began in stages."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "A5kQ8KWM8CY",
+        "title": "WATCH: EasyEquities restores access following cyberattack – what's next?",
+        "publisher": "BusinessDayTV",
+        "url": "https://www.youtube.com/watch?v=A5kQ8KWM8CY",
+        "channelUrl": "https://www.youtube.com/@BusinessDayTelevision",
+        "relevance": "Business Day TV interview (3 December 2026) with Purple Group CEO Charles Savage about restoring EasyEquities after the cyberattack this story reports.",
+        "attribution": "Video: \"WATCH: EasyEquities restores access following cyberattack – what's next?\" by BusinessDayTV, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Back online, with conditions"
+      },
+      {
+        "type": "paragraph",
+        "text": "TechCentral reported that clients could log in again on the morning of Wednesday 2 December, and that the login page asked them to reset their passwords and set up two-factor authentication. In an email to clients quoted by TechCentral, Purple Group CEO Charles Savage said the attacker had looked up or targeted an estimated 0.015% of 3.2 million registered client accounts, half the earlier estimate, and that those clients would be contacted directly. Withdrawals reopen in stages as each payment provider is tested."
+      },
+      {
+        "type": "quote",
+        "text": "Restoring access has taken longer than any of us wanted. I'm sorry for the frustration this has caused many of you.",
+        "attribution": "Charles Savage, Purple Group CEO, in an email to clients reported by TechCentral",
+        "url": "https://techcentral.co.za/easyequities-back-online/288953/"
+      },
+      {
+        "type": "heading",
+        "text": "How the attacker got in"
+      },
+      {
+        "type": "paragraph",
+        "text": "At a webinar on 3 December, chief technology and platform officer Paul Jansen van Vuuren said the attacker had entered through \"an internet-facing access point that was exposed\", TechCentral reported, but the company would not say what it was, citing risk to its stakeholders and systems. He also said forensic work had been slowed by \"constraints from the insurance companies\". Asked whether AI tools had been used in the attack, executives said it was possible but not certain. Multifactor authentication, until now optional, will become compulsory after a grace period."
+      },
+      {
+        "type": "heading",
+        "text": "What users should do"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Reset your password and turn on two-factor authentication if you have not already.",
+          "Watch for direct contact from EasyEquities if your account was among those targeted.",
+          "Ignore messages asking for your password, one-time PIN or other codes: Savage said EasyEquities will never ask for them.",
+          "Be wary of fake websites: the FSCA warned on 3 December that impersonators are using EasyEquities' name and branding to solicit investments."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The open question is personal information. Purple Group's first announcement said it was establishing whether any personal information had been accessed and would notify affected clients; until it says what, if anything, was exposed, affected clients should treat phishing attempts with extra suspicion."
+      },
+      {
+        "type": "source",
+        "text": "Purple Group SENS: Cybersecurity incident at EasyEquities (November 27, 2026)",
+        "url": "https://www.purplegroup.co.za/results/full_results/2026/SENS%20Cybersecurity%20Incident%2027%20November%202026.pdf"
+      },
+      {
+        "type": "source",
+        "text": "Purple Group SENS: Cybersecurity incident at EasyEquities update, phased platforms restoration (November 30, 2026)",
+        "url": "https://www.purplegroup.co.za/results/full_results/2026/SENS%20Cybersecurity%20Incident%20Update%2030%20November%202026.pdf"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: EasyEquities is back online, by Duncan McLeod (December 2, 2026)",
+        "url": "https://techcentral.co.za/easyequities-back-online/288953/"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Insurers tied EasyEquities' hands after cyberattack, by Fanie van Rooyen (December 3, 2026)",
+        "url": "https://techcentral.co.za/insurers-easyequities-cyberattack-forensics-delay/289054/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/easyequities-cyberattack-what-we-know.jpg",
+      "alt": "A long aisle between rows of black server cabinets in a data centre",
+      "creditText": "Data centre, Christopher Bowns via Wikimedia Commons, CC BY-SA 2.0 (illustrative image, not EasyEquities)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Both Purple Group SENS announcements were read in full from purplegroup.co.za (PDF text extracted 4 December 2026). Restoration date, the 0.015%/3.2m figure, the Savage email, the access-point quote, the insurer delay, MFA becoming compulsory, the FSCA impersonation warning and the AI question are from TechCentral's 2 and 3 December reports, attributed. The FSCA warning was not checked on the FSCA's own site. Satrix platform impacts were left out (not checked). EasyEquities' own technical briefing video (nOR6WW2B16A, 59 min) exists and was verified as embeddable but not watched.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "WATCH: EasyEquities restores access following cyberattack – what's next?",
+        "publisher": "BusinessDayTV",
+        "channelUrl": "https://www.youtube.com/@BusinessDayTelevision",
+        "videoId": "A5kQ8KWM8CY",
+        "url": "https://www.youtube.com/watch?v=A5kQ8KWM8CY",
+        "relevance": "Business Day TV interview (3 December 2026) with Purple Group CEO Charles Savage about restoring EasyEquities after the cyberattack this story reports.",
+        "attribution": "Video: \"WATCH: EasyEquities restores access following cyberattack – what's next?\" by BusinessDayTV, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC0zNxSWbEEivYccTaV_ebdQ",
+        "uploaded": "2026-12-03",
+        "length": "7:23"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"EasyEquities cyber attack\": EasyEquities' own technical briefing (nOR6WW2B16A), BusinessDayTV A5kQ8KWM8CY, BizNews, Radio 702 and creator channels."
+    ],
+    "rejectedCandidates": [
+      "EasyEquities nOR6WW2B16A: the company's own official briefing (verified embeddable) but nearly an hour long and a company account, not independent coverage; an option as a second video.",
+      "BEAMSTART, Modern Money With Munya: not established news publishers."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Purple Group SENS: Cybersecurity incident at EasyEquities (November 27, 2026)",
+      "url": "https://www.purplegroup.co.za/results/full_results/2026/SENS%20Cybersecurity%20Incident%2027%20November%202026.pdf"
+    },
+    {
+      "title": "Purple Group SENS: Cybersecurity incident at EasyEquities update, phased platforms restoration (November 30, 2026)",
+      "url": "https://www.purplegroup.co.za/results/full_results/2026/SENS%20Cybersecurity%20Incident%20Update%2030%20November%202026.pdf"
+    },
+    {
+      "title": "TechCentral: EasyEquities is back online, by Duncan McLeod (December 2, 2026)",
+      "url": "https://techcentral.co.za/easyequities-back-online/288953/"
+    },
+    {
+      "title": "TechCentral: Insurers tied EasyEquities' hands after cyberattack, by Fanie van Rooyen (December 3, 2026)",
+      "url": "https://techcentral.co.za/insurers-easyequities-cyberattack-forensics-delay/289054/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

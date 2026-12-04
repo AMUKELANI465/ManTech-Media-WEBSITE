@@ -12,7 +12,7 @@
     >
 
         <!-- Images may load from HTTPS editorial sources; scripts and styles remain local. -->
-        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; script-src 'self' https://assets.mailerlite.com https://groot.mailerlite.com https://assets.mlcdn.com https://static.mailerlite.com 'sha256-VptKhlSzQ2O6hrggjCB+AXh6H6XQ3LLxMCjBYi744ac='; style-src 'self' https://assets.mailerlite.com https://assets.mlcdn.com https://fonts.mailerlite.com 'unsafe-inline'; font-src 'self' https://assets.mlcdn.com https://fonts.mailerlite.com data:; connect-src 'self' https://assets.mailerlite.com https://groot.mailerlite.com; frame-src https://assets.mailerlite.com; base-uri 'self'; form-action 'self' mailto:; object-src 'none';">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; script-src 'self'; style-src 'self'; font-src 'self' data:; connect-src 'self' https://assets.mailerlite.com; base-uri 'self'; form-action 'self' mailto: https://assets.mailerlite.com; object-src 'none';">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
     <meta
@@ -99,32 +99,15 @@
 
             <!-- DESKTOP NAVIGATION -->
 
-            <nav class="desktop-navigation">
-
-                <a href="pages/category.html?category=news">
-                    News
-                </a>
-
-                <a href="pages/category.html?category=south-africa">
-                    South Africa
-                </a>
-
-                <a href="pages/category.html?category=apple">
-                    Apple
-                </a>
-
-                <a href="pages/category.html?category=devices">
-                    Devices
-                </a>
-
-                <a href="pages/category.html?category=business">
-                    Business
-                </a>
-
-                <a href="pages/studio.html" class="nav-studio-link">
-                    Studio
-                </a>
-
+            <nav class="desktop-navigation" aria-label="Sections">
+                <a href="/category/news/">News</a>
+                <a href="/category/artificial-intelligence/">AI</a>
+                <a href="/category/apple/">Apple</a>
+                <a href="/category/devices/">Devices</a>
+                <a href="/category/business/">Business</a>
+                <a href="/category/south-africa/">South Africa</a>
+                <a href="/category/football/">Football</a>
+                <a href="/pages/studio.html" class="nav-studio-link">Studio</a>
             </nav>
 
 
@@ -179,32 +162,21 @@
             id="mobileNavigation"
         >
 
-            <nav>
-
-                <a href="index.html">
-                    Home
-                </a>
-
-                <a href="pages/category.html?category=news">
-                    News
-                </a>
-
-                <a href="pages/category.html?category=south-africa">
-                    South Africa
-                </a>
-
-                <a href="pages/category.html?category=apple">
-                    Apple
-                </a>
-
-                <a href="pages/category.html?category=devices">
-                    Devices
-                </a>
-
-                <a href="pages/category.html?category=business">
-                    Business
-                </a>
-
+            <nav aria-label="Sections">
+                <a href="/">Home</a>
+                <a href="/category/news/">News</a>
+                <a href="/category/artificial-intelligence/">Artificial Intelligence</a>
+                <a href="/category/apple/">Apple</a>
+                <a href="/category/devices/">Devices &amp; Technology</a>
+                <a href="/category/business/">Business &amp; Startups</a>
+                <a href="/category/south-africa/">South Africa</a>
+                <a href="/category/football/">Football</a>
+                <span class="mobile-navigation-label">Topics</span>
+                <a href="/category/robotics/" class="mobile-topic-link">Robotics</a>
+                <a href="/category/software-development/" class="mobile-topic-link">Software &amp; Development</a>
+                <a href="/category/ev-mobility/" class="mobile-topic-link">Electric Vehicles &amp; Mobility</a>
+                <a href="/category/african-innovation/" class="mobile-topic-link">African Innovation</a>
+                <a href="/category/science-emerging-tech/" class="mobile-topic-link">Science &amp; Emerging Technology</a>
             </nav>
 
 
@@ -281,783 +253,697 @@
     <main>
 
 
-        <!-- =========================
-             INTRO
-        ========================== -->
-
-        <section class="publication-intro">
-
-            <div
-                class="intro-date"
-                id="todayDate"
-            >
-
-            </div>
-
-
-            <div class="intro-title">
-
-                <h1>
-                          The Tech Industry,
-
-                          <em>Unraveled</em>
-
-                </h1>
-
-
-                <p>
-                          Know what’s happening around the globe, especially across Africa. Clear-eyed reporting on technology, AI, business and the ideas shaping how we live and work.
-                          Subscribe for free and join a community of curious readers.
-                </p> 
-
-                <a class="advertising-announcement" href="pages/advertise.html">
-                    <span>We're opening up slots for advertising</span>
-                    <span class="advertising-announcement-link">Explore opportunities <span aria-hidden="true">→</span></span>
-                </a>
-
-                <a class="hero-scroll-cue" href="#featuredSection">
-                    <span>Scroll to explore</span>
-                    <span class="hero-scroll-arrow" aria-hidden="true">↓</span>
-                </a>
-
-            </div>
-
-        </section>
-
-
+        <!-- The homepage opens straight on the news: no banner. The heading is
+             for screen readers and search engines. -->
+        <h1 class="visually-hidden">Mantech Media: technology, business and football news from South Africa, Africa and the world</h1>
 
         <!-- =========================
-             FEATURED STORY
+             HOMEPAGE STORIES (generated by scripts/build-site.js from
+             data/articles.js and data/trending.js; edit the data, then rebuild)
         ========================== -->
+        <!-- build:home -->
+        <section class="featured-section" id="featuredSection" aria-label="Top stories">
 
-        <section class="featured-section" id="featuredSection">
+
+            <div class="top-stories">
+                <article class="story-card">
+                    <a href="/articles/bafana-bafana-afcon-2027-qualifiers-kenya/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/2RysFLcEYWY/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/bafana-bafana-afcon-2027-qualifiers-kenya.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: SuperSport</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>International Football</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/bafana-bafana-afcon-2027-qualifiers-kenya/">Mofokeng Puts Bafana Back on Top After a Week of Drama Against Kenya</a></h3>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/chowdeck-21-million-series-b-quick-commerce/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/hUFP5cvkCNc/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/chowdeck-21-million-series-b-quick-commerce.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: Arise News</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>African Innovation</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/chowdeck-21-million-series-b-quick-commerce/">Nigeria&#39;s Chowdeck Raises $21 Million to Take Quick Commerce Further Across Africa</a></h3>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/el-nino-very-strong-south-africa-summer/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/zntDryfm1FQ/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/el-nino-very-strong-south-africa-summer.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: eNCA</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>Science &amp; Emerging Tech</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/el-nino-very-strong-south-africa-summer/">El Niño Is Nearing Its Peak. What a Very Strong Event Could Mean for South Africa</a></h3>
+                </article>
+            </div>
 
             <article class="featured-story" id="featuredStory">
-
-
-                <a
-                    href="pages/article.html?id=tesla-roadster-flying-claim"
-                    class="featured-image"
-                >
-
-                    <img
-                        src="https://assets3.cbsnewsstatic.com/hub/i/r/2026/10/16/613c6d1a-f6da-4dec-a998-fe18b329395c/thumbnail/620x369/729508ac4e617a39b32207b707fe31ff/tesla-roadster.jpg"
-                        alt="Tesla Roadster demonstration at a launch event"
-                    >
-
+                <a href="/articles/starlink-south-africa-icasa-notice/" class="featured-image has-video" tabindex="-1" aria-hidden="true">
+                    <img src="https://i.ytimg.com/vi/E6w-C0oKnpU/sddefault.jpg" alt="" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/starlink-south-africa-icasa-notice.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: Newzroom Afrika</span>
                 </a>
-
-
                 <div class="featured-information">
-
-
                     <div class="story-meta">
-
-                        <span>Tesla</span>
-
-                        <span>
-                            5 min read
-                        </span>
-
+                        <span>South Africa</span>
+                        <span>2 min read</span>
                     </div>
-
-
-                    <h2>
-
-                        <a href="pages/article.html?id=tesla-roadster-flying-claim">
-                            Musk's 'Flying Car' Is a Rocket-Assisted Roadster Demo
-                        </a>
-
-                    </h2>
-
-
-                    <p>
-
-                        Tesla's October demo used a ramp and rocket thrusters. Here's what the stunt proved, and what it did not.
-
-                    </p>
-
-
-                    <a
-                        href="pages/article.html?id=tesla-roadster-flying-claim"
-                        class="text-link"
-                    >
-
-                        Read story
-
-                        <span>
-                            →
-                        </span>
-
-                    </a>
-
-
+                    <h2><a href="/articles/starlink-south-africa-icasa-notice/">Icasa Has Ordered SpaceX to Stop Starlink Use in South Africa. What It Means for Users</a></h2>
+                    <p>The regulator issued SpaceX a notice of non-compliance in October. Starlink is still not licensed here, and roaming workarounds are under pressure.</p>
+                    <a href="/articles/starlink-south-africa-icasa-notice/" class="text-link">Read story <span aria-hidden="true">→</span></a>
                 </div>
-
             </article>
 
         </section>
 
-
-
-        <!-- =========================
-             LATEST
-        ========================== -->
-
-        <section class="content-section">
-
+        <section class="content-section watch-section" aria-labelledby="watchHeading">
 
             <div class="section-heading">
-
                 <div>
-
-                    <span class="section-number">
-                        01
-                    </span>
-
-                    <h2>
-                        Latest
-                    </h2>
-
+                    <span class="section-number">TV</span>
+                    <h2 id="watchHeading">Watch</h2>
                 </div>
+            </div>
+            <p class="watch-intro">The story in video, from the broadcasters and publishers who filmed it. Press a video to open the story and play it there.</p>
 
-
-                <a
-                    href="pages/category.html?category=news"
-                    class="section-link"
-                >
-                    View all stories →
-                </a>
-
+            <div class="watch-grid">
+                <article class="watch-card">
+                    <a href="/articles/banyana-banyana-world-cup-playoffs-ecuador/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/XNBENygo258/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/banyana-banyana-world-cup-playoffs-ecuador.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                    </a>
+                    <span class="watch-credit">Video: FIFA</span>
+                    <h3><a href="/articles/banyana-banyana-world-cup-playoffs-ecuador/">Banyana Banyana Beat Ecuador to Stay on Course for the 2027 World Cup</a></h3>
+                </article>
+                <article class="watch-card">
+                    <a href="/articles/easyequities-cyberattack-what-we-know/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/A5kQ8KWM8CY/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/easyequities-cyberattack-what-we-know.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                    </a>
+                    <span class="watch-credit">Video: BusinessDayTV</span>
+                    <h3><a href="/articles/easyequities-cyberattack-what-we-know/">EasyEquities Is Back Online After a Week-Long Cyberattack Outage: What We Know</a></h3>
+                </article>
+                <article class="watch-card">
+                    <a href="/articles/financial-regulators-ai-discussion-paper/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/cZ2f1rmMCxQ/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/financial-regulators-ai-discussion-paper.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                    </a>
+                    <span class="watch-credit">Video: SAReserveBank</span>
+                    <h3><a href="/articles/financial-regulators-ai-discussion-paper/">SA Financial Regulators Ask How AI in Banking and Insurance Should Be Governed</a></h3>
+                </article>
+                <article class="watch-card">
+                    <a href="/articles/gemini-4-live-translate-launch/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/moq-myNQKL4/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/gemini-4-live-translate-launch.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                    </a>
+                    <span class="watch-credit">Video: Engadget</span>
+                    <h3><a href="/articles/gemini-4-live-translate-launch/">Google&#39;s Gemini 4 Live Answers Three Times Faster and Translates More Than 70 Languages</a></h3>
+                </article>
             </div>
 
+        </section>
 
+        <section class="trending-now" id="trendingNow" aria-labelledby="trendingHeading">
+
+            <div class="trending-heading">
+                <h2 id="trendingHeading">Trending Now</h2>
+                <p>Chosen by our editors, not ranked by clicks. Updated <time datetime="2026-12-04">4 December 2026</time>.</p>
+            </div>
+
+            <ol class="trending-list">
+                <li>
+                    <span class="trending-category">African Football</span>
+                    <a href="/articles/caf-awards-2026-mokoena-sundowns/">Mokoena Wins Two CAF Awards as Sundowns Are Named Africa&#39;s Club of the Year</a>
+                </li>
+                <li>
+                    <span class="trending-category">Software &amp; Development</span>
+                    <a href="/articles/github-octoverse-2026-agents-start-40-percent-pull-requests/">AI Agents Now Start 40% of GitHub Pull Requests: What Octoverse 2026 Means for Developers</a>
+                </li>
+                <li>
+                    <span class="trending-category">International Football</span>
+                    <a href="/articles/banyana-banyana-world-cup-playoffs-ecuador/">Banyana Banyana Beat Ecuador to Stay on Course for the 2027 World Cup</a>
+                </li>
+                <li>
+                    <span class="trending-category">South Africa</span>
+                    <a href="/articles/easyequities-cyberattack-what-we-know/">EasyEquities Is Back Online After a Week-Long Cyberattack Outage: What We Know</a>
+                </li>
+                <li>
+                    <span class="trending-category">Apple</span>
+                    <a href="/articles/openai-apple-countersuit-trade-secrets/">OpenAI Countersues Apple: What Each Side Claims in the Trade-Secrets Fight</a>
+                </li>
+                <li>
+                    <span class="trending-category">Robotics</span>
+                    <a href="/articles/humanoid-robots-leave-the-lab-china-lg/">From Robot Soldiers to Home Helpers: Humanoid Robots Are Leaving the Lab, Slowly</a>
+                </li>
+            </ol>
+
+        </section>
+
+        <section class="content-section football-section" id="footballSection" aria-labelledby="footballHeading">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">FB</span>
+                    <h2 id="footballHeading">Football</h2>
+                </div>
+                <a href="/category/football/" class="section-link">All football →</a>
+            </div>
+
+            <nav class="home-subnav" aria-label="Football sections">
+                <a href="/category/premier-league/">Premier League</a>
+                <a href="/category/champions-league/">Champions League</a>
+                <a href="/category/african-football/">African Football</a>
+                <a href="/category/south-african-football/">South African Football</a>
+                <a href="/category/international-football/">International Football</a>
+            </nav>
+
+            <div class="football-grid">
+                <article class="story-card football-card">
+                    <a href="/articles/banyana-banyana-world-cup-playoffs-ecuador/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/XNBENygo258/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/banyana-banyana-world-cup-playoffs-ecuador.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: FIFA</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>International Football</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/banyana-banyana-world-cup-playoffs-ecuador/">Banyana Banyana Beat Ecuador to Stay on Course for the 2027 World Cup</a></h3>
+                    <p>Thembi Kgatlana&#39;s goal gave South Africa a second 1-0 win at the World Cup play-off tournament in Morocco. Uzbekistan are next on Saturday.</p>
+                </article>
+                <article class="story-card football-card">
+                    <a href="/articles/benni-mccarthy-kenya-exit-fifa-claim/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/U3y846ZkhDo/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/benni-mccarthy-kenya-exit-fifa-claim.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: The Star Kenya</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>African Football</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/benni-mccarthy-kenya-exit-fifa-claim/">Benni McCarthy Out as Kenya Coach, and the Dispute Has Gone to FIFA</a></h3>
+                    <p>The Football Kenya Federation parted ways with McCarthy on 1 December. SABC Sport reports he has lodged a second case over termination fees.</p>
+                </article>
+                <article class="story-card football-card">
+                    <a href="/articles/caf-awards-2026-mokoena-sundowns/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/1UB7waiEFZA/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/caf-awards-2026-mokoena-sundowns.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: SuperSport</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>African Football</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/caf-awards-2026-mokoena-sundowns/">Mokoena Wins Two CAF Awards as Sundowns Are Named Africa&#39;s Club of the Year</a></h3>
+                    <p>Teboho Mokoena took Interclub Player and Goal of the Year, Sundowns won Club of the Year and Achraf Hakimi retained his African Player of the Year title.</p>
+                </article>
+                <article class="story-card football-card">
+                    <a href="/articles/caf-champions-league-pirates-group-c-sundowns-out/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/Nid-M08gd0I/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/caf-champions-league-pirates-group-c-sundowns-out.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: CAF TV</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>African Football</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/caf-champions-league-pirates-group-c-sundowns-out/">Pirates Carry South Africa&#39;s Hopes in the CAF Champions League After Sundowns&#39; Shock Exit</a></h3>
+                    <p>Holders Mamelodi Sundowns fell to Angola&#39;s Wiliete SC before the groups. Orlando Pirates drew 2-2 at Simba SC to open Group C.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="content-section" aria-labelledby="latestHeading">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">01</span>
+                    <h2 id="latestHeading">Latest</h2>
+                </div>
+                <a href="/category/news/" class="section-link">View all stories →</a>
+            </div>
 
             <div class="latest-list" id="latestList">
-
-
                 <article class="latest-story">
-
-                    <a
-                        href="pages/article.html?id=binance-6-billion-security-lesson"
-                        class="latest-image"
-                    >
-
-                        <img
-                            src="https://techcentral.co.za/wp-content/uploads/2023/03/bitcoin-1500-800-1024x546.jpg"
-                            alt="Bitcoin illustration"
-                        >
-
+                    <a href="/articles/carling-knockout-final-soweto-derby-durban/" class="latest-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/k5mpuFJMDpw/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/carling-knockout-final-soweto-derby-durban.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: SABC News</span>
                     </a>
-
-
                     <div class="latest-information">
-
                         <div class="story-meta">
-
-                            <span>
-                                News
-                            </span>
-
-                            <span>
-                                1 min read
-                            </span>
-
+                            <span>South African Football</span>
+                            <span>3 min read</span>
                         </div>
-
-
-                        <h3>
-
-                            <a href="pages/article.html?id=binance-6-billion-security-lesson">
-
-                                The Binance Breach Was a Reminder That Crypto Security Is More Than a Key
-
-                            </a>
-
-                        </h3>
-
-
-                        <p>
-
-                            Investigators say the theft began with access to an engineer's laptop and a system that could authorize withdrawals. Attribution is not settled.
-
-                        </p>
-
-
-                        <time>
-                            October 30, 2026
-                        </time>
-
+                        <h3><a href="/articles/carling-knockout-final-soweto-derby-durban/">Chiefs and Pirates Meet in a Durban Cup Final as Sundowns Lead the League</a></h3>
+                        <p>Kaizer Chiefs face Orlando Pirates in the Carling Knockout final on 12 December, while Mamelodi Sundowns lead the Betway Premiership.</p>
+                        <time datetime="2026-12-04">4 December 2026</time>
                     </div>
-
                 </article>
-
-
-
                 <article class="latest-story">
-
-                    <a
-                        href="pages/article.html?id=ai-software-clones-business-model"
-                        class="latest-image"
-                    >
-
-                        <img
-                            src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg"
-                            alt="Software development on a computer"
-                        >
-
+                    <a href="/articles/champions-league-matchday-5-real-madrid-perfect/" class="latest-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/uJUN2WCrxuU/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/champions-league-matchday-5-real-madrid-perfect.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: UEFA</span>
                     </a>
-
-
                     <div class="latest-information">
-
                         <div class="story-meta">
-
-                            <span>
-                                News
-                            </span>
-
-                            <span>
-                                1 min read
-                            </span>
-
+                            <span>Champions League</span>
+                            <span>3 min read</span>
                         </div>
-
-
-                        <h3>
-
-                            <a href="pages/article.html?id=ai-software-clones-business-model">
-
-                                AI Is Making Software Clones Easier. That Does Not Make Them Drop-In Replacements.
-
-                            </a>
-
-                        </h3>
-
-
-                        <p>
-
-                            Reverse-engineering tools can reproduce useful features, but compatibility, bugs, data and copyright questions do not disappear.
-
-                        </p>
-
-
-                        <time>
-                            October 30, 2026
-                        </time>
-
+                        <h3><a href="/articles/champions-league-matchday-5-real-madrid-perfect/">Real Madrid Stay Perfect as the Champions League Reaches Its Decisive Stretch</a></h3>
+                        <p>Real Madrid are the only side with 15 points after Matchday 5. Results, standings and the Matchday 6 fixtures, including Arsenal v Real Madrid.</p>
+                        <time datetime="2026-12-04">4 December 2026</time>
                     </div>
-
                 </article>
-
-
-
                 <article class="latest-story">
-
-                    <a
-                        href="pages/article.html?id=nyiko-tut-humanoid-robot"
-                        class="latest-image"
-                    >
-
-                        <img
-                            src="https://www.tut.ac.za/media/tshwane-interim/site-content/images/newsaug/2026/AIHUB_14.jpg"
-                            alt="Nyiko humanoid robot at Tshwane University of Technology"
-                        >
-
+                    <a href="/articles/easyequities-cyberattack-what-we-know/" class="latest-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/A5kQ8KWM8CY/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/easyequities-cyberattack-what-we-know.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: BusinessDayTV</span>
                     </a>
-
-
                     <div class="latest-information">
-
                         <div class="story-meta">
-
-                            <span>
-                                Devices
-                            </span>
-
-                            <span>
-                                1 min read
-                            </span>
-
+                            <span>South Africa</span>
+                            <span>2 min read</span>
                         </div>
-
-
-                        <h3>
-
-                            <a href="pages/article.html?id=nyiko-tut-humanoid-robot">
-
-                                Meet Nyiko, the Robot TUT Hopes Will Do More Than Dance
-
-                            </a>
-
-                        </h3>
-
-
-                        <p>
-
-                            The university's Unitree R1 is a platform for robotics research and skills development, not evidence that humanoids are ready for daily work.
-
-                        </p>
-
-
-                        <time>
-                            October 30, 2026
-                        </time>
-
+                        <h3><a href="/articles/easyequities-cyberattack-what-we-know/">EasyEquities Is Back Online After a Week-Long Cyberattack Outage: What We Know</a></h3>
+                        <p>Purple Group says no client funds were lost and the attack was not ransomware. What happened, what is still unknown and what users should do.</p>
+                        <time datetime="2026-12-04">4 December 2026</time>
                     </div>
-
                 </article>
-
-
+                <article class="latest-story">
+                    <a href="/articles/financial-regulators-ai-discussion-paper/" class="latest-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/cZ2f1rmMCxQ/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/financial-regulators-ai-discussion-paper.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: SAReserveBank</span>
+                    </a>
+                    <div class="latest-information">
+                        <div class="story-meta">
+                            <span>Business</span>
+                            <span>2 min read</span>
+                        </div>
+                        <h3><a href="/articles/financial-regulators-ai-discussion-paper/">SA Financial Regulators Ask How AI in Banking and Insurance Should Be Governed</a></h3>
+                        <p>The FSCA, Prudential Authority and Reserve Bank have published a discussion paper on AI in finance. Comments close on 26 February 2027.</p>
+                        <time datetime="2026-12-04">4 December 2026</time>
+                    </div>
+                </article>
             </div>
 
         </section>
 
-
-
-        <!-- =========================
-             SOUTH AFRICA
-        ========================== -->
-
-        <section class="content-section">
-
+        <section class="content-section" aria-labelledby="saHeading">
 
             <div class="section-heading">
-
                 <div>
-
-                    <span class="section-number">
-                        02
-                    </span>
-
-                    <h2>
-                        South Africa
-                    </h2>
-
+                    <span class="section-number">02</span>
+                    <h2 id="saHeading">South Africa</h2>
                 </div>
-
-
-                <a
-                    href="pages/category.html?category=south-africa"
-                    class="section-link"
-                >
-                    Explore →
-                </a>
-
+                <a href="/category/south-africa/" class="section-link">Explore →</a>
             </div>
-
-
 
             <div class="south-africa-layout" id="southAfricaLayout">
-
-
                 <article class="sa-main-story">
-
-
-                    <a
-                        href="pages/article.html?id=vodacom-ai-and-enterprise-controls"
-                        class="sa-image"
-                    >
-
-                        <img
-                            src="https://techcentral.co.za/wp-content/uploads/2025/10/stock-market-shares-jse-1500-800-1024x546.jpg"
-                            alt="Johannesburg Stock Exchange"
-                        >
-
+                    <a href="/articles/meta-smart-glasses-south-africa-privacy/" class="sa-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/P2jlRzBfzq8/sddefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/meta-smart-glasses-south-africa-privacy.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: DW News</span>
                     </a>
-
-
                     <div class="story-meta">
-
-                        <span>
-                            South Africa
-                        </span>
-
-                        <span>
-                            1 min read
-                        </span>
-
+                        <span>Devices</span>
+                        <span>2 min read</span>
                     </div>
-
-
-                    <h3>
-
-                        <a href="pages/article.html?id=vodacom-ai-and-enterprise-controls">
-
-                            South African Companies Are Learning That AI Pilots Need a Business Case
-
-                        </a>
-
-                    </h3>
-
-
-                    <p>
-
-                        The JSE's early agent experiments are advisory-only, a practical example of measuring value while keeping control of consequential actions.
-
-                    </p>
-
+                    <h3><a href="/articles/meta-smart-glasses-south-africa-privacy/">Meta&#39;s Smart Glasses Are Now on Sale in South Africa. The Privacy Questions Came Too</a></h3>
+                    <p>Ray-Ban and Oakley Meta glasses officially launched locally from R8,399, as regulators abroad move to restrict where camera glasses can be worn.</p>
                 </article>
-
-
-
                 <div class="sa-side-stories">
-
-
                     <article class="compact-story">
-
                         <div>
-
-                            <span class="compact-category">
-                                REGULATION
-                            </span>
-
-                            <h3>
-
-                                <a href="pages/article.html?id=icasa-biometric-sim-proposal">
-
-                                    Icasa's Proposed SIM Fingerprint Checks Face Questions From Mobile Operators
-
-                                </a>
-
-                            </h3>
-
+                            <span class="compact-category">South Africa</span>
+                            <h3><a href="/articles/nersa-rooftop-solar-register-rules/">Rooftop Solar Owners Must Now Register Grid-Tied Systems: What Nersa&#39;s New Rules Say</a></h3>
                         </div>
-
-                        <span class="story-arrow">
-                            ↗
-                        </span>
-
+                        <span class="story-arrow" aria-hidden="true">↗</span>
                     </article>
-
-
-
                     <article class="compact-story">
-
                         <div>
-
-                            <span class="compact-category">
-                                INFRASTRUCTURE
-                            </span>
-
-                            <h3>
-
-                                <a href="pages/article.html?id=lumi-compute-access-south-africa">
-
-                                    A Finnish Supercomputer Could Help South African Researchers, If Access Is Formalised
-
-                                </a>
-
-                            </h3>
-
+                            <span class="compact-category">Business</span>
+                            <h3><a href="/articles/sarb-payments-vision-update-scorecard/">The Reserve Bank&#39;s Payments Reform Is Half Done, and It Says That Is Not Enough</a></h3>
                         </div>
-
-                        <span class="story-arrow">
-                            ↗
-                        </span>
-
+                        <span class="story-arrow" aria-hidden="true">↗</span>
                     </article>
-
-
-
                     <article class="compact-story">
-
                         <div>
-
-                            <span class="compact-category">
-                                STARTUPS
-                            </span>
-
-                            <h3>
-
-                                <a href="pages/article.html?id=south-africa-national-ai-policy">
-
-                                    South Africa's AI Policy Has Another Deadline, and the Real Work Comes After
-
-                                </a>
-
-                            </h3>
-
+                            <span class="compact-category">Business</span>
+                            <h3><a href="/articles/spar-r127-million-software-write-off/">Spar Writes Off R127m in Software, Including the App Behind Spar2U</a></h3>
                         </div>
-
-                        <span class="story-arrow">
-                            ↗
-                        </span>
-
+                        <span class="story-arrow" aria-hidden="true">↗</span>
                     </article>
-
-
                 </div>
-
             </div>
 
         </section>
 
-
-
-        <!-- =========================
-             DEVICES
-        ========================== -->
-
-        <section class="content-section">
-
+        <section class="content-section desk-section" aria-labelledby="desk-devices">
 
             <div class="section-heading">
-
                 <div>
-
-                    <span class="section-number">
-                        03
-                    </span>
-
-                    <h2>
-                        Devices
-                    </h2>
-
+                    <span class="section-number">03</span>
+                    <h2 id="desk-devices">Devices &amp; Technology</h2>
                 </div>
-
-
-                <a
-                    href="pages/category.html?category=devices"
-                    class="section-link"
-                >
-                    Explore devices →
-                </a>
-
+                <a href="/category/devices/" class="section-link">Explore →</a>
             </div>
 
-
-
-            <div class="device-layout" id="deviceLayout">
-
-
-                <article class="device-main">
-
-                    <a
-                        href="pages/article.html?id=nyiko-tut-humanoid-robot"
-                        class="device-main-image"
-                    >
-
-                        <img
-                            src="https://www.tut.ac.za/media/tshwane-interim/site-content/images/newsaug/2026/AIHUB_14.jpg"
-                            alt="Nyiko humanoid robot at Tshwane University of Technology"
-                        >
-
+            <div class="desk-grid">
+                <article class="story-card">
+                    <a href="/articles/gemini-4-live-translate-launch/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/moq-myNQKL4/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/gemini-4-live-translate-launch.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: Engadget</span>
                     </a>
-
-
                     <div class="story-meta">
-
-                        <span>
-                            Devices
-                        </span>
-
+                        <span>AI</span>
+                        <span>2 min read</span>
                     </div>
-
-
-                    <h3>
-
-                        <a href="pages/article.html?id=nyiko-tut-humanoid-robot">
-
-                            Meet Nyiko, the Robot TUT Hopes Will Do More Than Dance
-
-                        </a>
-
-                    </h3>
-
+                    <h3><a href="/articles/gemini-4-live-translate-launch/">Google&#39;s Gemini 4 Live Answers Three Times Faster and Translates More Than 70 Languages</a></h3>
+                    <p>Google&#39;s new real-time voice models cut response delays sharply. What Gemini 4 Live and Live Translate do, and where you can use them.</p>
                 </article>
-
-
-
-                <div class="device-side">
-
-
-                    <article class="device-small">
-
-                        <a href="pages/article.html?id=satellite-to-phone-spectrum-sa">
-
-                            <img
-                                src="https://techcentral.co.za/wp-content/uploads/2026/10/dejan-kastelic-1500-800-1024x546.jpg"
-                                alt="Vodacom spectrum proposal"
-                            >
-
-                        </a>
-
-
-                        <div>
-
-                            <span>
-                                Satellite connectivity
-                            </span>
-
-                            <h3>
-
-                                <a href="pages/article.html?id=satellite-to-phone-spectrum-sa">
-
-                                    Vodacom Wants South African Spectrum to Reach Phones From Space
-
-                                </a>
-
-                            </h3>
-
-                        </div>
-
-                    </article>
-
-
-
-                    <article class="device-small">
-
-                        <a href="pages/article.html?id=south-africa-3g-switch-off-devices">
-
-                            <img
-                                src="https://techcentral.co.za/wp-content/uploads/2024/05/cellular-mast-tower-1500-800-1024x546.jpg"
-                                alt="Mobile network tower"
-                            >
-
-                        </a>
-
-
-                        <div>
-
-                            <span>
-                                Mobile networks
-                            </span>
-
-                            <h3>
-
-                                <a href="pages/article.html?id=south-africa-3g-switch-off-devices">
-
-                                    South Africa's 3G Switch-Off Is a Phone-Compatibility Story
-
-                                </a>
-
-                            </h3>
-
-                        </div>
-
-                    </article>
-
-
-                </div>
-
+                <article class="story-card">
+                    <a href="/articles/gta-vi-record-launch-what-take-two-confirmed/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/rz1B4B2yBZY/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/gta-vi-record-launch-what-take-two-confirmed.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: Rockstar Games</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>Business</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/gta-vi-record-launch-what-take-two-confirmed/">GTA VI&#39;s Record Launch: What Take-Two Has Confirmed, and What Is Still Estimate</a></h3>
+                    <p>Take-Two says GTA VI made $3.79 billion on day one and sold 32.5 million copies before release. What those company figures do and do not show.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/nvidia-rtx-spark-desktops-on-sale/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/_tsiWjmWEZ8/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/nvidia-rtx-spark-desktops-on-sale.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: NVIDIA</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>Devices</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/nvidia-rtx-spark-desktops-on-sale/">Nvidia&#39;s RTX Spark Mini Desktops Are on Sale: What They Are and Who They&#39;re For</a></h3>
+                    <p>Compact Windows PCs from ASUS, Dell and MSI pair Nvidia&#39;s Grace CPU with a Blackwell GPU and up to 128GB of memory, aimed at running AI locally.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/nyiko-tut-humanoid-robot/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/nyiko-tut-humanoid-robot.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>Devices</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/nyiko-tut-humanoid-robot/">Meet Nyiko, the Robot TUT Hopes Will Do More Than Dance</a></h3>
+                    <p>The university&#39;s Unitree R1 is a platform for robotics research and skills development, not evidence that humanoids are ready for daily work.</p>
+                </article>
             </div>
 
         </section>
 
+        <section class="content-section desk-section" aria-labelledby="desk-artificial-intelligence">
 
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">04</span>
+                    <h2 id="desk-artificial-intelligence">Artificial Intelligence</h2>
+                </div>
+                <a href="/category/artificial-intelligence/" class="section-link">Explore →</a>
+            </div>
 
-        <!-- =========================
-             BUSINESS
-        ========================== -->
+            <div class="desk-grid">
+                <article class="story-card">
+                    <a href="/articles/github-octoverse-2026-agents-start-40-percent-pull-requests/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/xbCa0aa4tRM/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/github-octoverse-2026-agents-start-40-percent-pull-requests.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: GitHub</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>Software &amp; Development</span>
+                        <span>3 min read</span>
+                    </div>
+                    <h3><a href="/articles/github-octoverse-2026-agents-start-40-percent-pull-requests/">AI Agents Now Start 40% of GitHub Pull Requests: What Octoverse 2026 Means for Developers</a></h3>
+                    <p>GitHub&#39;s annual report shows record activity, agent-drafted code going mainstream and TypeScript still on top. What changes for developers.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/humanoid-robots-leave-the-lab-china-lg/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/ou7z6Dn-QgE/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/humanoid-robots-leave-the-lab-china-lg.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: WION</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>Robotics</span>
+                        <span>3 min read</span>
+                    </div>
+                    <h3><a href="/articles/humanoid-robots-leave-the-lab-china-lg/">From Robot Soldiers to Home Helpers: Humanoid Robots Are Leaving the Lab, Slowly</a></h3>
+                    <p>China showed a humanoid military robot and LG will unveil a two-legged home robot at CES. What the demos show, and what they leave out.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/openai-apple-countersuit-trade-secrets/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/xmqTNKoRg_g/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/openai-apple-countersuit-trade-secrets.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: CNBC Television</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>Apple</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/openai-apple-countersuit-trade-secrets/">OpenAI Countersues Apple: What Each Side Claims in the Trade-Secrets Fight</a></h3>
+                    <p>OpenAI accuses Apple of taking its hardware secrets and pressuring shared suppliers. Apple calls it a distraction. The claims are unproven.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/post-quantum-encryption-warning-tech-giants/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/ktxDU1h1Qv8/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/post-quantum-encryption-warning-tech-giants.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: WION</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>AI</span>
+                        <span>3 min read</span>
+                    </div>
+                    <h3><a href="/articles/post-quantum-encryption-warning-tech-giants/">US Agencies and Eight Tech Giants Say It Is Time to Move to Post-Quantum Encryption</a></h3>
+                    <p>A US government statement says AI-driven discoveries affect some encryption in use today. Amazon, Apple, Google and five others back a faster switch.</p>
+                </article>
+            </div>
 
-        <section class="business-section">
+        </section>
 
+        <section class="content-section desk-section" aria-labelledby="desk-software-development">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">05</span>
+                    <h2 id="desk-software-development">Software &amp; Development</h2>
+                </div>
+                <a href="/category/software-development/" class="section-link">Explore →</a>
+            </div>
+
+            <div class="desk-grid">
+                <article class="story-card">
+                    <a href="/articles/ai-software-clones-business-model/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/computer-workspace-pexels-546819.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>News</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/ai-software-clones-business-model/">AI Is Making Software Clones Easier. That Does Not Make Them Drop-In Replacements.</a></h3>
+                    <p>Reverse-engineering tools can reproduce useful features, but compatibility, bugs, data and copyright questions do not disappear.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/apple-creator-studio-ai-tools/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/apple-creator-studio-ai-tools.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>Apple</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/apple-creator-studio-ai-tools/">Apple Creator Studio Is Adding AI to the Apps Creators Already Use</a></h3>
+                    <p>New tools span video editing, image generation and office apps, with beta features and language limits that deserve a closer look.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="content-section desk-section" aria-labelledby="desk-african-innovation">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">06</span>
+                    <h2 id="desk-african-innovation">African Innovation</h2>
+                </div>
+                <a href="/category/african-innovation/" class="section-link">Explore →</a>
+            </div>
+
+            <div class="desk-grid">
+                <article class="story-card">
+                    <a href="/articles/valternative-r737m-electric-fleet-funding/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/7X37vv6OgQs/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/valternative-r737m-electric-fleet-funding.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: Engineering News</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>EVs &amp; Mobility</span>
+                        <span>2 min read</span>
+                    </div>
+                    <h3><a href="/articles/valternative-r737m-electric-fleet-funding/">The Company Behind Uber&#39;s Electric Cars Raises R737 Million to Grow Its Fleet</a></h3>
+                    <p>Valternative, which supplies Uber Go Electric&#39;s cars, plans 3,000 electric cars and 3,000 e-bikes on South African roads by the end of 2027.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/lumi-compute-access-south-africa/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/lumi-compute-access-south-africa.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>South Africa</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/lumi-compute-access-south-africa/">A Finnish Supercomputer Could Help South African Researchers, If Access Is Formalised</a></h3>
+                    <p>Finland has offered training and a route to Lumi, but a research partnership is still being developed rather than already in place.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="content-section desk-section" aria-labelledby="desk-apple">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">07</span>
+                    <h2 id="desk-apple">Apple</h2>
+                </div>
+                <a href="/category/apple/" class="section-link">Explore →</a>
+            </div>
+
+            <div class="desk-grid">
+                <article class="story-card">
+                    <a href="/articles/foldable-phone-repairability/" class="story-card-image has-video" tabindex="-1" aria-hidden="true">
+                        <img src="https://i.ytimg.com/vi/qald7K5lkoU/hqdefault.jpg" alt="" loading="lazy" class="is-letterboxed" referrerpolicy="no-referrer" data-fallback="/assets/images/stories/foldable-phone-repairability.jpg" data-fallback-class="">
+                        <span class="play-badge" aria-hidden="true"></span>
+                        <span class="video-credit">Video: CBS News</span>
+                    </a>
+                    <div class="story-meta">
+                        <span>Devices</span>
+                        <span>4 min read</span>
+                    </div>
+                    <h3><a href="/articles/foldable-phone-repairability/">Foldable Phone Repairs in South Africa: What iStore, Samsung and Huawei Cover</a></h3>
+                    <p>Inner-screen cracks on early iPhone Duo units put foldable repair terms in focus. What warranties, cover plans and the Consumer Protection Act say.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/imac-m6-siri-ai/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/imac-m6-siri-ai.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>Apple</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/imac-m6-siri-ai/">The New iMac Is an AI Desktop First, and a Family Computer Second</a></h3>
+                    <p>Apple&#39;s M6 iMac gains more cores and on-device AI features, while regional availability and independent tests remain open questions.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/macbook-pro-m6-local-ai/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/macbook-pro-m6-local-ai.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>Apple</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/macbook-pro-m6-local-ai/">Apple&#39;s New 14-Inch MacBook Pro Puts Local AI in the Upgrade Pitch</a></h3>
+                    <p>The M6 model brings a faster chip and longer stated battery life; Apple&#39;s benchmark figures still need independent testing.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/ipad-mini-oled-ai/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/ipad-mini-oled-ai.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>Apple</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/ipad-mini-oled-ai/">The iPad Mini&#39;s OLED Upgrade Is About More Than a Brighter Screen</a></h3>
+                    <p>Apple&#39;s smaller tablet gains an 8.5-inch OLED display, a faster chip and new connectivity, but the US launch price is steep.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="content-section desk-section" aria-labelledby="desk-more">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">08</span>
+                    <h2 id="desk-more">More from Mantech</h2>
+                </div>
+            </div>
+
+            <div class="desk-grid">
+                <article class="story-card">
+                    <a href="/articles/satellite-to-phone-spectrum-sa/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/satellite-to-phone-spectrum-sa.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>Devices</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/satellite-to-phone-spectrum-sa/">Vodacom Wants South African Spectrum to Reach Phones From Space</a></h3>
+                    <p>The proposal could help cover remote areas, but spectrum allocation, handset support and satellite capacity remain hurdles.</p>
+                </article>
+                <article class="story-card">
+                    <a href="/articles/tesla-roadster-flying-claim/" class="story-card-image" tabindex="-1" aria-hidden="true">
+                        <img src="/assets/images/stories/tesla-roadster-flying-claim.jpg" alt="" loading="lazy" class="" data-fallback="/assets/images/og-image.jpg">
+                    </a>
+                    <div class="story-meta">
+                        <span>News</span>
+                        <span>1 min read</span>
+                    </div>
+                    <h3><a href="/articles/tesla-roadster-flying-claim/">Musk&#39;s &#39;Flying Car&#39; Is a Rocket-Assisted Roadster Demo</a></h3>
+                    <p>Tesla&#39;s October Roadster demonstration was dramatic. The harder questions are what actually flew, who can use it, and what remains a promise.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="business-section" aria-labelledby="businessHeading">
 
             <div class="business-heading">
-
-                <span>
-                    04 — BUSINESS
-                </span>
-
-                <h2>
-                    The business
-                    of technology.
-                </h2>
-
+                <span>09 — BUSINESS &amp; STARTUPS</span>
+                <h2 id="businessHeading">The business of technology.</h2>
+                <a href="/category/business/" class="text-link">All business stories →</a>
             </div>
 
-
-
             <div class="business-stories" id="businessStories">
-
-
                 <article>
-
-                    <span>
-                        CHIPS
-                    </span>
-
-                    <h3>
-
-                        <a href="pages/article.html?id=intel-earnings-bottlenecks">
-
-                            Intel's AI Ambitions Are Running Into Old-Fashioned Supply Problems
-
-                        </a>
-
-                    </h3>
-
-
-                    <a
-                        href="pages/article.html?id=intel-earnings-bottlenecks"
-                        class="text-link"
-                    >
-                        Read story →
-                    </a>
-
+                    <span>Business</span>
+                    <h3><a href="/articles/intel-earnings-bottlenecks/">Intel&#39;s AI Ambitions Are Running Into Old-Fashioned Supply Problems</a></h3>
+                    <a href="/articles/intel-earnings-bottlenecks/" class="text-link">Read story →</a>
                 </article>
-
-
-
                 <article>
-
-                    <span>
-                        AI GOVERNANCE
-                    </span>
-
-                    <h3>
-
-                        <a href="pages/article.html?id=jse-ai-agent-controls">
-
-                            Why the JSE Is Keeping AI Agents on a Short Leash
-
-                        </a>
-
-                    </h3>
-
-
-                    <a
-                        href="pages/article.html?id=jse-ai-agent-controls"
-                        class="text-link"
-                    >
-                        Read story →
-                    </a>
-
+                    <span>Business</span>
+                    <h3><a href="/articles/jse-ai-agent-controls/">The JSE Is Testing AI Agents, but Only as Advisers for Now</a></h3>
+                    <a href="/articles/jse-ai-agent-controls/" class="text-link">Read story →</a>
                 </article>
-
-
-
-                <article>
-
-                    <span>
-                        AI INFRASTRUCTURE
-                    </span>
-
-                    <h3>
-
-                        <a href="pages/article.html?id=datatec-ai-supercycle">
-
-                            AI Is Driving a Tech Boom, but Datatec's Results Show the Fine Print
-
-                        </a>
-
-                    </h3>
-
-
-                    <a
-                        href="pages/article.html?id=datatec-ai-supercycle"
-                        class="text-link"
-                    >
-                        Read story →
-                    </a>
-
+                <article class="studio-promo-card">
+                    <span>Mantech Studio</span>
+                    <h3><a href="/pages/studio.html">Need a website, product or IT support? That's us too.</a></h3>
+                    <a href="/pages/studio.html" class="text-link">See our work →</a>
                 </article>
-
-
             </div>
 
         </section>
+        <!-- /build:home -->
 
 
 
@@ -1120,17 +1006,26 @@
                     Subscribe for Mantech Daily, delivered by email.
                 </p>
 
-                <div class="ml-embedded" data-form="UE3dbl"></div>
+                <form class="newsletter-form" action="https://assets.mailerlite.com/jsonp/2709829/forms/202798636097078906/subscribe" method="post" target="_blank" data-newsletter-form>
+                    <div class="newsletter-field">
+                        <label class="newsletter-label" for="newsletterEmail">Email address</label>
+                        <input id="newsletterEmail" type="email" name="fields[email]" autocomplete="email" inputmode="email" required maxlength="254" placeholder="Your email address" aria-describedby="newsletterStatus newsletterConsent">
+                        <input type="hidden" name="ml-submit" value="1">
+                        <input type="hidden" name="anticsrf" value="true">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                    <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+                </form>
 
-                <small class="newsletter-consent">
-                    By subscribing, you agree to receive Mantech Daily. You can unsubscribe at any time.
+                <small class="newsletter-consent" id="newsletterConsent">
+                    Your email address is sent to MailerLite, our newsletter provider. We will email you a link to confirm your subscription, and you can unsubscribe at any time.
                     <a href="pages/privacy.html">Privacy</a>
                 </small>
 
-                <p class="newsletter-subscribed" aria-live="polite" hidden>
-                    Signup received. Check your email to confirm if requested.
-                    <button class="newsletter-reset" type="button">Not subscribed? Show the form</button>
-                </p>
+                <div class="newsletter-done" tabindex="-1" hidden>
+                    <p><strong>Almost done.</strong> Check your inbox for an email from Mantech Media and click the confirmation link. You won't receive the newsletter until you confirm.</p>
+                    <button class="newsletter-reset" type="button">Use a different email address</button>
+                </div>
 
             </div>
 
@@ -1215,100 +1110,58 @@
 
             <div class="footer-links">
 
-
                 <div>
-
-                    <span>
-                        Explore
-                    </span>
-
-                    <a href="index.html">
-                        Home
-                    </a>
-
-                    <a href="pages/category.html?category=news">
-                        News
-                    </a>
-
-                    <a href="pages/category.html?category=south-africa">
-                        South Africa
-                    </a>
-
-                    <a href="pages/category.html?category=apple">
-                        Apple
-                    </a>
-
-                    <a href="pages/category.html?category=devices">
-                        Devices
-                    </a>
-
-                    <a href="pages/category.html?category=business">
-                        Business
-                    </a>
-
+                    <span>Explore</span>
+                    <a href="/">Home</a>
+                    <a href="/category/news/">News</a>
+                    <a href="/category/artificial-intelligence/">Artificial Intelligence</a>
+                    <a href="/category/apple/">Apple</a>
+                    <a href="/category/devices/">Devices &amp; Technology</a>
+                    <a href="/category/business/">Business &amp; Startups</a>
+                    <a href="/category/south-africa/">South Africa</a>
+                    <a href="/category/football/">Football</a>
                 </div>
 
-
-
                 <div>
-
-                    <span>
-                        Mantech
-                    </span>
-
-                    <a href="pages/about.html">
-                        About
-                    </a>
-
-                    <a href="pages/studio.html">
-                        Studio
-                    </a>
-
-                    <a href="pages/work.html">
-                        Our Work
-                    </a>
-
-                    <a href="pages/contact.html">
-                        Contact
-                    </a>
-
-                    <a href="pages/advertise.html">
-                        Advertise
-                    </a>
-
-                    <a href="pages/privacy.html">
-                        Privacy
-                    </a>
-
+                    <span>Topics</span>
+                    <a href="/category/robotics/">Robotics</a>
+                    <a href="/category/software-development/">Software &amp; Development</a>
+                    <a href="/category/ev-mobility/">Electric Vehicles &amp; Mobility</a>
+                    <a href="/category/african-innovation/">African Innovation</a>
+                    <a href="/category/science-emerging-tech/">Science &amp; Emerging Technology</a>
                 </div>
 
+                <div>
+                    <span>Mantech</span>
+                    <a href="/pages/about.html">About</a>
+                    <a href="/pages/editorial-policy.html">Editorial Policy</a>
+                    <a href="/pages/corrections.html">Corrections</a>
+                    <a href="/pages/advertising-disclosure.html">Advertising &amp; Disclosure</a>
+                    <a href="/pages/contact.html">Contact</a>
+                    <a href="/pages/privacy.html">Privacy</a>
+                    <a href="/pages/advertise.html">Advertise</a>
+                    <a href="/pages/studio.html">Studio</a>
+                    <a href="/pages/work.html">Our Work</a>
+                </div>
 
             </div>
 
         </div>
 
 
-
         <div class="footer-bottom">
-
-            <span>
-                © 2026 Mantech Media
-            </span>
-
-            <span>
-                South Africa
-            </span>
-
+            <span>© 2026 Mantech Media</span>
+            <span>South Africa</span>
         </div>
-
 
     </footer>
 
 
 
-    <script src="data/articles.js"></script>
-    <script src="js/main.js"></script>
+    <script src="/data/categories.js"></script>
+    <script src="/data/articles.js"></script>
+    <script src="/js/main.js"></script>
 
 </body>
 
-</h
+</html>

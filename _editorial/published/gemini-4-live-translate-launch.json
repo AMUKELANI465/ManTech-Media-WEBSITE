@@ -1,0 +1,139 @@
+{
+  "status": "published",
+  "preparedOn": "2026-12-04",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Import through the editorial desk. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "gemini-4-live-translate-launch",
+    "title": "Google's Gemini 4 Live Answers Three Times Faster and Translates More Than 70 Languages",
+    "description": "Google's new real-time voice models cut response delays sharply. What Gemini 4 Live and Live Translate do, and where you can use them.",
+    "category": "artificial-intelligence",
+    "topics": [
+      "devices",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Google has released two new real-time audio models, Gemini 4 Live for spoken conversations and Gemini 4 Live Translate for speech translation, promising voice AI that responds with far less of the pause that makes talking to an assistant feel unnatural."
+      },
+      {
+        "type": "heading",
+        "text": "Faster first words"
+      },
+      {
+        "type": "paragraph",
+        "text": "In its announcement on 2 December, Google said Gemini 4 Live \"cuts time to first audio by over 3x\" compared with Gemini 3.8 Live, with initial latency of 0.39 seconds, down from more than a second in the previous generation. On the Tau Voice v2 benchmark, it said the model scored 79.6% with high thinking enabled, up from 65.1% for Gemini 3.8 Live. These are Google's own figures."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gemini 4 Live Translate supports more than 70 languages. Google said it cuts the wait before a translation starts from over three seconds to under two, and that in its tests across 1,500 speech segments in 12 language pairs it offered the fastest start time of the models evaluated. Every audio stream carries Google's SynthID watermark, which marks it as AI-generated."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "moq-myNQKL4",
+        "title": "Google Intelligent Eyewear hands-on: Gemini, a camera and speakers on your face",
+        "publisher": "Engadget",
+        "url": "https://www.youtube.com/watch?v=moq-myNQKL4",
+        "channelUrl": "https://www.youtube.com/@Engadget",
+        "relevance": "Engadget's hands-on with Google's intelligent eyewear, one of the devices Google says will run Gemini 4 Live and Live Translate when it goes on sale on 10 December.",
+        "attribution": "Video: \"Google Intelligent Eyewear hands-on: Gemini, a camera and speakers on your face\" by Engadget, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Where you can use it"
+      },
+      {
+        "type": "paragraph",
+        "text": "Google says Gemini 4 Live is available to everyone in Gemini Live in the Gemini app and in Search Live, and in preview for developers through Google AI Studio, Antigravity and the Gemini Live API, with business access coming. Gemini 4 Live Translate is rolling out globally in the Google Translate app on Android and iOS, where Google says it works with any headphones, and in Google Meet speech translation for eligible subscribers."
+      },
+      {
+        "type": "paragraph",
+        "text": "Both models will also run on Google's intelligent eyewear, glasses with Gemini built in, which Google says go on sale on 10 December, initially in the US and Korea. Engadget's hands-on reported that Google worked with Samsung, Gentle Monster and Warby Parker on the frames."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Speed is the difference between a voice assistant that feels like a tool and one that feels like a conversation, and between translation that interrupts a conversation and translation that follows it. For South African users, the Translate app rollout is the part that applies now; Google has not said which of the country's official languages are among the 70-plus supported, so it is worth testing your own language pair before relying on it."
+      },
+      {
+        "type": "source",
+        "text": "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate, by Bo Li and Evan Crew (December 2, 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      {
+        "type": "source",
+        "text": "TestingCatalog: Google launches Gemini 4 Live and Gemini 4 Live Translate (December 3, 2026)",
+        "url": "https://www.testingcatalog.com/google-launches-gemini-4-live-and-gemini-4-live-translate/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/gemini-4-live-translate-launch.jpg",
+      "alt": "Aerial view of Google's main campus in Mountain View, California, with low buildings, trees and car parks",
+      "creditText": "Google campus, Mountain View, Austin McKinley via Wikimedia Commons, CC BY 3.0 (illustrative image)",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "All performance figures, availability and the eyewear date are from Google's own blog post (read 4 December 2026) and are labelled as Google's figures. The blog is inconsistent on Antigravity (both 'available' and 'in preview'); the text says preview for developers. Eyewear partners from Engadget's video description. TestingCatalog's pricing figures were not verified and are not used. Which South African languages are supported was not found; the text says so. No official Google video for this launch was found (see video record).",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker. The desk's 'Check videos with YouTube' must pass for this revision before submission.",
+    "videos": [
+      {
+        "title": "Google Intelligent Eyewear hands-on: Gemini, a camera and speakers on your face",
+        "publisher": "Engadget",
+        "channelUrl": "https://www.youtube.com/@Engadget",
+        "videoId": "moq-myNQKL4",
+        "url": "https://www.youtube.com/watch?v=moq-myNQKL4",
+        "relevance": "Engadget's hands-on with Google's intelligent eyewear, one of the devices Google says will run Gemini 4 Live and Live Translate when it goes on sale on 10 December.",
+        "attribution": "Video: \"Google Intelligent Eyewear hands-on: Gemini, a camera and speakers on your face\" by Engadget, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-04",
+        "embeddingEnabled": true,
+        "channelId": "UC-6OW5aJYBFM33zXQlBKPNA",
+        "uploaded": "2026-11-12",
+        "length": "4:32"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the channel and title recorded above; the watch page reported playabilityStatus OK, playableInEmbed true and South Africa among available countries. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube: \"Gemini 4 Live Google\", \"Introducing Gemini 4 Live\": only creator and AI-news channels; no upload by Google's official channels.",
+      "YouTube: \"Google Gemini Live Translate eyewear official\": Google's own translation video is 11 months old (earlier model); Engadget moq-myNQKL4 selected."
+    ],
+    "rejectedCandidates": [
+      "Google xdPIwgDriTg (\"Introducing Gemini's speech-to-speech translation capabilities\"): official but about an earlier model, 11 months old.",
+      "Creator channels (AI with Surya, MattVidPro, Insight AI, AI Unboxed and others): not the original publisher. Rejected."
+    ],
+    "concerns": [
+      "Relevance is partial: the Engadget video is about the eyewear (one of the places the new models will run), filmed before the Gemini 4 Live announcement. The editor may prefer an exception or wait for an official Google video."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate, by Bo Li and Evan Crew (December 2, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title": "TestingCatalog: Google launches Gemini 4 Live and Gemini 4 Live Translate (December 3, 2026)",
+      "url": "https://www.testingcatalog.com/google-launches-gemini-4-live-and-gemini-4-live-translate/"
+    }
+  ],
+  "publication": {
+    "publishedOn": "2026-12-04",
+    "approval": "Approved for publication by the editor in the Claude Code conversation on 4 December 2026 (\"approve the three rewrites, apply them ... replace the articles with the ones that you did, and add the videos\"). Published by the AI assistant at the editor's instruction. approvedBy/approvedAt are not set: the AI does not record approval identities.",
+    "videoVerification": "Checked with YouTube oEmbed and the watch page on 4 December 2026 (exists, embeddable, available in ZA). The editorial Worker's own video check has not run: no verification stamp is recorded."
+  }
+}

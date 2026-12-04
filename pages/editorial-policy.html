@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <meta name="google-adsense-account" content="ca-pub-3879026011895933">
+
+    <!-- Security: this site loads nothing from outside itself
+         (no external fonts/scripts/CDNs), so a strict Content-Security-Policy
+         costs nothing and blocks most injection attacks outright. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; base-uri 'self'; form-action 'self' mailto:; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <meta name="description" content="How Mantech Media chooses, researches, verifies, attributes, reviews and corrects its journalism, including how we use AI tools.">
+    <link rel="canonical" href="https://www.mant3chmedia.co.za/pages/editorial-policy.html">
+
+    <title>Editorial Policy — Mantech Media</title>
+
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32-dark.png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16-dark.png" media="(prefers-color-scheme: dark)">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mantech Media">
+    <meta property="og:title" content="Editorial Policy">
+    <meta property="og:description" content="How Mantech Media chooses, researches, verifies, attributes, reviews and corrects its journalism, including how we use AI tools.">
+    <meta property="og:url" content="https://www.mant3chmedia.co.za/pages/editorial-policy.html">
+    <meta property="og:image" content="https://www.mant3chmedia.co.za/assets/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+
+<body class="category-page">
+
+
+    <!-- ==========================================
+         HEADER
+    =========================================== -->
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <a href="../index.html" class="brand">
+
+                <img
+                    src="../assets/icons/lockup-black.png"
+                    alt="Mantech Media"
+                    class="logo"
+                >
+
+            </a>
+
+
+            <nav class="desktop-navigation" aria-label="Sections">
+                <a href="/category/news/">News</a>
+                <a href="/category/artificial-intelligence/">AI</a>
+                <a href="/category/apple/">Apple</a>
+                <a href="/category/devices/">Devices</a>
+                <a href="/category/business/">Business</a>
+                <a href="/category/south-africa/">South Africa</a>
+                <a href="/category/football/">Football</a>
+                <a href="/pages/studio.html" class="nav-studio-link">Studio</a>
+            </nav>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="icon-button"
+                    id="searchButton"
+                    type="button"
+                    aria-label="Search"
+                >
+
+                    <span class="search-icon"></span>
+
+                </button>
+
+
+                <a
+                    href="../index.html#newsletter"
+                    class="subscribe-button"
+                >
+                    Subscribe
+                </a>
+
+
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    type="button"
+                    aria-controls="mobileNavigation"
+                    aria-expanded="false"
+                >
+
+                    <span class="menu-button-label">Menu</span>
+                    <span class="menu-chevron" aria-hidden="true"></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOBILE NAVIGATION -->
+
+        <div
+            class="mobile-navigation"
+            id="mobileNavigation"
+        >
+
+            <nav aria-label="Sections">
+                <a href="/">Home</a>
+                <a href="/category/news/">News</a>
+                <a href="/category/artificial-intelligence/">Artificial Intelligence</a>
+                <a href="/category/apple/">Apple</a>
+                <a href="/category/devices/">Devices &amp; Technology</a>
+                <a href="/category/business/">Business &amp; Startups</a>
+                <a href="/category/south-africa/">South Africa</a>
+                <a href="/category/football/">Football</a>
+                <span class="mobile-navigation-label">Topics</span>
+                <a href="/category/robotics/" class="mobile-topic-link">Robotics</a>
+                <a href="/category/software-development/" class="mobile-topic-link">Software &amp; Development</a>
+                <a href="/category/ev-mobility/" class="mobile-topic-link">Electric Vehicles &amp; Mobility</a>
+                <a href="/category/african-innovation/" class="mobile-topic-link">African Innovation</a>
+                <a href="/category/science-emerging-tech/" class="mobile-topic-link">Science &amp; Emerging Technology</a>
+            </nav>
+
+
+            <div class="mobile-navigation-footer">
+
+                <a href="../index.html#newsletter">
+                    Mantech Daily
+                </a>
+
+                <a href="studio.html">
+                    Mantech Studio
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==========================================
+         SEARCH
+    =========================================== -->
+
+    <div
+        class="search-overlay"
+        id="searchOverlay"
+    >
+
+        <div class="search-container">
+
+            <div class="search-top">
+
+                <span>
+                    Search Mantech
+                </span>
+
+                <button
+                    id="closeSearch"
+                    type="button"
+                >
+                    Close
+                </button>
+
+            </div>
+
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search stories, topics and technology..."
+                autocomplete="off"
+            >
+
+
+            <div
+                class="search-results"
+                id="searchResults"
+            >
+
+                <p>
+                    Start typing to search Mantech.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <main>
+        <section class="category-hero">
+            <div class="category-hero-inner">
+                <div class="category-hero-number"><span>—</span></div>
+                <div class="category-hero-content">
+                    <span class="category-kicker">STANDARDS</span>
+                    <h1>Editorial Policy.</h1>
+                    <p>How we research, verify, write, review and correct our stories.</p>
+                </div>
+            </div>
+        </section>
+        <section class="content-section">
+            <div class="article-content">
+<p class="policy-updated">Last updated: 4 December 2026</p>
+<p>Mantech Media covers technology, artificial intelligence, Apple, devices, business, African innovation and football for readers in South Africa and beyond. This policy explains how our stories are made and what readers can expect from us.</p>
+<h2>What we publish</h2>
+<p>We publish news, explainers and analysis. A news story reports what happened and why it matters. An explainer gives the background a reader needs to understand a development. Analysis offers our interpretation of verified facts; it is written so readers can see which parts are fact and which parts are our assessment. We do not publish stories simply to target a search term or to increase the number of pages on the site.</p>
+<h2>Choosing stories</h2>
+<p>Our editors decide what to cover. We prioritise developments that affect readers, especially in South Africa and the rest of Africa, and stories where we can add explanation, context or analysis that is not already easy to find.</p>
+<h2>Research and verification</h2>
+<ul class="policy-list">
+<li>We prefer primary sources: official announcements, filings, regulatory documents, research papers, court records, competition and club statements, and on-the-record interviews.</li>
+<li>Important facts are checked against more than one reliable source where possible. When only one source supports a claim, we say so.</li>
+<li>Company claims, benchmarks, forecasts and marketing figures are attributed to the company that made them and are not presented as independently verified.</li>
+<li>We clearly separate confirmed information from reports, projections, speculation and opinion.</li>
+<li>We do not invent facts, statistics, quotations, sources, events or expert opinions.</li>
+</ul>
+<h2>Football reporting</h2>
+<p>Results, fixtures and statistics are checked against the competition organiser or the clubs involved. A transfer is described as confirmed only after the clubs, the player or the league have announced it. Anything else is labelled as a report or rumour and attributed to the outlet that published it.</p>
+<h2>Original work and attribution</h2>
+<p>We do not copy or rewrite other publishers' articles. When our reporting builds on another outlet's work, we credit and link to it. Quotations are reproduced accurately and attributed to the person who said them and, where we did not obtain them ourselves, to the outlet that first published them. Every story lists the sources it relies on.</p>
+<h2>How we use AI tools</h2>
+<p>We use AI tools to help with our journalism. An AI assistant may research a story, gather and organise its sources, find the original publisher's video, and write a draft. Some of our stories are drafted largely by an AI assistant from the sources listed with them.</p>
+<p>A human editor is in charge of everything we publish:</p>
+<ul class="policy-list">
+<li>Nothing is published until an editor has reviewed the story and its sources and approved it.</li>
+<li>On an editor's instruction, an AI assistant may prepare an approved story in our publishing system. It cannot approve a story, and an editor decides when the site goes live.</li>
+<li>The editor is responsible for every story, however it was drafted.</li>
+<li>We do not use AI to create quotations, and we do not present AI-generated images as photographs of real events.</li>
+</ul>
+<p>AI tools can make mistakes, and so can people. If you spot an error, please tell us through our <a href="corrections.html">Corrections Policy</a>.</p>
+<h2>Images and video</h2>
+<p>Images are credited to their creator or provider. A credit does not by itself give us permission to use an image; we use images that are licensed, provided for press use, in the public domain, or otherwise cleared, and we replace images when their rights are unclear. Videos from other publishers are embedded from their official channels through YouTube's embed player, are clearly labelled with the publisher's name, and are never presented as Mantech Media footage. Story cards on our homepage and section pages show the video's YouTube thumbnail with the same publisher credit. We do not download or re-upload other publishers' videos.</p>
+<h2>Independence</h2>
+<p>Advertisers and sponsors do not influence our editorial decisions. Sponsored material, if we accept any, is clearly labelled. See our <a href="advertising-disclosure.html">Advertising &amp; Disclosure Policy</a>.</p>
+<h2>Corrections</h2>
+<p>When we get something wrong, we correct it and say so on the story. See our <a href="corrections.html">Corrections Policy</a> for how to report an error.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to <a href="mailto:mabasaamu0@gmail.com">mabasaamu0@gmail.com</a>.</p>
+            </div>
+        </section>
+    </main>
+
+
+        <section class="studio">
+            <div class="studio-inner">
+                <p>Have a story worth covering?</p>
+                <a href="contact.html">Get in touch →</a>
+            </div>
+        </section>
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+
+            <div class="footer-brand">
+
+                <a href="../index.html">
+                    Mantech
+                </a>
+
+                <p>
+                    Technology, business and the future.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+                    <span>Explore</span>
+                    <a href="/">Home</a>
+                    <a href="/category/news/">News</a>
+                    <a href="/category/artificial-intelligence/">Artificial Intelligence</a>
+                    <a href="/category/apple/">Apple</a>
+                    <a href="/category/devices/">Devices &amp; Technology</a>
+                    <a href="/category/business/">Business &amp; Startups</a>
+                    <a href="/category/south-africa/">South Africa</a>
+                    <a href="/category/football/">Football</a>
+                </div>
+
+                <div>
+                    <span>Topics</span>
+                    <a href="/category/robotics/">Robotics</a>
+                    <a href="/category/software-development/">Software &amp; Development</a>
+                    <a href="/category/ev-mobility/">Electric Vehicles &amp; Mobility</a>
+                    <a href="/category/african-innovation/">African Innovation</a>
+                    <a href="/category/science-emerging-tech/">Science &amp; Emerging Technology</a>
+                </div>
+
+                <div>
+                    <span>Mantech</span>
+                    <a href="/pages/about.html">About</a>
+                    <a href="/pages/editorial-policy.html">Editorial Policy</a>
+                    <a href="/pages/corrections.html">Corrections</a>
+                    <a href="/pages/advertising-disclosure.html">Advertising &amp; Disclosure</a>
+                    <a href="/pages/contact.html">Contact</a>
+                    <a href="/pages/privacy.html">Privacy</a>
+                    <a href="/pages/advertise.html">Advertise</a>
+                    <a href="/pages/studio.html">Studio</a>
+                    <a href="/pages/work.html">Our Work</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <span>© 2026 Mantech Media</span>
+            <span>South Africa</span>
+        </div>
+
+    </footer>
+
+
+
+    <script src="../data/articles.js"></script>
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>
