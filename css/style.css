@@ -4173,6 +4173,18 @@ a.article-video-play {
    ========================================================= */
 
 /* The row of three opens the homepage; the lead story sits under it */
+.top-stories-label {
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+
+    border-bottom: 2px solid currentColor;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
 .top-stories {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));

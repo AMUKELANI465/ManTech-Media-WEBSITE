@@ -1181,6 +1181,7 @@ function renderHomepage(model) {
     parts.push(`<section class="featured-section" id="featuredSection" aria-label="Top stories">
 
 ${top.length ? `
+            <h2 class="top-stories-label">Trending News</h2>
             <div class="top-stories">${top.map(function (article) {
                 return storyCard(model, article, { summary: false });
             }).join("")}
