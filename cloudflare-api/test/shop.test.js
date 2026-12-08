@@ -91,6 +91,7 @@ async function checkout(env, email = "Reader@Example.com") {
 test("the price comes from the catalogue, with the launch offer, never from the browser", function () {
     assert.equal(priceInCents(book, "2026-12-09"), 8000);
     assert.equal(priceInCents({ ...book, launchOffer: { endsOn: "2027-03-09", priceAfter: 160 } }, "2027-03-10"), 16000);
+    assert.equal(priceInCents({ ...book, launchOffer: { days: 7, priceAfter: 160 } }, "2030-01-01"), 8000);
 });
 
 test("checkout creates a pending order and sends the buyer to Paystack for R80.00", async function () {
@@ -239,7 +240,7 @@ test("the real published catalogue: Grow Your Letter is paused, or on Paystack s
     }
     assert.equal(response.status, 200);
     const today = new Date(Date.now() + 2 * 3600 * 1000).toISOString().slice(0, 10);
-    assert.equal(paystack.initialized[0].amount, today <= "2027-03-09" ? 8000 : 16000);
+    assert.equal(paystack.initialized[0].amount, priceInCents(record, today));
 });
 
 test("onSaleSoon pauses buying on the server too", async function () {

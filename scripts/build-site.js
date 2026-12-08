@@ -239,8 +239,11 @@ function mobileNavigation(model) {
         return `\n                <a href="${categoryPath(category.slug)}" class="mobile-topic-link">${escapeHTML(category.title)}</a>`;
     }).join("");
 
-    const libraryLink = model.library && model.library.visible ? `\n                <a href="/library/">Library: Guides &amp; Publications</a>` : "";
-    return `<nav aria-label="Sections">\n                <a href="/">Home</a>${sections}${libraryLink}${topics ? `\n                <span class="mobile-navigation-label">Topics</span>${topics}` : ""}\n            </nav>`;
+    // Shop sits right under Home and goes straight to the newest book, where
+    // it is sold; the whole shop is one more tap from there.
+    const newest = newestPublication(model);
+    const libraryLink = newest ? `\n                <a href="${library.publicationPath(newest.slug)}" class="mobile-shop-link"><span class="mobile-shop-label">${libraryIcon("tag")} Shop</span><span class="mobile-shop-note">New book: ${escapeHTML(newest.title)}${library.isFree(newest) ? " · Free" : (newest.onSaleSoon === true ? " · On sale soon" : ` · ${library.formatPrice(newest)}`)}</span></a>` : "";
+    return `<nav aria-label="Sections">\n                <a href="/">Home</a>${libraryLink}${sections}${topics ? `\n                <span class="mobile-navigation-label">Topics</span>${topics}` : ""}\n            </nav>`;
 }
 
 function mobileNavigationFooter(model) {
@@ -887,6 +890,8 @@ ${related.length ? `
 
     ${footer(model)}
 
+    ${libraryDropup(model)}
+
     <script src="/data/categories.js"></script>
     <script src="/data/articles.js"></script>
     <script src="/js/api-config.js"></script>
@@ -1053,6 +1058,8 @@ ${isLanding ? renderSectionLanding(model, category, stories) : standardCategoryB
     </main>
 
     ${footer(model)}
+
+    ${libraryDropup(model)}
 
     <script src="/data/categories.js"></script>
     <script src="/data/articles.js"></script>
@@ -1674,9 +1681,11 @@ function downloadName(publication) {
 }
 
 // The price as a shop shows it: the amount first, then what you get for it.
-// "R160.00 from 10 March 2027": the real price once a launch offer ends.
+// "50% off for the first week of launch. R160.00 after that": no dates, since
+// the first day of sales is not known while a book is "On sale soon".
 function launchNote(offer) {
-    return `${library.formatRand(offer.priceAfter)} from ${formatDate(offer.startsAfter)}`;
+    const period = !offer.days ? "launch" : offer.days === 7 ? "the first week of launch" : `the first ${offer.days} days of launch`;
+    return `${offer.percentOff}% off for ${period}. ${library.formatRand(offer.priceAfter)} after that`;
 }
 
 function priceTag(publication, options) {
@@ -1686,7 +1695,7 @@ function priceTag(publication, options) {
     return `<div class="product-price${free ? " is-free" : ""}${offer ? " is-launch" : ""}${opts.size ? ` is-${opts.size}` : ""}">
                             <span class="product-price-amount">${library.formatPrice(publication)}</span>
                             <span class="product-price-label">${free ? "Free digital edition" : (offer ? "Launch price" : "Digital edition")}</span>${offer ? `
-                            <span class="product-price-note">Launch special until ${formatDate(offer.endsOn)}. ${launchNote(offer)}.</span>` : ""}
+                            <span class="product-price-note">${launchNote(offer)}.</span>` : ""}
                         </div>`;
 }
 
@@ -1803,6 +1812,57 @@ function libraryScripts() {
     <script src="/js/library.js"></script>`;
 }
 
+// The newest publication: the one the homepage strip, the mobile menu's Shop
+// item and the drop-up advert all point to. Null while the Library is empty.
+function newestPublication(model) {
+    if (!model.library || !model.library.visible || !model.library.publications.length) {
+        return null;
+    }
+    return model.library.publications.slice().sort(library.byNewestPublication)[0];
+}
+
+// A drop-up advert for the newest book along the bottom of every news page.
+// It rises a moment after the page opens; the handle drops it down to a slim
+// tab so reading carries on (js/main.js remembers that choice). Without
+// JavaScript it stays hidden. Kept between markers so builds replace it.
+function libraryDropup(model) {
+    const newest = newestPublication(model);
+    if (!newest) {
+        return "<!-- build:dropup --><!-- /build:dropup -->";
+    }
+    const url = library.publicationPath(newest.slug);
+    const kind = newest.category === "guides" ? "guide" : "book";
+    const free = library.isFree(newest);
+    const soon = newest.onSaleSoon === true;
+    const offer = library.launchOffer(newest);
+    const status = free ? `New free ${kind}` : (soon ? `New ${kind} · On sale soon` : `New ${kind} · Out now`);
+    const readable = library.readableFile(newest);
+    const pitch = offer ? `${launchNote(offer)}.` : escapeHTML(newest.subtitle || newest.summary || "");
+    return `<!-- build:dropup -->
+    <aside class="book-dropup" id="bookDropup" data-dropup="${escapeHTML(newest.slug)}" aria-label="New from the Mantech Media Library" hidden>
+        <button class="book-dropup-handle" id="bookDropupHandle" type="button" aria-expanded="true" aria-controls="bookDropupPanel">
+            <span class="book-dropup-handle-label">${status}</span>
+            <span class="book-dropup-chevron" aria-hidden="true"></span>
+            <span class="visually-hidden" data-dropup-action>Hide this advert</span>
+        </button>
+        <div class="book-dropup-panel" id="bookDropupPanel">
+            <a class="book-dropup-cover" href="${url}" tabindex="-1" aria-hidden="true">
+                ${bookCover(model, newest, { decorative: true, className: "book-mini book-dropup-book" })}
+            </a>
+            <div class="book-dropup-body">
+                <span class="book-dropup-tags"><span class="library-strip-tag">${soon ? "Coming soon" : `New ${kind}`}</span>${offer && offer.percentOff > 0 ? `<span class="library-strip-tag is-offer">Launch special · ${offer.percentOff}% off</span>` : ""}</span>
+                <p class="book-dropup-title"><a href="${url}">${escapeHTML(newest.title)}</a></p>
+                <p class="book-dropup-text">${free ? "Free to download." : `${library.formatPrice(newest)}${pitch ? `: ${pitch}` : ""}`}</p>
+                <div class="book-dropup-actions">
+                    <a class="book-dropup-button" href="${url}">${soon ? "See the book" : (free ? "Download free" : `Get it · ${library.formatPrice(newest)}`)}</a>${readable ? `
+                    <a class="book-dropup-link" href="${library.readerPath(newest.slug)}">Read the free sample</a>` : ""}
+                </div>
+            </div>
+        </div>
+    </aside>
+    <!-- /build:dropup -->`;
+}
+
 // A slim strip at the very top of the homepage pointing to the Library.
 // Hidden, like the Library link, until something has been published.
 // The first thing on the homepage once the Library is open: an advert for
@@ -1811,7 +1871,7 @@ function libraryHomepageStrip(model) {
     if (!model.library.visible) {
         return "";
     }
-    const newest = model.library.publications.slice().sort(library.byNewestPublication)[0];
+    const newest = newestPublication(model);
     const url = library.publicationPath(newest.slug);
     const kind = newest.category === "guides" ? "guide" : "book";
     const free = library.isFree(newest);
@@ -1822,7 +1882,7 @@ function libraryHomepageStrip(model) {
             </a>
             <div class="library-strip-body">
                 <span class="library-strip-tags"><span class="library-strip-tag">New ${kind}${free ? " · Free" : ""}</span>${offer && offer.percentOff > 0 ? `<span class="library-strip-tag is-offer">Launch special · ${offer.percentOff}% off</span>` : ""}</span>
-                <p class="library-strip-text"><a class="library-strip-title" href="${url}">${escapeHTML(newest.title)}</a>${offer ? ` <span class="library-strip-subtitle is-offer">${library.formatPrice(newest)} until ${formatDate(offer.endsOn)}, then ${library.formatRand(offer.priceAfter)}</span>` : (newest.subtitle ? ` <span class="library-strip-subtitle">${escapeHTML(newest.subtitle)}</span>` : "")}</p>
+                <p class="library-strip-text"><a class="library-strip-title" href="${url}">${escapeHTML(newest.title)}</a>${offer ? ` <span class="library-strip-subtitle is-offer">${library.formatPrice(newest)}: ${launchNote(offer)}</span>` : (newest.subtitle ? ` <span class="library-strip-subtitle">${escapeHTML(newest.subtitle)}</span>` : "")}</p>
             </div>
             <div class="library-strip-actions">
                 <a class="library-strip-buy" href="${url}">${free ? "Download free" : (newest.onSaleSoon === true ? `On sale soon · ${library.formatPrice(newest)}` : `Get it · ${library.formatPrice(newest)}`)}</a>
@@ -2260,7 +2320,7 @@ function renderPublication(model, publication) {
                         <a class="library-button is-block" ${buyAttributes(buy)}>${libraryIcon("tag")} Buy for ${library.formatPrice(publication)}</a>${sample ? `
                         <a class="library-button is-secondary is-block" href="${escapeHTML(sample)}" download="${escapeHTML(`${slug}-sample-mantech-media.pdf`)}" type="application/pdf">${libraryIcon("download")} Download free sample (PDF)</a>
                         <a class="text-link pdp-read-sample" href="${library.readerPath(slug)}">Or read the sample online <span aria-hidden="true">→</span></a>` : ""}`;
-        const launchTerms = launch ? [["tag", `Launch special: ${library.formatPrice(publication)} until ${formatDate(launch.endsOn)}. From ${formatDate(launch.startsAfter)} the price is ${library.formatRand(launch.priceAfter)}.`]] : [];
+        const launchTerms = launch ? [["tag", `Launch special: ${launchNote(launch)}.`]] : [];
         assurances = onlineCheckout(model, publication)
             ? [
                 ...launchTerms,
@@ -2284,7 +2344,7 @@ function renderPublication(model, publication) {
                         <a class="library-button is-secondary is-block" href="${escapeHTML(sample)}" download="${escapeHTML(`${slug}-sample-mantech-media.pdf`)}" type="application/pdf">${libraryIcon("download")} Download free sample (PDF)</a>
                         <a class="text-link pdp-read-sample" href="${library.readerPath(slug)}">Or read the sample online <span aria-hidden="true">→</span></a>` : ""}`;
         assurances = [
-            ...(launch ? [["tag", `Launch special: ${library.formatPrice(publication)} until ${formatDate(launch.endsOn)}. From ${formatDate(launch.startsAfter)} the price is ${library.formatRand(launch.priceAfter)}.`]] : []),
+            ...(launch ? [["tag", `Launch special: ${launchNote(launch)}.`]] : []),
             ["shield", "On sale soon: you'll be able to buy this book here shortly, with secure payment by Paystack."],
             ["device", "Meanwhile, the free sample is yours to download and read."]
         ];
@@ -2313,7 +2373,7 @@ function renderPublication(model, publication) {
         ["Published", publication.publishedOn ? formatDate(publication.publishedOn) : ""],
         ["Updated", publication.updatedOn && publication.updatedOn !== publication.publishedOn ? formatDate(publication.updatedOn) : ""],
         ["ISBN", publication.isbn || ""],
-        ["Price", `${library.formatPrice(publication)}${free ? " (free digital edition)" : ""}${launch ? ` (launch price until ${formatDate(launch.endsOn)}; ${launchNote(launch)})` : ""}`]
+        ["Price", `${library.formatPrice(publication)}${free ? " (free digital edition)" : ""}${launch ? ` (launch price: ${launchNote(launch)})` : ""}`]
     ].filter(function (row) {
         return row[1];
     });
@@ -2716,6 +2776,10 @@ function renderForwardingPage(model, oldId, target) {
 // Refresh shared fragments inside hand-written pages
 // ----------------------------------------------------------
 
+// The first of the shared scripts at the foot of a page (any path style):
+// the drop-up advert goes just before it.
+const SITE_SCRIPT = /\n([ \t]*)<script src="(?:\.\.\/|\/)?(?:data\/categories|data\/articles|js\/main)\.js"><\/script>/;
+
 function refreshHandwrittenPage(model, relativePath) {
     const fullPath = path.join(ROOT, relativePath);
     let html = fs.readFileSync(fullPath, "utf8");
@@ -2745,6 +2809,16 @@ function refreshHandwrittenPage(model, relativePath) {
     replace(/<div class="footer-links">[\s\S]*?<\/footer>/, function () {
         return footerLinks(model);
     }, "footer links");
+
+    if (/<!-- build:dropup -->[\s\S]*?<!-- \/build:dropup -->/.test(html)) {
+        html = html.replace(/<!-- build:dropup -->[\s\S]*?<!-- \/build:dropup -->/, function () {
+            return libraryDropup(model);
+        });
+    } else if (SITE_SCRIPT.test(html)) {
+        html = html.replace(SITE_SCRIPT, function (match, indent) {
+            return `\n${indent}${libraryDropup(model).trimStart()}\n${match}`;
+        });
+    }
 
     if (relativePath === "index.html") {
         replace(/<!-- build:home -->[\s\S]*?<!-- \/build:home -->/, function () {

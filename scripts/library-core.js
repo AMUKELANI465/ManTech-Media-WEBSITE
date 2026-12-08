@@ -110,10 +110,16 @@ function addDays(isoDate, days) {
 // offer or it has ended. This is a stated future price, never a "was" price.
 function launchOffer(publication, on) {
     const offer = publication && publication.launchOffer;
-    if (!offer || !ISO_DATE.test(String(offer.endsOn)) || !Number.isFinite(Number(offer.priceAfter))) {
+    if (!offer || !Number.isFinite(Number(offer.priceAfter))) {
         return null;
     }
-    if ((on || today()) > offer.endsOn) {
+    // No end date yet: the offer runs for the first `days` of sales, which
+    // have not started (the book is "On sale soon"), so it is still ahead.
+    const dated = ISO_DATE.test(String(offer.endsOn));
+    if (!dated && !(Number.isInteger(offer.days) && offer.days > 0)) {
+        return null;
+    }
+    if (dated && (on || today()) > offer.endsOn) {
         return null;
     }
     const amount = basePrice(publication);
@@ -121,8 +127,9 @@ function launchOffer(publication, on) {
     return {
         amount,
         priceAfter: after,
-        endsOn: offer.endsOn,
-        startsAfter: addDays(offer.endsOn, 1),
+        days: Number.isInteger(offer.days) ? offer.days : null,
+        endsOn: dated ? offer.endsOn : null,
+        startsAfter: dated ? addDays(offer.endsOn, 1) : null,
         percentOff: after > 0 ? Math.round((1 - amount / after) * 100) : 0
     };
 }
@@ -480,11 +487,19 @@ function validatePublication(publication, options) {
         const after = Number(offer && offer.priceAfter);
         if (free) {
             error("launchOffer is only for paid publications.");
-        } else if (!offer || !ISO_DATE.test(String(offer.endsOn))) {
+        } else if (!offer || typeof offer !== "object") {
+            error("launchOffer must be an object.");
+        } else if (offer.days !== undefined && !(Number.isInteger(offer.days) && offer.days > 0)) {
+            error("launchOffer.days must be a whole number of days, such as 7 for the first week.");
+        } else if (offer.endsOn !== undefined && !ISO_DATE.test(String(offer.endsOn))) {
             error("launchOffer.endsOn must be a YYYY-MM-DD date: the real last day of the launch price.");
+        } else if (offer.endsOn === undefined && offer.days === undefined) {
+            error("launchOffer needs days (such as 7) or endsOn (the real last day of the launch price).");
+        } else if (offer.endsOn === undefined && p.onSaleSoon !== true) {
+            error(`launchOffer.endsOn is required once the book is on sale: set it to the first day of sales plus ${offer.days - 1} days.`);
         } else if (!Number.isFinite(after) || after <= amount || Math.round(after * 100) !== after * 100) {
             error("launchOffer.priceAfter must be the real price after the offer, higher than price.amount.");
-        } else if (today() > offer.endsOn) {
+        } else if (offer.endsOn !== undefined && today() > offer.endsOn) {
             warn(`the launch price ended on ${offer.endsOn}; the site now charges ${formatRand(after)}. Set price.amount to ${after} and remove launchOffer.`);
         }
     }

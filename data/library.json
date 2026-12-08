@@ -173,7 +173,7 @@
       "checkout": "paystack",
       "onSaleSoon": true,
       "launchOffer": {
-        "endsOn": "2027-03-09",
+        "days": 7,
         "priceAfter": 160
       },
       "publishedOn": "2026-12-08",

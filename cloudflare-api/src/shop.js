@@ -71,7 +71,8 @@ export function southAfricanToday(now = Date.now()) {
 
 /**
  * The price today in cents, matching scripts/library-core.js: the launch
- * price until launchOffer.endsOn, then launchOffer.priceAfter.
+ * price until launchOffer.endsOn, then launchOffer.priceAfter. With no endsOn
+ * (the first week of sales has not started) the launch price applies.
  * @param {any} publication
  * @param {string} today
  */

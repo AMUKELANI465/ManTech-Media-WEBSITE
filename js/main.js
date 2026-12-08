@@ -723,3 +723,82 @@ document.querySelectorAll(".article-video[data-youtube-id]").forEach(function (f
     });
 
 });
+
+
+// ==========================================================
+// NEW BOOK DROP-UP
+// ==========================================================
+// The build puts an advert for the newest Library book at the bottom of
+// news pages (hidden until this runs). It rises a moment after the page
+// opens. The handle drops it down to a slim tab so reading carries on, and
+// lifts it back up. Once someone drops it down, it stays down on later pages
+// (remembered for that book on this device only).
+(function () {
+
+    const dropup = document.getElementById("bookDropup");
+    const handle = document.getElementById("bookDropupHandle");
+
+    if (!dropup || !handle) {
+        return;
+    }
+
+    const storageKey = `mantech-dropup-${dropup.dataset.dropup || "book"}`;
+    const actionLabel = handle.querySelector("[data-dropup-action]");
+    const panel = document.getElementById("bookDropupPanel");
+
+    function remembered() {
+        try {
+            return localStorage.getItem(storageKey) === "down";
+        } catch {
+            return false;
+        }
+    }
+
+    function remember(down) {
+        try {
+            if (down) {
+                localStorage.setItem(storageKey, "down");
+            } else {
+                localStorage.removeItem(storageKey);
+            }
+        } catch {
+            // Private browsing: the choice lasts for this page only.
+        }
+    }
+
+    function setOpen(open) {
+        dropup.classList.toggle("is-open", open);
+        handle.setAttribute("aria-expanded", open ? "true" : "false");
+        if (panel) {
+            // Off screen when dropped down: keep its links out of the Tab order.
+            panel.inert = !open;
+        }
+        if (actionLabel) {
+            actionLabel.textContent = open ? "Hide this advert" : "Show the new book";
+        }
+    }
+
+    handle.addEventListener("click", function () {
+        const open = !dropup.classList.contains("is-open");
+        setOpen(open);
+        remember(!open);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && dropup.classList.contains("is-open") && dropup.contains(document.activeElement)) {
+            setOpen(false);
+            remember(true);
+        }
+    });
+
+    // Start as the slim tab; rise after a short pause unless it was dropped down before.
+    setOpen(false);
+    dropup.hidden = false;
+
+    if (!remembered()) {
+        window.setTimeout(function () {
+            setOpen(true);
+        }, 2500);
+    }
+
+})();

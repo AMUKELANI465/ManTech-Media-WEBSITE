@@ -155,6 +155,7 @@ test("the empty Library builds an unlinked, noindex holding page and leaves the 
     assert.doesNotMatch(read(dir, "index.html"), /library-feature|library-strip|Discover our books|href="\/library\/"/);
     assert.doesNotMatch(read(dir, "sitemap.xml"), /\/library\//);
     assert.doesNotMatch(read(dir, "pages/about.html"), /href="\/library\/"/);
+    assert.doesNotMatch(read(dir, "pages/about.html"), /bookDropup|mobile-shop-link/);
 });
 
 test("a publication goes from draft to published, featured and back", () => {
@@ -229,6 +230,15 @@ test("a publication goes from draft to published, featured and back", () => {
     // The strip advertising the newest publication opens the homepage, above the top stories.
     assert.match(home, /<aside class="library-strip"[\s\S]*?New guide · Free[\s\S]*?href="\/library\/from-idea-to-inbox\/">Download free[\s\S]*?href="\/library\/">Discover our books/);
     assert.ok(home.indexOf("library-strip") < home.indexOf("featuredSection"), "the strip comes before the top stories");
+    // The mobile menu's Shop item, right under Home, goes to the newest book.
+    assert.match(home, /<a href="\/">Home<\/a>\s*<a href="\/library\/from-idea-to-inbox\/" class="mobile-shop-link">[\s\S]*?Shop<\/span><span class="mobile-shop-note">New book: From Idea to Inbox · Free<\/span>/);
+    // The drop-up advert: on news pages (built and hand-written), once each, hidden until main.js runs.
+    for (const page of ["index.html", "pages/about.html"]) {
+        const html = read(dir, page);
+        assert.equal(html.split('id="bookDropup"').length, 2, page);
+        assert.match(html, /<aside class="book-dropup" id="bookDropup" data-dropup="from-idea-to-inbox"[^>]*hidden>[\s\S]*?href="\/library\/from-idea-to-inbox\/">Download free</);
+    }
+    assert.doesNotMatch(read(dir, "library/index.html"), /bookDropup/);
     assert.match(home, /href="\/library\/" class="library-button is-gold">Discover our books/);
     // Storefront: a card with a direct free download, and the shop controls.
     const store = read(dir, "library/index.html");
@@ -342,7 +352,7 @@ test("a launch price runs until its real end date, then the stated price applies
     const book = { title: "Book", price: { amount: 80, currency: "ZAR" }, launchOffer: { endsOn: "2027-03-09", priceAfter: 160 } };
     assert.equal(core.priceAmount(book, "2027-03-09"), 80);
     assert.equal(core.priceAmount(book, "2027-03-10"), 160);
-    assert.deepEqual(core.launchOffer(book, "2026-12-09"), { amount: 80, priceAfter: 160, endsOn: "2027-03-09", startsAfter: "2027-03-10", percentOff: 50 });
+    assert.deepEqual(core.launchOffer(book, "2026-12-09"), { amount: 80, priceAfter: 160, days: null, endsOn: "2027-03-09", startsAfter: "2027-03-10", percentOff: 50 });
     assert.equal(core.launchOffer(book, "2027-03-10"), null);
     const folder = fs.mkdtempSync(path.join(os.tmpdir(), "launch-"));
     const base = { slug: "book", status: "draft", title: "Book", author: "A", publisher: "P", summary: "S",
@@ -352,6 +362,20 @@ test("a launch price runs until its real end date, then the stated price applies
     assert.match(check({ ...base, launchOffer: { endsOn: "2027-03-09", priceAfter: 60 } }), /launchOffer\.priceAfter/);
     assert.match(check({ ...base, price: { amount: 0, currency: "ZAR" }, launchOffer: { endsOn: "2027-03-09", priceAfter: 160 } }), /only for paid/);
     assert.doesNotMatch(check({ ...base, launchOffer: { endsOn: "2027-03-09", priceAfter: 160 } }), /launchOffer/);
+});
+
+test("a first-week launch offer has no dates while the book is on sale soon", () => {
+    const book = { title: "Book", price: { amount: 80, currency: "ZAR" }, launchOffer: { days: 7, priceAfter: 160 } };
+    assert.equal(core.priceAmount(book, "2030-01-01"), 80);
+    assert.deepEqual(core.launchOffer(book, "2030-01-01"), { amount: 80, priceAfter: 160, days: 7, endsOn: null, startsAfter: null, percentOff: 50 });
+    const folder = fs.mkdtempSync(path.join(os.tmpdir(), "launch-week-"));
+    const base = { slug: "book", status: "draft", title: "Book", author: "A", publisher: "P", summary: "S",
+        description: ["D"], category: "guides", format: "PDF", price: { amount: 80, currency: "ZAR" }, file: {} };
+    const check = (record) => core.validatePublication(record, { folder, categories: new Set(["guides"]) }).errors.join("\n");
+    assert.doesNotMatch(check({ ...base, onSaleSoon: true, launchOffer: { days: 7, priceAfter: 160 } }), /launchOffer/);
+    assert.match(check({ ...base, launchOffer: { days: 7, priceAfter: 160 } }), /endsOn is required once the book is on sale.*plus 6 days/);
+    assert.match(check({ ...base, onSaleSoon: true, launchOffer: { days: 0, priceAfter: 160 } }), /launchOffer\.days/);
+    assert.match(check({ ...base, onSaleSoon: true, launchOffer: { priceAfter: 160 } }), /needs days/);
 });
 
 test("Paystack checkout: opt-in per book, live only with the shop API, then pay-and-download", () => {
