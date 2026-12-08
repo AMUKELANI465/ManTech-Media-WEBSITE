@@ -4723,6 +4723,15 @@ a.library-kicker:hover {
     background: var(--library-gold-light);
 }
 
+.library-button.is-disabled,
+.library-button.is-disabled:hover {
+    border-color: var(--border);
+    background: #ecebe7;
+    color: #6f6f6f;
+    box-shadow: none;
+    cursor: default;
+}
+
 .library-button.is-ghost {
     border-color: rgba(255, 255, 255, 0.35);
     background: transparent;

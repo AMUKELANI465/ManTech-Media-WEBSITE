@@ -132,7 +132,8 @@ async function productFor(env, slug) {
         // Everything in data/library.json is published (drafts never are).
         return item && item.slug === slug;
     });
-    if (!publication || publication.checkout !== "paystack") {
+    // "onSaleSoon" pauses buying (for example until Paystack approves the account).
+    if (!publication || publication.checkout !== "paystack" || publication.onSaleSoon === true) {
         return { ok: /** @type {const} */ (false), reason: "not_for_sale" };
     }
     const amountCents = priceInCents(publication, southAfricanToday());

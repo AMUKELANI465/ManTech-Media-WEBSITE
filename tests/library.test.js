@@ -401,3 +401,27 @@ test("Paystack checkout: opt-in per book, live only with the shop API, then pay-
     assert.match(read(dir, "library/checkout/index.html"), /connect-src[^"]*https:\/\/shop-api\.example\.workers\.dev/);
     assert.match(read(dir, "library/index.html"), /data-checkout="paystack"/, "the shop's cards use the checkout too");
 });
+
+test("onSaleSoon pauses buying: no Buy button or checkout, the sample stays", () => {
+    const base = { slug: "book", status: "draft", title: "Book", author: "A", publisher: "P", summary: "S",
+        description: ["D"], category: "guides", format: "PDF", price: { amount: 80, currency: "ZAR" }, file: {}, checkout: "paystack" };
+    assert.equal(core.purchaseLink({ ...base, onSaleSoon: true }), null);
+    assert.equal(core.purchaseLink({ ...base, onSaleSoon: false }).kind, "paystack");
+    const folder = fs.mkdtempSync(path.join(os.tmpdir(), "paused-"));
+    const check = (record) => core.validatePublication(record, { folder, categories: new Set(["guides"]) }).errors.join("\n");
+    assert.match(check({ ...base, onSaleSoon: "yes" }), /onSaleSoon must be true or false/);
+
+    const dir = copySite();
+    const inputs = writeInputs(dir);
+    fs.writeFileSync(path.join(dir, "js", "api-config.js"), 'window.MANTECH_API_CONFIG = Object.freeze({ apiBaseUrl: "https://shop-api.example.workers.dev", clerkPublishableKey: "", turnstileSiteKey: "" });\n');
+    cli(dir, "new", "paused-book", "--title", "Paused Book", "--category", "guides", "--price", "80");
+    fillDraft(dir, "paused-book", { checkout: "paystack", onSaleSoon: true });
+    cli(dir, "attach", "paused-book", "--sample-pdf", path.join(inputs, "guide.pdf"));
+    cli(dir, "publish", "paused-book", "--approved-by", "Test Editor");
+    build(dir);
+    const page = read(dir, "library/paused-book/index.html");
+    assert.doesNotMatch(page, /data-checkout=|Buy for R80\.00/);
+    assert.match(page, /aria-disabled="true">[\s\S]*?On sale soon/);
+    assert.match(page, /Download free sample \(PDF\)/);
+    assert.doesNotMatch(read(dir, "library/index.html"), /data-checkout=/);
+});

@@ -1765,7 +1765,7 @@ function productAction(publication, options) {
     if (buy) {
         return `<a class="product-action${extra}" ${buyAttributes(buy)} aria-label="${escapeHTML(`Buy ${publication.title} for ${library.formatPrice(publication)}`)}">${libraryIcon("tag")}<span>Buy for ${library.formatPrice(publication)}</span></a>`;
     }
-    return `<a class="product-action is-quiet${extra}" href="${url}" aria-label="${escapeHTML(`View details of ${publication.title}`)}"><span>View details</span>${libraryIcon("arrow")}</a>`;
+    return `<a class="product-action is-quiet${extra}" href="${url}" aria-label="${escapeHTML(`View details of ${publication.title}`)}"><span>${publication.onSaleSoon === true ? "On sale soon" : "View details"}</span>${libraryIcon("arrow")}</a>`;
 }
 
 function libraryCard(model, publication) {
@@ -1825,7 +1825,7 @@ function libraryHomepageStrip(model) {
                 <p class="library-strip-text"><a class="library-strip-title" href="${url}">${escapeHTML(newest.title)}</a>${offer ? ` <span class="library-strip-subtitle is-offer">${library.formatPrice(newest)} until ${formatDate(offer.endsOn)}, then ${library.formatRand(offer.priceAfter)}</span>` : (newest.subtitle ? ` <span class="library-strip-subtitle">${escapeHTML(newest.subtitle)}</span>` : "")}</p>
             </div>
             <div class="library-strip-actions">
-                <a class="library-strip-buy" href="${url}">${free ? "Download free" : `Get it · ${library.formatPrice(newest)}`}</a>
+                <a class="library-strip-buy" href="${url}">${free ? "Download free" : (newest.onSaleSoon === true ? `On sale soon · ${library.formatPrice(newest)}` : `Get it · ${library.formatPrice(newest)}`)}</a>
                 <a class="library-strip-cta" href="/library/">Discover our books ${libraryIcon("arrow")}</a>
             </div>
         </aside>`;
@@ -2278,6 +2278,16 @@ function renderPublication(model, publication) {
             : [
                 ["tag", "You will complete your purchase with our sales partner."]
             ];
+    } else if (publication.onSaleSoon === true) {
+        actions = `
+                        <span class="library-button is-block is-disabled" aria-disabled="true">${libraryIcon("tag")} On sale soon</span>${sample ? `
+                        <a class="library-button is-secondary is-block" href="${escapeHTML(sample)}" download="${escapeHTML(`${slug}-sample-mantech-media.pdf`)}" type="application/pdf">${libraryIcon("download")} Download free sample (PDF)</a>
+                        <a class="text-link pdp-read-sample" href="${library.readerPath(slug)}">Or read the sample online <span aria-hidden="true">→</span></a>` : ""}`;
+        assurances = [
+            ...(launch ? [["tag", `Launch special: ${library.formatPrice(publication)} until ${formatDate(launch.endsOn)}. From ${formatDate(launch.startsAfter)} the price is ${library.formatRand(launch.priceAfter)}.`]] : []),
+            ["shield", "On sale soon: you'll be able to buy this book here shortly, with secure payment by Paystack."],
+            ["device", "Meanwhile, the free sample is yours to download and read."]
+        ];
     } else {
         actions = `${readable ? `
                         <a class="library-button is-block" href="${library.readerPath(slug)}">${libraryIcon("read")} Read the sample</a>` : ""}

@@ -214,7 +214,7 @@ test("a failed Paystack start marks the order failed and tells the buyer to retr
     assert.equal(order.status, "failed");
 });
 
-test("the real published catalogue puts Grow Your Letter on Paystack sale at R80.00", async function () {
+test("the real published catalogue: Grow Your Letter is paused, or on Paystack sale at its launch price", async function () {
     const { readFileSync } = await import("node:fs");
     const real = JSON.parse(readFileSync(new URL("../../data/library.json", import.meta.url), "utf8"));
     const env = makeEnv();
@@ -231,7 +231,26 @@ test("the real published catalogue puts Grow Your Letter on Paystack sale at R80
         throw new Error(`Unexpected fetch ${href}`);
     };
     const response = await post(env, "/api/shop/checkout", { slug: "grow-your-letter", email: "reader@example.com" });
+    const record = real.publications.find((item) => item.slug === "grow-your-letter");
+    if (record.onSaleSoon === true) {
+        assert.equal(response.status, 404, "paused: no payment can start");
+        assert.equal(paystack.initialized.length, 0);
+        return;
+    }
     assert.equal(response.status, 200);
     const today = new Date(Date.now() + 2 * 3600 * 1000).toISOString().slice(0, 10);
     assert.equal(paystack.initialized[0].amount, today <= "2027-03-09" ? 8000 : 16000);
+});
+
+test("onSaleSoon pauses buying on the server too", async function () {
+    const env = makeEnv();
+    globalThis.fetch = async function (url) {
+        if (String(url) === `${origin}/data/library.json`) {
+            return Response.json({ publications: [{ ...book, onSaleSoon: true }] });
+        }
+        throw new Error(`Unexpected fetch ${url}`);
+    };
+    const response = await post(env, "/api/shop/checkout", { slug: "grow-your-letter", email: "a@b.co" });
+    assert.equal(response.status, 404);
+    assert.equal(await env.EDITORIAL_DB.prepare("SELECT COUNT(*) AS n FROM library_orders").first().then((row) => row.n), 0);
 });

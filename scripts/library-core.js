@@ -214,7 +214,9 @@ function orderEmailHref(publication) {
 }
 
 function purchaseLink(publication) {
-    if (!publication || isFree(publication)) {
+    // "onSaleSoon": buying is paused (for example while the payment account
+    // is being approved). The page shows "On sale soon" instead of Buy.
+    if (!publication || isFree(publication) || publication.onSaleSoon === true) {
         return null;
     }
     if (publication.purchaseUrl) {
@@ -484,6 +486,14 @@ function validatePublication(publication, options) {
             error("launchOffer.priceAfter must be the real price after the offer, higher than price.amount.");
         } else if (today() > offer.endsOn) {
             warn(`the launch price ended on ${offer.endsOn}; the site now charges ${formatRand(after)}. Set price.amount to ${after} and remove launchOffer.`);
+        }
+    }
+
+    if (p.onSaleSoon !== undefined) {
+        if (typeof p.onSaleSoon !== "boolean") {
+            error("onSaleSoon must be true or false.");
+        } else if (p.onSaleSoon && free) {
+            error("onSaleSoon is only for paid publications.");
         }
     }
 
