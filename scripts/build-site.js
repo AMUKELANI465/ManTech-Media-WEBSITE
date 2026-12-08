@@ -1706,8 +1706,43 @@ function productBadges(model, publication) {
 }
 
 // href/target attributes for a "Buy" link (external checkout or order email).
+// Paystack editions also carry data-checkout: js/library.js opens the
+// checkout when the shop API is configured, and leaves the email otherwise.
 function buyAttributes(link) {
-    return `href="${escapeHTML(link.href)}"${link.external ? ' target="_blank" rel="noopener"' : ""}`;
+    const checkout = link.kind === "paystack"
+        ? ` data-checkout="paystack" data-slug="${escapeHTML(link.slug)}" data-title="${escapeHTML(link.title)}" data-price="${escapeHTML(link.price)}"`
+        : "";
+    return `href="${escapeHTML(link.href)}"${link.external ? ' target="_blank" rel="noopener"' : ""}${checkout}`;
+}
+
+// True when Paystack checkout will work on the built pages: the publication
+// opts in and js/api-config.js names the shop API.
+function onlineCheckout(model, publication) {
+    const link = buyLink(publication);
+    return Boolean(link && link.kind === "paystack");
+}
+
+// The shop API origin for this build (set in main from js/api-config.js).
+let SHOP_API = "";
+
+// How a paid edition is bought on the built pages. A Paystack edition uses
+// the checkout only when the shop API is configured; until then it falls back
+// to its order email, or is shown as not yet on sale.
+function buyLink(publication) {
+    const link = library.purchaseLink(publication);
+    if (link && link.kind === "paystack" && !SHOP_API) {
+        return link.emailHref ? { kind: "email", href: link.emailHref, external: false } : null;
+    }
+    return link;
+}
+
+function apiOrigin(model) {
+    try {
+        const url = new URL(model.data.apiConfig.apiBaseUrl);
+        return url.protocol === "https:" || url.hostname === "localhost" || url.hostname === "127.0.0.1" ? url.origin : "";
+    } catch {
+        return "";
+    }
 }
 
 // The sample PDF of a paid edition, which visitors may download freely.
@@ -1726,7 +1761,7 @@ function productAction(publication, options) {
     if (pdf) {
         return `<a class="product-action${extra}" href="${escapeHTML(pdf)}" download="${escapeHTML(downloadName(publication))}" type="application/pdf" aria-label="${escapeHTML(`Download ${publication.title} (free PDF)`)}">${libraryIcon("download")}<span>Download free</span></a>`;
     }
-    const buy = library.purchaseLink(publication);
+    const buy = buyLink(publication);
     if (buy) {
         return `<a class="product-action${extra}" ${buyAttributes(buy)} aria-label="${escapeHTML(`Buy ${publication.title} for ${library.formatPrice(publication)}`)}">${libraryIcon("tag")}<span>Buy for ${library.formatPrice(publication)}</span></a>`;
     }
@@ -1763,6 +1798,7 @@ function libraryCard(model, publication) {
 function libraryScripts() {
     return `<script src="/data/categories.js"></script>
     <script src="/data/articles.js"></script>
+    <script src="/js/api-config.js"></script>
     <script src="/js/main.js"></script>
     <script src="/js/library.js"></script>`;
 }
@@ -1838,8 +1874,8 @@ function libraryHomepageSection(model) {
                         <p>${escapeHTML(publication.summary)}</p>
                         ${priceTag(publication, { size: "large" })}
                         <div class="library-feature-actions">
-                            ${library.purchaseLink(publication) ? `<a ${buyAttributes(library.purchaseLink(publication))} class="library-button is-gold">${libraryIcon("tag")} Buy for ${library.formatPrice(publication)}</a>
-                            ` : ""}<a href="${url}" class="library-button${library.purchaseLink(publication) ? " is-ghost" : ""}">View publication</a>${freePDF(publication) ? `
+                            ${buyLink(publication) ? `<a ${buyAttributes(buyLink(publication))} class="library-button is-gold">${libraryIcon("tag")} Buy for ${library.formatPrice(publication)}</a>
+                            ` : ""}<a href="${url}" class="library-button${buyLink(publication) ? " is-ghost" : ""}">View publication</a>${freePDF(publication) ? `
                             <a href="${escapeHTML(freePDF(publication))}" class="library-button is-secondary" download="${escapeHTML(downloadName(publication))}" type="application/pdf">${libraryIcon("download")} Download free</a>` : ""}
                         </div>
                     </div>
@@ -1960,7 +1996,7 @@ function renderLibraryIndex(model) {
                         <p class="shop-hero-summary">${escapeHTML(item.summary)}</p>
                         ${priceTag(item, { size: "large" })}
                         <div class="shop-hero-actions">
-                            ${productAction(item, { className: "is-solid" })}${freePDF(item) || library.purchaseLink(item) ? `
+                            ${productAction(item, { className: "is-solid" })}${freePDF(item) || buyLink(item) ? `
                             <a class="product-action is-quiet" href="${url}"><span>View details</span>${libraryIcon("arrow")}</a>` : ""}
                         </div>
                     </div>
@@ -2156,7 +2192,7 @@ function renderPublication(model, publication) {
         { name: publication.title, path: pagePath }
     ];
     const related = relatedPublications(model, publication);
-    const buy = library.purchaseLink(publication);
+    const buy = buyLink(publication);
     const launch = library.launchOffer(publication);
     const sample = samplePDF(publication);
     const samples = (publication.sample && Array.isArray(publication.sample.pages)) ? publication.sample.pages : [];
@@ -2224,9 +2260,17 @@ function renderPublication(model, publication) {
                         <a class="library-button is-block" ${buyAttributes(buy)}>${libraryIcon("tag")} Buy for ${library.formatPrice(publication)}</a>${sample ? `
                         <a class="library-button is-secondary is-block" href="${escapeHTML(sample)}" download="${escapeHTML(`${slug}-sample-mantech-media.pdf`)}" type="application/pdf">${libraryIcon("download")} Download free sample (PDF)</a>
                         <a class="text-link pdp-read-sample" href="${library.readerPath(slug)}">Or read the sample online <span aria-hidden="true">→</span></a>` : ""}`;
-        assurances = buy.kind === "email"
+        const launchTerms = launch ? [["tag", `Launch special: ${library.formatPrice(publication)} until ${formatDate(launch.endsOn)}. From ${formatDate(launch.startsAfter)} the price is ${library.formatRand(launch.priceAfter)}.`]] : [];
+        assurances = onlineCheckout(model, publication)
             ? [
-                ...(launch ? [["tag", `Launch special: ${library.formatPrice(publication)} until ${formatDate(launch.endsOn)}. From ${formatDate(launch.startsAfter)} the price is ${library.formatRand(launch.priceAfter)}.`]] : []),
+                ...launchTerms,
+                ["shield", "Pay securely on Paystack's checkout page. We never see your card details."],
+                ["download", "Download the PDF straight after paying. No waiting, no account."],
+                ["device", "A PDF you keep and read on any phone, tablet or computer."]
+            ]
+            : buy.kind === "email"
+            ? [
+                ...launchTerms,
                 ["read", "Order by email: tap Buy and send the message. We reply with payment details (EFT), and email you the full PDF as soon as your payment arrives."],
                 ["share", `Buy button not opening an email? Write to ${publication.orderEmail} with the book's name.`],
                 ["device", "A PDF you keep and read on any phone, tablet or computer."]
@@ -2474,7 +2518,7 @@ function renderReader(model, publication) {
     const free = library.isFree(publication);
     const pages = readable.kind === "full" && publication.file ? publication.file.pages : null;
     const label = readable.kind === "sample" ? "Sample" : "Free digital edition";
-    const readerBuy = library.purchaseLink(publication);
+    const readerBuy = buyLink(publication);
     const title = `${readable.kind === "sample" ? "Read a sample of " : "Read "}${publication.title}`;
 
     return `${head(model, {
@@ -2539,6 +2583,87 @@ function renderReader(model, publication) {
         </div>
 
     </main>
+
+    ${libraryScripts()}
+
+</body>
+
+</html>
+`;
+}
+
+// The page Paystack returns buyers to. js/library.js asks the shop API to
+// confirm the payment and shows the download link; nothing here is secret.
+function renderCheckoutPage(model) {
+    const crumbs = [
+        { name: "Home", path: "/" },
+        { name: "Library", path: "/library/" },
+        { name: "Your order", path: "/library/checkout/" }
+    ];
+    return `${head(model, {
+        path: "/library/checkout/",
+        title: "Your order — Mantech Media Library",
+        description: "Your Mantech Media Library order.",
+        robots: "noindex, nofollow"
+    })}
+
+<body class="library-page checkout-page">
+
+    ${header(model)}
+
+    <main class="checkout" data-checkout-page>
+
+        <div class="checkout-inner">
+
+            ${breadcrumbs(crumbs)}
+
+            <section class="checkout-card" aria-live="polite">
+
+                <div data-checkout-state="checking">
+                    <span class="reader-spinner" aria-hidden="true"></span>
+                    <h1>Checking your payment…</h1>
+                    <p>This takes a few seconds. Please keep this page open.</p>
+                </div>
+
+                <div data-checkout-state="paid" hidden>
+                    <span class="checkout-tick" aria-hidden="true">${libraryIcon("check")}</span>
+                    <h1>Thank you. Your book is ready.</h1>
+                    <p class="checkout-summary" data-checkout-summary></p>
+                    <a class="library-button is-block" href="#" data-checkout-download>${libraryIcon("download")} Download your PDF</a>
+                    <p class="checkout-note" data-checkout-note></p>
+                    <p class="checkout-note">Order reference: <strong data-checkout-reference></strong></p>
+                </div>
+
+                <div data-checkout-state="pending" hidden>
+                    <h1>We're still waiting for your payment.</h1>
+                    <p>If you completed the payment, it can take a moment to confirm. We'll keep checking. You can also come back to this page later: keep this link.</p>
+                    <button type="button" class="library-button" data-checkout-retry>Check again</button>
+                </div>
+
+                <div data-checkout-state="failed" hidden>
+                    <h1>Your payment didn't go through.</h1>
+                    <p>No money was taken for this order. You can try again from the book's page.</p>
+                    <a class="library-button" href="/library/">Back to the Library</a>
+                </div>
+
+                <div data-checkout-state="review" hidden>
+                    <h1>We're checking your order by hand.</h1>
+                    <p>Something about this payment needs a closer look. Please <a href="/pages/contact.html">contact us</a> with your order reference: <strong data-checkout-reference></strong>.</p>
+                </div>
+
+                <div data-checkout-state="error" hidden>
+                    <h1>We couldn't check your order just now.</h1>
+                    <p data-checkout-error>Please refresh this page in a minute. If you paid, your download will be waiting here.</p>
+                    <button type="button" class="library-button" data-checkout-retry>Try again</button>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    ${footer(model)}
 
     ${libraryScripts()}
 
@@ -2706,6 +2831,7 @@ function main() {
     }
 
     const model = createModel(data);
+    SHOP_API = apiOrigin(model);
 
     for (const article of model.articles) {
         writeFile(`articles/${article.id}/index.html`, renderArticle(model, article));
@@ -2742,6 +2868,7 @@ function main() {
     // The Library: the storefront always exists (an "in preparation" page,
     // kept out of search, until the first publication is published).
     writeFile("library/index.html", renderLibraryIndex(model));
+    writeFile("library/checkout/index.html", renderCheckoutPage(model));
     let readers = 0;
     for (const publication of model.library.publications) {
         writeFile(`library/${publication.slug}/index.html`, renderPublication(model, publication));
@@ -2753,9 +2880,9 @@ function main() {
             fs.rmSync(path.dirname(readerFile), { recursive: true });
         }
     }
-    removed.push(...removeStaleDirectories("library", new Set(model.library.publications.map(function (publication) {
+    removed.push(...removeStaleDirectories("library", new Set(["checkout", ...model.library.publications.map(function (publication) {
         return publication.slug;
-    }))));
+    })])));
 
     const handwritten = [
         "index.html",

@@ -6,3 +6,7 @@ RESEND_API_KEY=replace-with-your-resend-api-key
 RESEND_FROM_EMAIL=Mantech Media <no-reply@your-verified-domain>
 TURNSTILE_SECRET_KEY=replace-with-your-turnstile-secret-key
 REACTION_HASH_SECRET=replace-with-at-least-32-random-characters
+# Library shop (Paystack test mode). For local testing set SITE_URL to the local site.
+PAYSTACK_SECRET_KEY=sk_test_replace-with-your-paystack-test-secret-key
+DOWNLOAD_TOKEN_SECRET=replace-with-at-least-32-random-characters
+SITE_URL=http://127.0.0.1:5500

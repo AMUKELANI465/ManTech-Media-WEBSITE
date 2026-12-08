@@ -170,6 +170,7 @@
         "pdf": "grow-your-letter-sample.pdf"
       },
       "orderEmail": "mabasaamu0@gmail.com",
+      "checkout": "paystack",
       "launchOffer": {
         "endsOn": "2027-03-09",
         "priceAfter": 160

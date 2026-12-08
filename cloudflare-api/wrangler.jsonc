@@ -29,6 +29,15 @@
       "migrations_dir": "migrations"
     }
   ],
+  // Library shop: the full PDFs of paid publications, kept private.
+  // Create once:  npx wrangler r2 bucket create mantech-library-private
+  // Upload:       npx wrangler r2 object put mantech-library-private/<slug>.pdf --file <full.pdf> --remote
+  "r2_buckets": [
+    {
+      "binding": "LIBRARY_FILES",
+      "bucket_name": "mantech-library-private"
+    }
+  ],
   "ratelimits": [
     {
       "name": "DRAFT_LIMITER",
@@ -43,6 +52,14 @@
       "namespace_id": "2026101203",
       "simple": {
         "limit": 20,
+        "period": 60
+      }
+    },
+    {
+      "name": "CHECKOUT_LIMITER",
+      "namespace_id": "2026120801",
+      "simple": {
+        "limit": 5,
         "period": 60
       }
     },

@@ -32,6 +32,7 @@ import {
     videoLabel
 } from "./editorial.js";
 import { handleReactions } from "./reactions.js";
+import { handleShop, handleShopPublic, SHOP_PATHS } from "./shop.js";
 
 const MAX_DRAFT_BODY_BYTES = 48 * 1024;
 const MAX_ENQUIRY_BODY_BYTES = 8 * 1024;
@@ -977,7 +978,52 @@ async function handleEditorial(request, env, origins, origin) {
 }
 
 /** @type {import("./reactions.js").Helpers} */
+/**
+ * Sends one email through Resend. Returns false (and logs) when email is not
+ * configured or delivery fails; never throws.
+ * @param {Env} env
+ * @param {{ to: string; subject: string; text: string; html: string; replyTo?: string }} message
+ */
+async function sendEmail(env, message) {
+    const apiKey = String(env.RESEND_API_KEY || "").trim();
+    const from = String(env.RESEND_FROM_EMAIL || "").trim();
+
+    if (!apiKey || !from || !z.email().safeParse(message.to).success) {
+        return false;
+    }
+
+    try {
+        const response = await fetch(RESEND_EMAILS_URL, {
+            method: "POST",
+            headers: {
+                "Authorization": `Bearer ${apiKey}`,
+                "Content-Type": "application/json",
+                "Idempotency-Key": crypto.randomUUID()
+            },
+            body: JSON.stringify({
+                from,
+                to: [message.to],
+                ...(message.replyTo ? { reply_to: message.replyTo } : {}),
+                subject: message.subject,
+                text: message.text,
+                html: message.html
+            }),
+            signal: AbortSignal.timeout(10000)
+        });
+
+        if (!response.ok) {
+            console.error("Resend email delivery returned an upstream error", response.status);
+            return false;
+        }
+        return true;
+    } catch (error) {
+        console.error("Resend email delivery failed", getErrorName(error));
+        return false;
+    }
+}
+
 const reactionHelpers = { jsonResponse, apiError, readJsonBody, applyRateLimit };
+const shopHelpers = { jsonResponse, apiError, readJsonBody, applyRateLimit, sendEmail };
 
 export default {
     /**
@@ -991,14 +1037,22 @@ export default {
             return jsonResponse({ ok: true }, 200);
         }
 
+        // Paystack's webhook and download links come without a site Origin.
+        const shopPublic = handleShopPublic(request, env, shopHelpers);
+        if (shopPublic) {
+            return shopPublic;
+        }
+
         const isEditorial = url.pathname.startsWith("/api/editorial/");
         const isReactions = url.pathname === "/api/reactions";
+        const isShop = SHOP_PATHS.has(url.pathname);
 
         if (
             url.pathname !== "/api/drafts" &&
             url.pathname !== "/api/advertise" &&
             !isEditorial &&
-            !isReactions
+            !isReactions &&
+            !isShop
         ) {
             return apiError(404, "not_found", "This API route does not exist.");
         }
@@ -1028,6 +1082,10 @@ export default {
 
         if (isEditorial) {
             return handleEditorial(request, env, origins, allowedOrigin);
+        }
+
+        if (isShop) {
+            return handleShop(request, env, allowedOrigin, shopHelpers);
         }
 
         if (request.method !== "POST") {

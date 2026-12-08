@@ -353,3 +353,49 @@ test("a launch price runs until its real end date, then the stated price applies
     assert.match(check({ ...base, price: { amount: 0, currency: "ZAR" }, launchOffer: { endsOn: "2027-03-09", priceAfter: 160 } }), /only for paid/);
     assert.doesNotMatch(check({ ...base, launchOffer: { endsOn: "2027-03-09", priceAfter: 160 } }), /launchOffer/);
 });
+
+test("Paystack checkout: opt-in per book, live only with the shop API, then pay-and-download", () => {
+    const base = { slug: "book", status: "draft", title: "Book", author: "A", publisher: "P", summary: "S",
+        description: ["D"], category: "guides", format: "PDF", price: { amount: 80, currency: "ZAR" }, file: {} };
+    const folder = fs.mkdtempSync(path.join(os.tmpdir(), "checkout-"));
+    const check = (record) => core.validatePublication(record, { folder, categories: new Set(["guides"]) }).errors.join("\n");
+    assert.match(check({ ...base, checkout: "stripe" }), /checkout must be "paystack"/);
+    assert.match(check({ ...base, price: { amount: 0, currency: "ZAR" }, checkout: "paystack" }), /only for paid/);
+    assert.doesNotMatch(check({ ...base, checkout: "paystack" }), /checkout/, "no order email is needed");
+    assert.match(check({ ...base, slug: "checkout" }), /reserved/);
+
+    const link = core.purchaseLink({ ...base, checkout: "paystack" });
+    assert.equal(link.kind, "paystack");
+    assert.equal(link.href, "/library/book/");
+    assert.equal(link.emailHref, "");
+
+    const dir = copySite();
+    const inputs = writeInputs(dir);
+    cli(dir, "new", "paid-guide", "--title", "Paid Guide", "--category", "guides", "--price", "80");
+    fillDraft(dir, "paid-guide", { checkout: "paystack" });
+    cli(dir, "attach", "paid-guide", "--sample-pdf", path.join(inputs, "guide.pdf"));
+    cli(dir, "publish", "paid-guide", "--approved-by", "Test Editor");
+    build(dir);
+
+    // Without the shop API there is nothing to click that cannot work.
+    let page = read(dir, "library/paid-guide/index.html");
+    assert.doesNotMatch(page, /data-checkout=|Buy for R80\.00|mailto:[^?]/);
+    assert.match(page, /Online purchasing is not available yet/);
+    assert.match(page, /<script src="\/js\/api-config\.js"><\/script>/);
+
+    const order = read(dir, "library/checkout/index.html");
+    assert.match(order, /noindex, nofollow/);
+    assert.match(order, /data-checkout-page/);
+    assert.doesNotMatch(read(dir, "sitemap.xml"), /library\/checkout/);
+
+    // With the shop API: Buy opens the Paystack checkout, no email ordering anywhere.
+    fs.writeFileSync(path.join(dir, "js", "api-config.js"), 'window.MANTECH_API_CONFIG = Object.freeze({ apiBaseUrl: "https://shop-api.example.workers.dev", clerkPublishableKey: "", turnstileSiteKey: "" });\n');
+    build(dir);
+    page = read(dir, "library/paid-guide/index.html");
+    assert.match(page, /href="\/library\/paid-guide\/" data-checkout="paystack" data-slug="paid-guide" data-title="Paid Guide" data-price="R80\.00"/);
+    assert.match(page, /Pay securely on Paystack/);
+    assert.doesNotMatch(page, /mailto:[^?]|Order by email/);
+    assert.match(page, /connect-src[^"]*https:\/\/shop-api\.example\.workers\.dev/);
+    assert.match(read(dir, "library/checkout/index.html"), /connect-src[^"]*https:\/\/shop-api\.example\.workers\.dev/);
+    assert.match(read(dir, "library/index.html"), /data-checkout="paystack"/, "the shop's cards use the checkout too");
+});

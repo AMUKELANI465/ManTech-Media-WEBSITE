@@ -192,6 +192,27 @@ const EMAIL = /^[^\s@<>()"',;:]+@[^\s@<>()"',;:]+\.[a-z]{2,}$/i;
 // an external checkout (purchaseUrl) wins; otherwise an order by email
 // (orderEmail), where the editor replies with payment details and sends
 // the PDF once payment has arrived. Free editions are never "bought".
+function orderEmailHref(publication) {
+    if (!publication.orderEmail) {
+        return "";
+    }
+    const price = formatPrice(publication);
+    const subject = `Order: ${publication.title} (${price})`;
+    const body = [
+        "Hello Mantech Media,",
+        "",
+        `I would like to buy ${publication.title} (PDF, ${price}).`,
+        "",
+        "Name:",
+        "Email address to send the PDF to:",
+        "",
+        "Please send me the payment details.",
+        "",
+        "Thank you."
+    ].join("\r\n");
+    return `mailto:${publication.orderEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
 function purchaseLink(publication) {
     if (!publication || isFree(publication)) {
         return null;
@@ -199,26 +220,22 @@ function purchaseLink(publication) {
     if (publication.purchaseUrl) {
         return { kind: "checkout", href: publication.purchaseUrl, external: true };
     }
-    if (publication.orderEmail) {
-        const price = formatPrice(publication);
-        const subject = `Order: ${publication.title} (${price})`;
-        const body = [
-            "Hello Mantech Media,",
-            "",
-            `I would like to buy ${publication.title} (PDF, ${price}).`,
-            "",
-            "Name:",
-            "Email address to send the PDF to:",
-            "",
-            "Please send me the payment details.",
-            "",
-            "Thank you."
-        ].join("\r\n");
+    if (publication.checkout === "paystack") {
+        // Paystack checkout (js/library.js + the shop API). The build uses it
+        // only when js/api-config.js names the shop API; until then it falls
+        // back to emailHref when the book has an orderEmail.
         return {
-            kind: "email",
-            href: `mailto:${publication.orderEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`,
+            kind: "paystack",
+            slug: publication.slug,
+            title: publication.title,
+            price: formatPrice(publication),
+            href: publicationPath(publication.slug),
+            emailHref: orderEmailHref(publication),
             external: false
         };
+    }
+    if (publication.orderEmail) {
+        return { kind: "email", href: orderEmailHref(publication), external: false };
     }
     return null;
 }
@@ -404,6 +421,9 @@ function validatePublication(publication, options) {
     if (!SLUG.test(String(p.slug || ""))) {
         error("slug must be lower-case words joined by hyphens (for example from-idea-to-inbox).");
     }
+    if (p.slug === "checkout") {
+        error('the slug "checkout" is reserved for the order page.');
+    }
     if (!isNonEmptyString(p.title)) {
         error("title is required.");
     } else if (p.title.length > 120) {
@@ -464,6 +484,14 @@ function validatePublication(publication, options) {
             error("launchOffer.priceAfter must be the real price after the offer, higher than price.amount.");
         } else if (today() > offer.endsOn) {
             warn(`the launch price ended on ${offer.endsOn}; the site now charges ${formatRand(after)}. Set price.amount to ${after} and remove launchOffer.`);
+        }
+    }
+
+    if (p.checkout !== undefined && p.checkout !== "") {
+        if (p.checkout !== "paystack") {
+            error('checkout must be "paystack" (or left out).');
+        } else if (free) {
+            error("checkout is only for paid publications.");
         }
     }
 

@@ -6909,3 +6909,167 @@ a:focus-visible > .book {
         animation-duration: 3s;
     }
 }
+
+/* ---------- Library: Paystack checkout box and order page ---------- */
+
+.checkout-dialog {
+    width: min(460px, calc(100% - 24px));
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.45);
+}
+
+.checkout-dialog::backdrop {
+    background: rgba(17, 17, 17, 0.55);
+}
+
+.checkout-form {
+    position: relative;
+    display: grid;
+    gap: 12px;
+    padding: 30px 28px 26px;
+}
+
+.checkout-form h2 {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.checkout-price {
+    margin-top: -4px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.checkout-form label {
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.checkout-form input {
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--background);
+    color: var(--text);
+    font: inherit;
+    font-size: 16px;
+}
+
+.checkout-form input:focus {
+    border-color: var(--text);
+    outline: 1px solid var(--text);
+}
+
+.checkout-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--muted);
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.checkout-close:hover {
+    background: var(--background);
+    color: var(--text);
+}
+
+.checkout-error {
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: #fbeaea;
+    color: #8a1f17;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.checkout-small {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.checkout-small a {
+    color: var(--text);
+    text-decoration: underline;
+}
+
+.checkout {
+    padding: 48px 0 96px;
+    background: var(--background);
+}
+
+.checkout-inner {
+    width: min(640px, calc(100% - 36px));
+    margin: 0 auto;
+}
+
+.checkout-card {
+    margin-top: 24px;
+    padding: 40px 36px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    text-align: center;
+}
+
+.checkout-card h1 {
+    margin: 14px 0 12px;
+    font-family: var(--serif);
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.checkout-card p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.checkout-card .library-button {
+    margin-top: 22px;
+}
+
+.checkout-card .reader-spinner {
+    margin: 0 auto;
+}
+
+.checkout-summary {
+    font-size: 18px;
+}
+
+.checkout-note {
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.checkout-tick {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #e8f3ec;
+    color: #1f6b3a;
+}
+
+.checkout-tick .library-icon {
+    width: 28px;
+    height: 28px;
+}

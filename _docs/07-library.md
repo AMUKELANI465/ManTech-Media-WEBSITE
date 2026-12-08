@@ -70,6 +70,7 @@ node validate-articles.js && node scripts/build-site.js
 | `purchaseUrl` | Paid only, optional: an https link to an external checkout |
 | `orderEmail` | Paid only, optional: the address "Buy" opens a prefilled order email to (used when there is no `purchaseUrl`). The editor replies with payment details and emails the full PDF, which stays outside this repository |
 | `launchOffer` | Paid only, optional: `{ "endsOn": "YYYY-MM-DD", "priceAfter": 160 }`. `price.amount` is charged until `endsOn` (the real last day), then `priceAfter`. Pages show both prices and the dates; the switch happens on the next build after `endsOn`, so rebuild on that day. Never a "was" price: only use it when the price really will rise |
+| `checkout` | Paid only, optional: `"paystack"` turns "Buy" into the Paystack checkout (needs `orderEmail` as the fallback). It only takes effect once `js/api-config.js` names the shop API; until then the button stays an email order. See `cloudflare-api/README.md`, "Library shop" |
 | `file` | Filled by `attach --pdf` (name, size, page count). If the page count can't be read, run `set-pages <slug> <n>` |
 | `cover` | Filled by `attach --cover`; `alt` is required. Without a cover, a typeset Mantech cover is shown |
 | `socialImage` | Optional 1200×627 image for LinkedIn and other link previews (otherwise the cover is used, cropped) |

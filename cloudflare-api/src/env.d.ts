@@ -15,4 +15,8 @@ interface Env {
   ENQUIRY_LIMITER?: RateLimit;
   REACTION_LIMITER?: RateLimit;
   EDITORIAL_DB?: D1Database;
+  PAYSTACK_SECRET_KEY?: string;
+  DOWNLOAD_TOKEN_SECRET?: string;
+  CHECKOUT_LIMITER?: RateLimit;
+  LIBRARY_FILES?: R2Bucket;
 }

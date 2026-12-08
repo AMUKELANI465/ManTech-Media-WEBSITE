@@ -138,3 +138,46 @@ Reactions: `GET|PUT /api/reactions?article=<id>` with an anonymous
 After deploying, set `apiBaseUrl` in `js/api-config.js` and run
 `node scripts/build-site.js` so the article pages' Content-Security-Policy
 allows the API origin. Reactions stay hidden until then.
+
+## Library shop: Paystack checkout
+
+Routes (see `src/shop.js`):
+
+- `POST /api/shop/checkout` `{ slug, email }`: creates a pending order and
+  returns Paystack's `authorizationUrl`. The price comes from the published
+  catalogue (`SITE_URL/data/library.json`), including a running launch
+  offer, and only for publications with `"checkout": "paystack"`.
+- `POST /api/shop/confirm` `{ reference }`: asks Paystack's verify API and,
+  once the payment succeeded with the exact amount and currency, marks the
+  order paid, emails the buyer their link (and the editor a notice) once,
+  and returns the download link. Called by `/library/checkout/`.
+- `POST /api/shop/paystack-webhook`: Paystack's notification. It only tells
+  the Worker which order to check; nothing is delivered until the verify
+  API agrees. The classic `x-paystack-signature` is checked when present.
+- `GET /api/shop/download?reference=…&token=…`: streams the full PDF from
+  the private R2 bucket. Links last 30 days and 10 downloads.
+
+Set up (test mode first; nothing here is needed for the email-order button,
+which keeps working until the shop API is configured):
+
+1. Apply the orders table: `npx wrangler d1 migrations apply mantech-editorial --remote`
+   (needs the real `database_id` in `wrangler.jsonc`).
+2. Create the private bucket and upload the full book (never into the site repo):
+   ```sh
+   npx wrangler r2 bucket create mantech-library-private
+   npx wrangler r2 object put mantech-library-private/grow-your-letter.pdf --file "C:\path\to\Grow-Your-Letter.pdf" --remote
+   ```
+3. Secrets (each command asks for the value privately):
+   ```sh
+   npx wrangler secret put PAYSTACK_SECRET_KEY      # sk_test_… now, sk_live_… after approval
+   npx wrangler secret put DOWNLOAD_TOKEN_SECRET    # 32+ random characters
+   npx wrangler secret put RESEND_API_KEY           # optional: also email buyers a copy of the link
+   ```
+   (optional, with `RESEND_FROM_EMAIL` in `wrangler.jsonc`). Without it, buyers simply download on the order page.
+4. Deploy the Worker, then put its URL in `js/api-config.js` (`apiBaseUrl`).
+5. In Paystack (Settings → API Keys & Webhooks) set the webhook URL to
+   `https://<your-worker>.workers.dev/api/shop/paystack-webhook`.
+6. Checkout is on for a book when its record has `"checkout": "paystack"`
+   in `data/library.json` (with the editor's approval), then rebuild the site.
+7. Test with Paystack's test cards. Going live = replace the secret with the
+   `sk_live_` key; no code change.

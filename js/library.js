@@ -10,6 +10,8 @@
 //   4. The online reader: checks the PDF exists, shows loading and error
 //      states, and on phones hands the PDF to the device's own viewer
 //      (most mobile browsers cannot show a PDF inside a page).
+//   5. Paystack checkout on "Buy" buttons (when the shop API is set).
+//   6. The order page: confirms the payment and shows the download.
 // ==========================================================
 
 "use strict";
@@ -429,6 +431,197 @@
         }
 
         load();
+    }
+
+    // ------------------------------------------------------
+    // 5. Paystack checkout
+    // ------------------------------------------------------
+    // "Buy" buttons with data-checkout="paystack" (rendered only when
+    // js/api-config.js names the shop API) ask for the buyer's email, start a
+    // Paystack checkout on the Worker (which sets the price from the
+    // published catalogue) and go to Paystack's secure page. After paying,
+    // Paystack sends the buyer to /library/checkout/ to download the PDF.
+
+    function shopAPI() {
+        const config = window.MANTECH_API_CONFIG || {};
+        try {
+            const url = new URL(String(config.apiBaseUrl || ""));
+            const local = url.hostname === "localhost" || url.hostname === "127.0.0.1";
+            if (url.protocol !== "https:" && !(local && url.protocol === "http:")) {
+                return "";
+            }
+            return url.origin;
+        } catch (error) {
+            return "";
+        }
+    }
+
+    function postJSON(path, body) {
+        return fetch(shopAPI() + path, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(body)
+        }).then(function (response) {
+            return response.json().catch(function () {
+                return {};
+            }).then(function (payload) {
+                return { ok: response.ok, status: response.status, payload: payload };
+            });
+        });
+    }
+
+    const buyLinks = document.querySelectorAll('a[data-checkout="paystack"]');
+    if (buyLinks.length && shopAPI() && typeof HTMLDialogElement === "function") {
+        const dialog = document.createElement("dialog");
+        dialog.className = "checkout-dialog";
+        dialog.setAttribute("aria-labelledby", "checkoutDialogTitle");
+        dialog.innerHTML = [
+            '<form class="checkout-form" novalidate>',
+            '  <button type="button" class="checkout-close" data-checkout-close aria-label="Close">×</button>',
+            '  <p class="library-kicker">Secure checkout</p>',
+            '  <h2 id="checkoutDialogTitle"></h2>',
+            '  <p class="checkout-price"></p>',
+            '  <label for="checkoutEmail">Your email address (for your receipt)</label>',
+            '  <input type="email" id="checkoutEmail" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">',
+            '  <p class="checkout-error" role="alert" hidden></p>',
+            '  <button type="submit" class="library-button is-block">Continue to secure payment</button>',
+            '  <p class="checkout-small">You pay on Paystack\'s secure page. Your PDF is ready to download as soon as your payment goes through.</p>',
+            '</form>'
+        ].join("");
+        document.body.appendChild(dialog);
+
+        const form = dialog.querySelector("form");
+        const title = dialog.querySelector("h2");
+        const price = dialog.querySelector(".checkout-price");
+        const input = dialog.querySelector("input");
+        const error = dialog.querySelector(".checkout-error");
+        const submit = dialog.querySelector('button[type="submit"]');
+        let current = null;
+
+        function showError(message) {
+            error.textContent = message;
+            error.hidden = !message;
+        }
+
+        buyLinks.forEach(function (link) {
+            link.addEventListener("click", function (event) {
+                event.preventDefault();
+                current = link;
+                title.textContent = link.dataset.title || "";
+                price.textContent = link.dataset.price || "";
+                showError("");
+                submit.disabled = false;
+                submit.textContent = "Continue to secure payment";
+                dialog.showModal();
+                input.focus();
+            });
+        });
+
+        dialog.querySelector("[data-checkout-close]").addEventListener("click", function () {
+            dialog.close();
+        });
+        dialog.addEventListener("click", function (event) {
+            if (event.target === dialog) {
+                dialog.close();
+            }
+        });
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            const email = input.value.trim();
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                showError("Enter a valid email address.");
+                input.focus();
+                return;
+            }
+            showError("");
+            submit.disabled = true;
+            submit.textContent = "Opening secure payment…";
+            postJSON("/api/shop/checkout", { slug: current.dataset.slug, email: email }).then(function (result) {
+                const url = result.payload && result.payload.authorizationUrl;
+                if (result.ok && typeof url === "string" && /^https:\/\/([a-z0-9-]+\.)*paystack\.(com|co)\//.test(url)) {
+                    window.location.assign(url);
+                    return;
+                }
+                const message = result.payload && result.payload.error && result.payload.error.message;
+                throw new Error(message || "We could not start the payment.");
+            }).catch(function (problem) {
+                submit.disabled = false;
+                submit.textContent = "Continue to secure payment";
+                showError(problem && problem.message && problem.message !== "Failed to fetch" ? problem.message : "We could not reach the payment service. Please check your connection and try again.");
+            });
+        });
+    }
+
+    // ------------------------------------------------------
+    // 6. Order page (/library/checkout/): confirm the payment
+    // ------------------------------------------------------
+
+    const checkoutPage = document.querySelector("[data-checkout-page]");
+    if (checkoutPage) {
+        const params = new URLSearchParams(window.location.search);
+        const reference = params.get("reference") || params.get("trxref") || "";
+        let attempts = 0;
+        let timer = null;
+
+        function show(state) {
+            checkoutPage.querySelectorAll("[data-checkout-state]").forEach(function (panel) {
+                panel.hidden = panel.getAttribute("data-checkout-state") !== state;
+            });
+        }
+
+        function confirmPayment() {
+            window.clearTimeout(timer);
+            if (!/^MM-[A-F0-9]{24}$/.test(reference) || !shopAPI()) {
+                const message = checkoutPage.querySelector("[data-checkout-error]");
+                message.textContent = "This page needs the order link from your payment. Open it from the page Paystack sent you back to after paying.";
+                show("error");
+                return;
+            }
+            show("checking");
+            attempts += 1;
+            postJSON("/api/shop/confirm", { reference: reference }).then(function (result) {
+                const data = result.payload || {};
+                checkoutPage.querySelectorAll("[data-checkout-reference]").forEach(function (node) {
+                    node.textContent = reference;
+                });
+                if (result.ok && data.status === "paid") {
+                    checkoutPage.querySelector("[data-checkout-summary]").textContent = data.title + " · " + data.amount;
+                    checkoutPage.querySelector("[data-checkout-download]").href = data.downloadUrl;
+                    checkoutPage.querySelector("[data-checkout-note]").textContent =
+                        (data.emailedTo ? "We've also emailed the link to " + data.emailedTo + ". " : "") +
+                        "The link works until " + data.expiresOn + ", for up to " + data.downloadLimit + " downloads. Save the PDF to your device.";
+                    show("paid");
+                    return;
+                }
+                if (result.ok && (data.status === "failed" || data.status === "review")) {
+                    show(data.status);
+                    return;
+                }
+                if (result.ok && data.status === "pending") {
+                    show("pending");
+                    if (attempts < 6) {
+                        timer = window.setTimeout(confirmPayment, 4000);
+                    }
+                    return;
+                }
+                throw new Error((data.error && data.error.message) || "");
+            }).catch(function (problem) {
+                if (problem && problem.message) {
+                    checkoutPage.querySelector("[data-checkout-error]").textContent = problem.message;
+                }
+                show("error");
+            });
+        }
+
+        checkoutPage.querySelectorAll("[data-checkout-retry]").forEach(function (button) {
+            button.addEventListener("click", function () {
+                attempts = 0;
+                confirmPayment();
+            });
+        });
+
+        confirmPayment();
     }
 
 })();
