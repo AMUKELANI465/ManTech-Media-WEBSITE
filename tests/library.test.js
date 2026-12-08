@@ -371,6 +371,8 @@ test("Paystack checkout: opt-in per book, live only with the shop API, then pay-
 
     const dir = copySite();
     const inputs = writeInputs(dir);
+    // Start with no shop API configured, whatever the real site has.
+    fs.writeFileSync(path.join(dir, "js", "api-config.js"), 'window.MANTECH_API_CONFIG = Object.freeze({ apiBaseUrl: "", clerkPublishableKey: "", turnstileSiteKey: "" });\n');
     cli(dir, "new", "paid-guide", "--title", "Paid Guide", "--category", "guides", "--price", "80");
     fillDraft(dir, "paid-guide", { checkout: "paystack" });
     cli(dir, "attach", "paid-guide", "--sample-pdf", path.join(inputs, "guide.pdf"));

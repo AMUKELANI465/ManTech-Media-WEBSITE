@@ -1,5 +1,5 @@
 window.MANTECH_API_CONFIG = Object.freeze({
-    apiBaseUrl: "",
+    apiBaseUrl: "https://mantech-media-api.mant3chmedia.workers.dev",
     clerkPublishableKey: "",
     turnstileSiteKey: ""
 });
