@@ -51,12 +51,27 @@
 - `node validate-articles.js` fails new stories with a missing, invalid or
   unverified video.
 
+## Library publications (data/library.json)
+
+- The same approval rule applies to publications. AI agents may create and
+  edit drafts in `_editorial/library/` and run `check`, but must not run
+  `node scripts/library.js publish`, `unpublish` or `feature` without the
+  editor's explicit instruction, and must never supply `--approved-by`
+  themselves or edit `approval` records.
+- Never invent publication content, page counts, prices, previous prices,
+  discounts, ratings, reviews or download figures. Never place a fake or
+  placeholder PDF in `assets/library/`.
+- Paid publications must not have their full PDF in this repository.
+- See `_docs/07-library.md`.
+
 ## Workflow commands
 
 ```sh
 node validate-articles.js          # must pass before any build
 node scripts/build-site.js         # regenerates articles/, category/, sitemap.xml
 node scripts/import-approved.js f  # adds an approved, published desk record
+node scripts/library.js list       # Library drafts, publications, homepage feature
+node --test tests/library.test.js  # Library tests
 cd cloudflare-api && npm test      # Worker tests, including workflow rules
 ```
 

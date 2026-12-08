@@ -12,6 +12,9 @@
 //   category/<slug>/index.html   one page per category that has stories
 //   sitemap.xml                  every public URL with lastmod dates
 //   data/article-ids.json        published IDs (used by the Reactions API)
+//   library/index.html           the Mantech Media Library storefront
+//   library/<slug>/index.html    one page per published publication
+//   library/<slug>/read/         the online reader (data/library.json)
 // and refreshes the shared navigation/footer and the homepage's
 // Trending Now block inside the hand-written HTML pages.
 //
@@ -24,6 +27,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
+const library = require("./library-core.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://www.mant3chmedia.co.za";
@@ -63,7 +67,9 @@ function loadData() {
     `;
 
     vm.runInContext(source, context, { filename: "site-data.js" });
-    return context.__data;
+    const data = context.__data;
+    data.library = library.loadCatalogue(ROOT);
+    return data;
 }
 
 // ----------------------------------------------------------
@@ -176,7 +182,19 @@ function createModel(data) {
         return count >= (isTopic ? MIN_TOPIC_STORIES : 1);
     });
 
-    return { taxonomy, bySlug, articles, members, nonEmpty, data };
+    const catalogue = data.library || library.emptyCatalogue();
+    const publications = [...catalogue.publications].sort(library.byNewestPublication);
+    const libraryModel = {
+        catalogue,
+        publications,
+        visible: publications.length > 0,
+        categories: catalogue.categories,
+        categoryBySlug: new Map(catalogue.categories.map(function (category) {
+            return [category.slug, category];
+        }))
+    };
+
+    return { taxonomy, bySlug, articles, members, nonEmpty, data, library: libraryModel };
 }
 
 function categoryLabel(model, article) {
@@ -205,7 +223,12 @@ function desktopNavigation(model) {
         return `\n                <a href="${categoryPath(category.slug)}">${escapeHTML(category.name)}</a>`;
     }).join("");
 
-    return `<nav class="desktop-navigation" aria-label="Sections">${links}\n                <a href="/pages/studio.html" class="nav-studio-link">Studio</a>\n            </nav>`;
+    // The outlined button opens the shop (the Library). Studio lives in the
+    // footer; it takes this place again only while the Library is empty.
+    const button = model.library && model.library.visible
+        ? `<a href="/library/" class="nav-shop-link nav-library-link">Shop</a>`
+        : `<a href="/pages/studio.html" class="nav-shop-link nav-studio-link">Studio</a>`;
+    return `<nav class="desktop-navigation" aria-label="Sections">${links}\n                ${button}\n            </nav>`;
 }
 
 function mobileNavigation(model) {
@@ -216,7 +239,18 @@ function mobileNavigation(model) {
         return `\n                <a href="${categoryPath(category.slug)}" class="mobile-topic-link">${escapeHTML(category.title)}</a>`;
     }).join("");
 
-    return `<nav aria-label="Sections">\n                <a href="/">Home</a>${sections}${topics ? `\n                <span class="mobile-navigation-label">Topics</span>${topics}` : ""}\n            </nav>`;
+    const libraryLink = model.library && model.library.visible ? `\n                <a href="/library/">Library: Guides &amp; Publications</a>` : "";
+    return `<nav aria-label="Sections">\n                <a href="/">Home</a>${sections}${libraryLink}${topics ? `\n                <span class="mobile-navigation-label">Topics</span>${topics}` : ""}\n            </nav>`;
+}
+
+function mobileNavigationFooter(model) {
+    const shop = model.library && model.library.visible
+        ? `<a href="/library/">Shop</a>`
+        : `<a href="/pages/studio.html">Mantech Studio</a>`;
+    return `<div class="mobile-navigation-footer">
+                <a href="/#newsletter">Newsletter</a>
+                ${shop}
+            </div>`;
 }
 
 function footerLinks(model) {
@@ -231,7 +265,8 @@ function footerLinks(model) {
 
                 <div>
                     <span>Explore</span>
-                    <a href="/">Home</a>${sectionLinks}
+                    <a href="/">Home</a>${sectionLinks}${model.library && model.library.visible ? `
+                    <a href="/library/">Library</a>` : ""}
                 </div>
 ${topics ? `
                 <div>
@@ -296,10 +331,7 @@ function header(model) {
 
             ${mobileNavigation(model)}
 
-            <div class="mobile-navigation-footer">
-                <a href="#newsletter">Newsletter</a>
-                <a href="/pages/studio.html">Mantech Studio</a>
-            </div>
+            ${mobileNavigationFooter(model)}
 
         </div>
 
@@ -383,7 +415,7 @@ function contentSecurityPolicy(model, options) {
         connect.push(apiOrigin);
     }
 
-    const frames = options.video ? ["https://www.youtube-nocookie.com"] : ["'none'"];
+    const frames = options.video ? ["https://www.youtube-nocookie.com"] : (options.pdfFrame ? ["'self'"] : ["'none'"]);
 
     return [
         "default-src 'self'",
@@ -421,7 +453,7 @@ function head(model, page) {
     <title>${escapeHTML(page.title)}</title>
     <meta name="description" content="${escapeHTML(page.description)}">
     <link rel="canonical" href="${escapeHTML(canonical)}">
-    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="robots" content="${escapeHTML(page.robots || "index,follow,max-image-preview:large")}">
     <meta name="theme-color" content="#f7f7f5">
 
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png" media="(prefers-color-scheme: light)">
@@ -1177,6 +1209,13 @@ function renderHomepage(model) {
 
     const parts = [];
 
+    // 0. A slim "Discover our books" strip for the Library (hidden until
+    // something is published).
+    const libraryStrip = libraryHomepageStrip(model);
+    if (libraryStrip) {
+        parts.push(libraryStrip);
+    }
+
     // 1. Top stories (a row of three), then the lead story under them
     parts.push(`<section class="featured-section" id="featuredSection" aria-label="Top stories">
 
@@ -1241,6 +1280,13 @@ ${sectionHeading("TV", "Watch", "", "", "watchHeading")}
             </div>
 
         </section>`);
+    }
+
+    // 1c. The Mantech Media Library: the editor's featured publication
+    // (data/library.json "homepage"), hidden when there is none to show.
+    const libraryFeature = libraryHomepageSection(model);
+    if (libraryFeature) {
+        parts.push(libraryFeature);
     }
 
     // 2. Trending Now (editorial selection)
@@ -1540,6 +1586,969 @@ ${local.length ? `
 }
 
 // ----------------------------------------------------------
+// The Mantech Media Library (data/library.json)
+// ----------------------------------------------------------
+// A storefront at /library/, one product page per publication at
+// /library/<slug>/ and an online reader at /library/<slug>/read/. Every
+// page is pre-rendered, so it works without JavaScript and shares cleanly
+// on LinkedIn; js/library.js adds search, filters, the sample-page viewer
+// and the reader's loading and error states. Only the actual configured
+// price is shown: no "was" prices, ratings, download counts or scarcity.
+
+// Shown in place of a cover image that fails to load, revealing the typeset
+// cover underneath (main.js swaps a failed image for its data-fallback).
+const TRANSPARENT_PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+
+function libraryCategoryName(model, publication) {
+    const category = model.library.categoryBySlug.get(publication.category);
+    return category ? category.name : publication.category;
+}
+
+function libraryCategoriesInUse(model) {
+    return model.library.categories.filter(function (category) {
+        return model.library.publications.some(function (item) {
+            return item.category === category.slug;
+        });
+    });
+}
+
+// A book mockup: a typeset Mantech cover, with the cover image on top when
+// there is one. decorative: the surrounding link or heading carries the text.
+function bookCover(model, publication, options) {
+    const opts = options || {};
+    const cover = publication.cover && publication.cover.file
+        ? library.fileURL(publication.slug, publication.cover.file)
+        : "";
+    const alt = opts.decorative ? "" : (publication.cover && publication.cover.alt) || "";
+    return `<span class="book${opts.className ? ` ${opts.className}` : ""}">
+                        <span class="book-typeset" aria-hidden="true">
+                            <span class="book-typeset-brand">Mantech Media</span>
+                            <span class="book-typeset-title">${escapeHTML(publication.title)}</span>${publication.subtitle ? `
+                            <span class="book-typeset-subtitle">${escapeHTML(publication.subtitle)}</span>` : ""}
+                            <span class="book-typeset-kind">${escapeHTML(libraryCategoryName(model, publication))}</span>
+                        </span>${cover ? `
+                        <img class="book-image" src="${escapeHTML(cover)}" alt="${escapeHTML(alt)}"${opts.eager ? ' fetchpriority="high"' : ' loading="lazy"'} data-fallback="${TRANSPARENT_PIXEL}">` : ""}
+                    </span>`;
+}
+
+// Small line icons for the shop (inline SVG: no requests, allowed by the CSP).
+const LIBRARY_ICONS = {
+    download: '<path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/>',
+    read: '<path d="M3 5.5c2.5-1 5.5-1 9 1 3.5-2 6.5-2 9-1v13c-2.5-1-5.5-1-9 1-3.5-2-6.5-2-9-1z"/><path d="M12 6.5v13"/>',
+    device: '<rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M11 18.5h2"/>',
+    unlock: '<rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 7.6-1.7"/>',
+    shield: '<path d="M12 3 5 6v5.5c0 4.5 3 8 7 9.5 4-1.5 7-5 7-9.5V6z"/><path d="m9 12 2 2 4-4"/>',
+    tag: '<path d="M3.5 12.5v-8h8l9 9-8 8z"/><circle cx="8" cy="9" r="1.3"/>',
+    search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+    check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+    arrow: '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
+    share: '<circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4"/><path d="m8.2 13.2 7.6 4"/>'
+};
+
+function libraryIcon(name) {
+    return `<svg class="library-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${LIBRARY_ICONS[name]}</svg>`;
+}
+
+function pageCount(publication) {
+    return publication.file && publication.file.pages ? publication.file.pages : null;
+}
+
+function formatLine(publication) {
+    const pages = pageCount(publication);
+    return [publication.format, pages ? `${pages} pages` : ""].filter(Boolean).join(" · ");
+}
+
+function isFeaturedPublication(model, publication) {
+    const homepage = model.library.catalogue.homepage || {};
+    return homepage.featured === publication.slug;
+}
+
+function freePDF(publication) {
+    return library.isFree(publication) && publication.file && publication.file.name
+        ? library.fileURL(publication.slug, publication.file.name)
+        : "";
+}
+
+function downloadName(publication) {
+    return `${publication.slug}-mantech-media.pdf`;
+}
+
+// The price as a shop shows it: the amount first, then what you get for it.
+// "R160.00 from 10 March 2027": the real price once a launch offer ends.
+function launchNote(offer) {
+    return `${library.formatRand(offer.priceAfter)} from ${formatDate(offer.startsAfter)}`;
+}
+
+function priceTag(publication, options) {
+    const opts = options || {};
+    const free = library.isFree(publication);
+    const offer = library.launchOffer(publication);
+    return `<div class="product-price${free ? " is-free" : ""}${offer ? " is-launch" : ""}${opts.size ? ` is-${opts.size}` : ""}">
+                            <span class="product-price-amount">${library.formatPrice(publication)}</span>
+                            <span class="product-price-label">${free ? "Free digital edition" : (offer ? "Launch price" : "Digital edition")}</span>${offer ? `
+                            <span class="product-price-note">Launch special until ${formatDate(offer.endsOn)}. ${launchNote(offer)}.</span>` : ""}
+                        </div>`;
+}
+
+function productBadges(model, publication) {
+    const badges = [];
+    if (library.isFree(publication)) {
+        badges.push('<span class="product-badge is-free">Free</span>');
+    }
+    const offer = library.launchOffer(publication);
+    if (offer && offer.percentOff > 0) {
+        badges.push(`<span class="product-badge is-launch">Launch special · ${offer.percentOff}% off</span>`);
+    }
+    if (isFeaturedPublication(model, publication)) {
+        badges.push('<span class="product-badge">Featured</span>');
+    }
+    return badges.length ? `<span class="product-badges">${badges.join("")}</span>` : "";
+}
+
+// href/target attributes for a "Buy" link (external checkout or order email).
+function buyAttributes(link) {
+    return `href="${escapeHTML(link.href)}"${link.external ? ' target="_blank" rel="noopener"' : ""}`;
+}
+
+// The sample PDF of a paid edition, which visitors may download freely.
+function samplePDF(publication) {
+    const readable = library.readableFile(publication);
+    return readable && readable.kind === "sample" ? library.fileURL(publication.slug, readable.name) : "";
+}
+
+// The one thing a shopper can do straight from a card: download a free
+// edition, buy a paid one where it is on sale, or otherwise open the page.
+function productAction(publication, options) {
+    const opts = options || {};
+    const url = library.publicationPath(publication.slug);
+    const pdf = freePDF(publication);
+    const extra = opts.className ? ` ${opts.className}` : "";
+    if (pdf) {
+        return `<a class="product-action${extra}" href="${escapeHTML(pdf)}" download="${escapeHTML(downloadName(publication))}" type="application/pdf" aria-label="${escapeHTML(`Download ${publication.title} (free PDF)`)}">${libraryIcon("download")}<span>Download free</span></a>`;
+    }
+    const buy = library.purchaseLink(publication);
+    if (buy) {
+        return `<a class="product-action${extra}" ${buyAttributes(buy)} aria-label="${escapeHTML(`Buy ${publication.title} for ${library.formatPrice(publication)}`)}">${libraryIcon("tag")}<span>Buy for ${library.formatPrice(publication)}</span></a>`;
+    }
+    return `<a class="product-action is-quiet${extra}" href="${url}" aria-label="${escapeHTML(`View details of ${publication.title}`)}"><span>View details</span>${libraryIcon("arrow")}</a>`;
+}
+
+function libraryCard(model, publication) {
+    const url = library.publicationPath(publication.slug);
+    const search = [
+        publication.title,
+        publication.subtitle,
+        publication.summary,
+        publication.author,
+        libraryCategoryName(model, publication),
+        ...(publication.keywords || [])
+    ].filter(Boolean).join(" ").toLowerCase();
+    return `
+                <article class="product-card" data-library-item data-category="${escapeHTML(publication.category)}" data-price="${library.isFree(publication) ? "free" : "paid"}" data-amount="${library.priceAmount(publication)}" data-date="${escapeHTML(publication.publishedOn || "")}" data-title="${escapeHTML(publication.title.toLowerCase())}" data-search="${escapeHTML(search)}">
+                    <a href="${url}" class="product-card-media" tabindex="-1" aria-hidden="true">
+                        ${productBadges(model, publication)}
+                        ${bookCover(model, publication, { decorative: true })}
+                    </a>
+                    <div class="product-card-body">
+                        <span class="product-card-category">${escapeHTML(libraryCategoryName(model, publication))}</span>
+                        <h3 class="product-card-title"><a href="${url}">${escapeHTML(publication.title)}</a></h3>
+                        <p class="product-card-author">by ${escapeHTML(publication.author)}</p>
+                        <p class="product-card-format">${escapeHTML(formatLine(publication))}</p>
+                        ${priceTag(publication)}
+                    </div>
+                    ${productAction(publication)}
+                </article>`;
+}
+
+function libraryScripts() {
+    return `<script src="/data/categories.js"></script>
+    <script src="/data/articles.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/library.js"></script>`;
+}
+
+// A slim strip at the very top of the homepage pointing to the Library.
+// Hidden, like the Library link, until something has been published.
+// The first thing on the homepage once the Library is open: an advert for
+// the newest publication, with a way into the whole shop.
+function libraryHomepageStrip(model) {
+    if (!model.library.visible) {
+        return "";
+    }
+    const newest = model.library.publications.slice().sort(library.byNewestPublication)[0];
+    const url = library.publicationPath(newest.slug);
+    const kind = newest.category === "guides" ? "guide" : "book";
+    const free = library.isFree(newest);
+    const offer = library.launchOffer(newest);
+    return `<aside class="library-strip" aria-label="New in the Mantech Media Library">
+            <a class="library-strip-cover" href="${url}" tabindex="-1" aria-hidden="true">
+                ${bookCover(model, newest, { decorative: true, className: "book-mini book-strip" })}
+            </a>
+            <div class="library-strip-body">
+                <span class="library-strip-tags"><span class="library-strip-tag">New ${kind}${free ? " · Free" : ""}</span>${offer && offer.percentOff > 0 ? `<span class="library-strip-tag is-offer">Launch special · ${offer.percentOff}% off</span>` : ""}</span>
+                <p class="library-strip-text"><a class="library-strip-title" href="${url}">${escapeHTML(newest.title)}</a>${offer ? ` <span class="library-strip-subtitle is-offer">${library.formatPrice(newest)} until ${formatDate(offer.endsOn)}, then ${library.formatRand(offer.priceAfter)}</span>` : (newest.subtitle ? ` <span class="library-strip-subtitle">${escapeHTML(newest.subtitle)}</span>` : "")}</p>
+            </div>
+            <div class="library-strip-actions">
+                <a class="library-strip-buy" href="${url}">${free ? "Download free" : `Get it · ${library.formatPrice(newest)}`}</a>
+                <a class="library-strip-cta" href="/library/">Discover our books ${libraryIcon("arrow")}</a>
+            </div>
+        </aside>`;
+}
+
+// Homepage block. Returns "" (section hidden) when there is nothing to show.
+function libraryHomepageSection(model) {
+    const choice = library.homepagePublication(model.library.catalogue);
+    if (!choice) {
+        return "";
+    }
+    const publication = choice.publication;
+    const settings = model.library.catalogue.homepage || {};
+    const url = library.publicationPath(publication.slug);
+    const more = model.library.publications.filter(function (item) {
+        return item.slug !== publication.slug;
+    }).slice(0, 4);
+    return `<section class="library-feature" aria-labelledby="libraryFeatureHeading">
+
+            <div class="library-feature-inner">
+
+                <div class="library-feature-intro">
+                    <span class="library-kicker">The Mantech Media Library</span>
+                    <h2 id="libraryFeatureHeading">${escapeHTML(settings.heading || "Knowledge should be accessible.")}</h2>
+                    <p>${escapeHTML(settings.text || "Explore practical guides, publications and resources covering technology, business and innovation.")}</p>
+                    <a href="/library/" class="library-button is-gold">Discover our books ${libraryIcon("arrow")}</a>${more.length ? `
+                    <div class="library-feature-shelf" aria-label="More from the Library">${more.map(function (item) {
+                        return `
+                        <a href="${library.publicationPath(item.slug)}" class="library-feature-shelf-item" aria-label="${escapeHTML(`${item.title}, ${library.formatPrice(item)}`)}">
+                        ${bookCover(model, item, { decorative: true, className: "book-mini" })}
+                        </a>`;
+                    }).join("")}
+                    </div>` : ""}
+                </div>
+
+                <article class="library-feature-publication">
+                    <a href="${url}" class="library-feature-cover" tabindex="-1" aria-hidden="true">
+                        ${productBadges(model, publication)}
+                        ${bookCover(model, publication, { decorative: true, className: "book-large" })}
+                    </a>
+                    <div class="library-feature-details">
+                        <span class="library-feature-label">${choice.reason === "featured" ? "Featured publication" : "New in the Library"} · ${escapeHTML(libraryCategoryName(model, publication))}</span>
+                        <h3><a href="${url}">${escapeHTML(publication.title)}</a></h3>${publication.subtitle ? `
+                        <p class="library-feature-subtitle">${escapeHTML(publication.subtitle)}</p>` : ""}
+                        <p class="library-feature-author">by ${escapeHTML(publication.author)}${formatLine(publication) ? ` · ${escapeHTML(formatLine(publication))}` : ""}</p>
+                        <p>${escapeHTML(publication.summary)}</p>
+                        ${priceTag(publication, { size: "large" })}
+                        <div class="library-feature-actions">
+                            ${library.purchaseLink(publication) ? `<a ${buyAttributes(library.purchaseLink(publication))} class="library-button is-gold">${libraryIcon("tag")} Buy for ${library.formatPrice(publication)}</a>
+                            ` : ""}<a href="${url}" class="library-button${library.purchaseLink(publication) ? " is-ghost" : ""}">View publication</a>${freePDF(publication) ? `
+                            <a href="${escapeHTML(freePDF(publication))}" class="library-button is-secondary" download="${escapeHTML(downloadName(publication))}" type="application/pdf">${libraryIcon("download")} Download free</a>` : ""}
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>`;
+}
+
+function libraryPromises(publications) {
+    const hasFree = publications.some(library.isFree);
+    const hasPaid = publications.some(function (item) {
+        return !library.isFree(item);
+    });
+    const items = [];
+    if (hasFree) {
+        items.push(["download", "Instant PDF download", "Free editions download straight away."]);
+        items.push(["unlock", "No account needed", "No sign-up, no checkout, no email."]);
+    }
+    items.push(["device", "Read on any device", "Online in your browser, or offline as a PDF."]);
+    if (hasPaid) {
+        items.push(["tag", "Prices in rand", "The price shown is the price, with no hidden extras."]);
+    }
+    items.push(["shield", "Independent", 'Held to our <a href="/pages/editorial-policy.html">editorial standards</a>.']);
+    return `
+        <section class="shop-promises" aria-label="Why shop the Library">
+            <ul>${items.map(function (item) {
+                return `
+                <li>
+                    ${libraryIcon(item[0])}
+                    <span><strong>${escapeHTML(item[1])}</strong> ${item[2]}</span>
+                </li>`;
+            }).join("")}
+            </ul>
+        </section>`;
+}
+
+function renderLibraryIndex(model) {
+    const publications = model.library.publications;
+    const visible = model.library.visible;
+    const crumbs = [
+        { name: "Home", path: "/" },
+        { name: "Library", path: "/library/" }
+    ];
+    const categories = libraryCategoriesInUse(model);
+    const hasFree = publications.some(library.isFree);
+    const hasPaid = publications.some(function (item) {
+        return !library.isFree(item);
+    });
+    const freeCount = publications.filter(library.isFree).length;
+    const spotlight = visible ? library.homepagePublication(Object.assign({}, model.library.catalogue, {
+        homepage: Object.assign({}, model.library.catalogue.homepage, { fallback: "newest" })
+    })) : null;
+    const description = "Practical guides, research reports and digital publications on technology, business and innovation from Mantech Media. Free editions can be read online or downloaded with no account.";
+    const countLabel = function (count) {
+        return `${count} ${count === 1 ? "publication" : "publications"}`;
+    };
+
+    const collection = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: "The Mantech Media Library",
+        description,
+        url: absoluteURL("/library/"),
+        isPartOf: { "@type": "WebSite", name: "Mantech Media", url: `${SITE}/` },
+        mainEntity: {
+            "@type": "ItemList",
+            itemListElement: publications.map(function (item, position) {
+                return { "@type": "ListItem", position: position + 1, url: absoluteURL(library.publicationPath(item.slug)), name: item.title };
+            })
+        }
+    };
+
+    const shopBar = visible ? `
+        <div class="shop-bar">
+            <div class="shop-bar-inner">
+                <a class="shop-brand" href="/library/"><span>Mantech Media</span> Library</a>
+                <form class="shop-search" action="/library/" method="get" role="search" data-library-search hidden>
+                    <label for="librarySearch" class="visually-hidden">Search the Library</label>
+                    ${libraryIcon("search")}
+                    <input type="search" id="librarySearch" name="q" placeholder="Search books, guides, topics and authors" autocomplete="off" maxlength="80">
+                    <button type="submit">Search</button>
+                </form>
+                <span class="shop-bar-count">${countLabel(publications.length)}${freeCount ? ` · ${freeCount} free` : ""}</span>
+            </div>
+        </div>` : "";
+
+    let hero;
+    if (spotlight) {
+        const item = spotlight.publication;
+        const url = library.publicationPath(item.slug);
+        hero = `
+        <section class="shop-hero">
+
+            <div class="shop-hero-inner">
+
+                <div class="shop-hero-copy">
+                    ${breadcrumbs(crumbs)}
+                    <span class="library-kicker">Mantech Media Library</span>
+                    <h1>Books and guides for a changing world.</h1>
+                    <p>Practical guides, research reports and digital publications on technology, business and innovation, published by Mantech Media.${hasFree ? " Free editions download instantly, with no account and no checkout." : ""}</p>
+                    <div class="shop-hero-buttons">
+                        <a class="library-button" href="#catalogue">Shop all publications</a>${hasFree && hasPaid ? `
+                        <a class="library-button is-secondary" href="/library/?price=free#catalogue">Free editions</a>` : ""}
+                    </div>
+                </div>
+
+                <article class="shop-hero-product" aria-labelledby="spotlightTitle">
+                    <a href="${url}" class="shop-hero-cover" tabindex="-1" aria-hidden="true">
+                        ${productBadges(model, item)}
+                        ${bookCover(model, item, { decorative: true, eager: true, className: "book-large" })}
+                    </a>
+                    <div class="shop-hero-product-info">
+                        ${spotlight.reason === "featured" ? "" : `<span class="product-flag">New in the Library</span>`}
+                        <h2 id="spotlightTitle"><a href="${url}">${escapeHTML(item.title)}</a></h2>
+                        <p class="product-card-author">by ${escapeHTML(item.author)}</p>
+                        <p class="shop-hero-summary">${escapeHTML(item.summary)}</p>
+                        ${priceTag(item, { size: "large" })}
+                        <div class="shop-hero-actions">
+                            ${productAction(item, { className: "is-solid" })}${freePDF(item) || library.purchaseLink(item) ? `
+                            <a class="product-action is-quiet" href="${url}"><span>View details</span>${libraryIcon("arrow")}</a>` : ""}
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>`;
+    } else {
+        hero = `
+        <section class="shop-hero is-empty">
+
+            <div class="shop-hero-inner">
+                <div class="shop-hero-copy">
+                    ${breadcrumbs(crumbs)}
+                    <span class="library-kicker">Mantech Media Library</span>
+                    <h1>Books and guides for a changing world.</h1>
+                    <p>Practical guides, research reports and digital publications on technology, business and innovation, published by Mantech Media.</p>
+                </div>
+            </div>
+
+        </section>`;
+    }
+
+    const filterGroup = function (name, legend, items) {
+        return `
+                    <fieldset class="shop-filter-group">
+                        <legend>${escapeHTML(legend)}</legend>
+                        <div class="shop-filter-options">${items.map(function (item, index) {
+                            return `
+                            <button type="button" class="shop-filter-option" data-filter-${name}="${escapeHTML(item.value)}" aria-pressed="${index === 0 ? "true" : "false"}"><span>${escapeHTML(item.label)}</span><span class="shop-filter-count">${item.count}</span></button>`;
+                        }).join("")}
+                        </div>
+                    </fieldset>`;
+    };
+    const categoryFilter = categories.length > 1 ? filterGroup("category", "Category", [
+        { value: "", label: "All categories", count: publications.length },
+        ...categories.map(function (category) {
+            return {
+                value: category.slug,
+                label: category.name,
+                count: publications.filter(function (item) {
+                    return item.category === category.slug;
+                }).length
+            };
+        })
+    ]) : "";
+    const priceFilter = hasFree && hasPaid ? filterGroup("price", "Price", [
+        { value: "", label: "Any price", count: publications.length },
+        { value: "free", label: "Free", count: freeCount },
+        { value: "paid", label: "Paid", count: publications.length - freeCount }
+    ]) : "";
+    const hasFilters = Boolean(categoryFilter || priceFilter);
+
+    const catalogue = visible ? `${libraryPromises(publications)}
+${categories.length > 1 ? `
+        <section class="shop-categories" aria-labelledby="categoriesHeading">
+            <h2 id="categoriesHeading">Shop by category</h2>
+            <div class="shop-category-grid">${categories.map(function (category) {
+                const count = publications.filter(function (item) {
+                    return item.category === category.slug;
+                }).length;
+                return `
+                <a class="shop-category" href="/library/?category=${encodeURIComponent(category.slug)}#catalogue" data-category-link="${escapeHTML(category.slug)}">
+                    <span class="shop-category-name">${escapeHTML(category.name)}</span>
+                    <span class="shop-category-description">${escapeHTML(category.description || "")}</span>
+                    <span class="shop-category-count">${countLabel(count)} ${libraryIcon("arrow")}</span>
+                </a>`;
+            }).join("")}
+            </div>
+        </section>
+` : ""}
+        <section class="shop${hasFilters ? " has-filters" : ""}" id="catalogue" data-library-catalogue aria-labelledby="catalogueHeading">
+${hasFilters ? `
+            <aside class="shop-filters" data-library-filters aria-label="Filter publications" hidden>
+                <h2 class="shop-filters-title">Filter</h2>${categoryFilter}${priceFilter}
+            </aside>
+` : ""}
+            <div class="shop-results">
+
+                <div class="shop-results-bar">
+                    <div>
+                        <h2 id="catalogueHeading" data-library-heading>All publications</h2>
+                        <p class="shop-count" data-library-count role="status" aria-live="polite">${countLabel(publications.length)}</p>
+                    </div>${publications.length > 1 ? `
+                    <label class="shop-sort" data-library-sort-wrap hidden>
+                        <span>Sort by</span>
+                        <select data-library-sort>
+                            <option value="">Newest</option>
+                            <option value="price-asc">Price: low to high</option>
+                            <option value="price-desc">Price: high to low</option>
+                            <option value="title">Title A–Z</option>
+                        </select>
+                    </label>` : ""}
+                </div>
+
+                <div class="product-grid" data-library-grid>${publications.map(function (item) {
+                    return libraryCard(model, item);
+                }).join("")}
+                </div>
+
+                <div class="shop-no-results" data-library-empty hidden>
+                    <p><strong>No publications match your search.</strong> Try a different word, or clear the filters.</p>
+                    <button type="button" class="library-button is-secondary" data-library-reset>Show all publications</button>
+                </div>
+
+            </div>
+
+        </section>` : `
+        <section class="library-empty-state">
+            <span class="library-kicker">In preparation</span>
+            <h2>Our first publication is on its way.</h2>
+            <p>The Mantech Media Library will publish practical guides, research reports and digital publications. Nothing has been published here yet.</p>
+            <a href="/" class="library-button is-secondary">Read the latest from Mantech Media</a>
+        </section>`;
+
+    return `${head(model, {
+        path: "/library/",
+        title: "The Mantech Media Library — Guides, Reports & Publications",
+        socialTitle: "The Mantech Media Library",
+        description,
+        image: spotlight && spotlight.publication.socialImage
+            ? library.fileURL(spotlight.publication.slug, spotlight.publication.socialImage)
+            : DEFAULT_IMAGE,
+        // An empty storefront is a thin page: keep it out of search until the
+        // first publication is published.
+        robots: visible ? "" : "noindex, follow",
+        structuredData: visible ? [collection, breadcrumbData(crumbs)] : [breadcrumbData(crumbs)]
+    })}
+
+<body class="library-page shop-page">
+
+    ${header(model)}
+
+    <main>
+${shopBar}
+${hero}
+${catalogue}
+
+        ${newsletter()}
+
+    </main>
+
+    ${footer(model)}
+
+    ${libraryScripts()}
+
+</body>
+
+</html>
+`;
+}
+
+function relatedPublications(model, publication) {
+    return model.library.publications
+        .filter(function (item) {
+            return item.slug !== publication.slug;
+        })
+        .map(function (item) {
+            return { item, score: item.category === publication.category ? 1 : 0 };
+        })
+        .sort(function (a, b) {
+            return b.score - a.score || library.byNewestPublication(a.item, b.item);
+        })
+        .slice(0, 4)
+        .map(function (entry) {
+            return entry.item;
+        });
+}
+
+function socialImageFor(publication) {
+    if (publication.socialImage) {
+        return library.fileURL(publication.slug, publication.socialImage);
+    }
+    if (publication.cover && publication.cover.file) {
+        return library.fileURL(publication.slug, publication.cover.file);
+    }
+    return DEFAULT_IMAGE;
+}
+
+function renderPublication(model, publication) {
+    const slug = publication.slug;
+    const pagePath = library.publicationPath(slug);
+    const pageURL = absoluteURL(pagePath);
+    const free = library.isFree(publication);
+    const categoryName = libraryCategoryName(model, publication);
+    const readable = library.readableFile(publication);
+    const pdfURL = freePDF(publication);
+    const pages = pageCount(publication);
+    const crumbs = [
+        { name: "Home", path: "/" },
+        { name: "Library", path: "/library/" },
+        { name: publication.title, path: pagePath }
+    ];
+    const related = relatedPublications(model, publication);
+    const buy = library.purchaseLink(publication);
+    const launch = library.launchOffer(publication);
+    const sample = samplePDF(publication);
+    const samples = (publication.sample && Array.isArray(publication.sample.pages)) ? publication.sample.pages : [];
+    const toc = Array.isArray(publication.tableOfContents) ? publication.tableOfContents : [];
+    const learn = Array.isArray(publication.learn) ? publication.learn : [];
+    const socialImage = socialImageFor(publication);
+    const fullTitle = publication.subtitle ? `${publication.title}: ${publication.subtitle}` : publication.title;
+
+    const offers = free
+        ? { "@type": "Offer", price: "0.00", priceCurrency: "ZAR", availability: "https://schema.org/InStock", url: pageURL }
+        : (publication.purchaseUrl
+            ? { "@type": "Offer", price: library.priceAmount(publication).toFixed(2), priceCurrency: "ZAR", availability: "https://schema.org/InStock", url: publication.purchaseUrl }
+            : null);
+    const book = {
+        "@context": "https://schema.org",
+        "@type": "Book",
+        name: publication.title,
+        ...(publication.subtitle ? { alternativeHeadline: publication.subtitle } : {}),
+        description: publication.summary,
+        url: pageURL,
+        image: absoluteURL(socialImage),
+        bookFormat: "https://schema.org/EBook",
+        inLanguage: "en",
+        genre: categoryName,
+        isAccessibleForFree: free,
+        author: publication.author === "Mantech Media"
+            ? { "@type": "Organization", name: "Mantech Media", url: `${SITE}/` }
+            : { "@type": "Person", name: publication.author },
+        publisher: { "@type": "Organization", name: publication.publisher, ...(publication.publisher === "Mantech Media" ? { url: `${SITE}/` } : {}) },
+        ...(pages ? { numberOfPages: pages } : {}),
+        ...(publication.publishedOn ? { datePublished: publication.publishedOn } : {}),
+        ...(publication.updatedOn ? { dateModified: publication.updatedOn } : {}),
+        ...(publication.edition ? { bookEdition: publication.edition } : {}),
+        ...(publication.isbn ? { isbn: publication.isbn } : {}),
+        ...(publication.keywords && publication.keywords.length ? { keywords: publication.keywords.join(", ") } : {}),
+        ...(offers ? { offers } : {})
+    };
+
+    const extraMeta = `${publication.publishedOn ? `
+    <meta property="book:release_date" content="${escapeHTML(publication.publishedOn)}">` : ""}${publication.isbn ? `
+    <meta property="book:isbn" content="${escapeHTML(publication.isbn)}">` : ""}${(publication.keywords || []).map(function (keyword) {
+        return `
+    <meta property="book:tag" content="${escapeHTML(keyword)}">`;
+    }).join("")}`;
+
+    const facts = [
+        publication.format,
+        pages ? `${pages} pages` : "",
+        free && publication.file.bytes ? library.formatBytes(publication.file.bytes) : "",
+        publication.language || ""
+    ].filter(Boolean);
+
+    let actions;
+    let assurances;
+    if (free) {
+        actions = `
+                        <a class="library-button is-block" href="${escapeHTML(pdfURL)}" download="${escapeHTML(downloadName(publication))}" type="application/pdf">${libraryIcon("download")} Download free PDF</a>
+                        <a class="library-button is-secondary is-block" href="${library.readerPath(slug)}">${libraryIcon("read")} Read online</a>`;
+        assurances = [
+            ["download", "Instant download. Free to keep, with no account or checkout."],
+            ["device", "Read online in your browser, or offline on any device."]
+        ];
+    } else if (buy) {
+        actions = `
+                        <a class="library-button is-block" ${buyAttributes(buy)}>${libraryIcon("tag")} Buy for ${library.formatPrice(publication)}</a>${sample ? `
+                        <a class="library-button is-secondary is-block" href="${escapeHTML(sample)}" download="${escapeHTML(`${slug}-sample-mantech-media.pdf`)}" type="application/pdf">${libraryIcon("download")} Download free sample (PDF)</a>
+                        <a class="text-link pdp-read-sample" href="${library.readerPath(slug)}">Or read the sample online <span aria-hidden="true">→</span></a>` : ""}`;
+        assurances = buy.kind === "email"
+            ? [
+                ...(launch ? [["tag", `Launch special: ${library.formatPrice(publication)} until ${formatDate(launch.endsOn)}. From ${formatDate(launch.startsAfter)} the price is ${library.formatRand(launch.priceAfter)}.`]] : []),
+                ["read", "Order by email: tap Buy and send the message. We reply with payment details (EFT), and email you the full PDF as soon as your payment arrives."],
+                ["share", `Buy button not opening an email? Write to ${publication.orderEmail} with the book's name.`],
+                ["device", "A PDF you keep and read on any phone, tablet or computer."]
+            ]
+            : [
+                ["tag", "You will complete your purchase with our sales partner."]
+            ];
+    } else {
+        actions = `${readable ? `
+                        <a class="library-button is-block" href="${library.readerPath(slug)}">${libraryIcon("read")} Read the sample</a>` : ""}
+                        <a class="library-button is-secondary is-block" href="#newsletter">Get Mantech updates</a>`;
+        assurances = [
+            ["tag", "Online purchasing is not available yet. This edition will go on sale here when it is."]
+        ];
+    }
+    assurances = assurances.map(function (item) {
+        return [item[0], escapeHTML(item[1])];
+    });
+    assurances.push(["shield", `Published by ${escapeHTML(publication.publisher)}, under our <a href="/pages/editorial-policy.html">editorial standards</a>.`]);
+
+    const details = [
+        ["Format", `${publication.format} (digital edition)`],
+        ["Pages", pages ? String(pages) : ""],
+        ["File size", free && publication.file.bytes ? library.formatBytes(publication.file.bytes) : ""],
+        ["Category", categoryName],
+        ["Author", publication.author],
+        ["Publisher", publication.publisher],
+        ["Language", publication.language || ""],
+        ["Edition", publication.edition || ""],
+        ["Published", publication.publishedOn ? formatDate(publication.publishedOn) : ""],
+        ["Updated", publication.updatedOn && publication.updatedOn !== publication.publishedOn ? formatDate(publication.updatedOn) : ""],
+        ["ISBN", publication.isbn || ""],
+        ["Price", `${library.formatPrice(publication)}${free ? " (free digital edition)" : ""}${launch ? ` (launch price until ${formatDate(launch.endsOn)}; ${launchNote(launch)})` : ""}`]
+    ].filter(function (row) {
+        return row[1];
+    });
+
+    const tabs = [
+        ["about", "Description"],
+        learn.length ? ["learn", "What you'll learn"] : null,
+        toc.length ? ["contents", "Contents"] : null,
+        ["details", "Details"],
+        related.length ? ["related", "You may also like"] : null
+    ].filter(Boolean);
+
+    const shareText = encodeURIComponent(`${fullTitle} — Mantech Media Library`);
+    const stickyAction = free
+        ? `<a class="library-button" href="${escapeHTML(pdfURL)}" download="${escapeHTML(downloadName(publication))}" type="application/pdf">${libraryIcon("download")} Download free</a>`
+        : (buy
+            ? `<a class="library-button" ${buyAttributes(buy)}>${libraryIcon("tag")} Buy for ${library.formatPrice(publication)}</a>`
+            : (readable ? `<a class="library-button" href="${library.readerPath(slug)}">Read the sample</a>` : ""));
+
+    return `${head(model, {
+        path: pagePath,
+        title: `${fullTitle} — Mantech Media Library`,
+        socialTitle: fullTitle,
+        description: publication.summary,
+        image: socialImage,
+        imageAlt: publication.socialImage ? `${publication.title}, from the Mantech Media Library` : ((publication.cover && publication.cover.alt) || ""),
+        ogType: "book",
+        extraMeta,
+        structuredData: [book, breadcrumbData(crumbs)]
+    })}
+
+<body class="library-page publication-page">
+
+    ${header(model)}
+
+    <main>
+
+        <div class="pdp-crumbs">
+            ${breadcrumbs(crumbs)}
+        </div>
+
+        <section class="pdp" aria-labelledby="publicationTitle">
+
+            <div class="pdp-gallery">
+                <div class="pdp-stage">
+                    ${productBadges(model, publication)}
+                    ${bookCover(model, publication, { eager: true, className: "book-hero" })}
+                </div>${samples.length ? `
+                <div class="pdp-look-inside">
+                    <p class="pdp-look-inside-title">Sample pages <span>· click to enlarge</span></p>
+                    <div class="pdp-thumbs" data-sample-gallery>${samples.map(function (page, index) {
+                        const src = library.fileURL(slug, page.file);
+                        return `
+                        <figure class="pdp-thumb">
+                            <a href="${escapeHTML(src)}" data-sample-index="${index}" data-caption="${escapeHTML(page.caption || "")}" target="_blank" rel="noopener">
+                                <img src="${escapeHTML(src)}" alt="${escapeHTML(page.alt)}" loading="lazy">
+                                <span class="visually-hidden">Enlarge sample page ${index + 1}</span>
+                            </a>
+                        </figure>`;
+                    }).join("")}
+                    </div>${readable && readable.kind === "sample" ? `
+                    <a class="text-link" href="${library.readerPath(slug)}">Read the sample online <span aria-hidden="true">→</span></a>` : ""}
+                </div>` : ""}
+            </div>
+
+            <div class="pdp-info">
+                <a class="library-kicker" href="/library/?category=${encodeURIComponent(publication.category)}#catalogue">${escapeHTML(categoryName)}</a>
+                <h1 id="publicationTitle">${escapeHTML(publication.title)}</h1>${publication.subtitle ? `
+                <p class="pdp-subtitle">${escapeHTML(publication.subtitle)}</p>` : ""}
+                <p class="pdp-byline">by <strong>${escapeHTML(publication.author)}</strong>${publication.publisher && publication.publisher !== publication.author ? ` · Published by ${escapeHTML(publication.publisher)}` : ""}</p>
+
+                <div class="pdp-buy" data-pdp-buy>
+                    ${priceTag(publication, { size: "hero" })}
+                    <ul class="pdp-facts">${facts.map(function (fact) {
+                        return `
+                        <li>${escapeHTML(fact)}</li>`;
+                    }).join("")}
+                    </ul>
+                    <div class="pdp-actions">${actions}
+                    </div>
+                    <ul class="pdp-assurances">${assurances.map(function (item) {
+                        return `
+                        <li>${libraryIcon(item[0])}<span>${item[1]}</span></li>`;
+                    }).join("")}
+                    </ul>
+                </div>
+
+                <p class="pdp-lede">${escapeHTML(publication.summary)}</p>
+
+                <div class="pdp-share">
+                    <span>${libraryIcon("share")} Share</span>
+                    <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(pageURL)}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:?subject=${shareText}&amp;body=${encodeURIComponent(pageURL)}">Email</a>
+                    <button type="button" data-copy-link="${escapeHTML(pageURL)}" hidden>Copy link</button>
+                    <span class="pdp-share-status" data-copy-status role="status" aria-live="polite"></span>
+                </div>
+            </div>
+
+        </section>
+
+        <nav class="pdp-tabs" aria-label="On this page">
+            <ul>${tabs.map(function (tab) {
+                return `
+                <li><a href="#${tab[0]}">${escapeHTML(tab[1])}</a></li>`;
+            }).join("")}
+            </ul>
+        </nav>
+
+        <div class="pdp-body">
+
+            <div class="pdp-main">
+
+                <section class="pdp-section" id="about" aria-labelledby="aboutHeading">
+                    <h2 id="aboutHeading">About this publication</h2>${publication.description.map(function (paragraph) {
+                        return `
+                    <p>${escapeHTML(paragraph)}</p>`;
+                    }).join("")}${publication.audience ? `
+                    <p class="pdp-audience"><strong>Who it is for:</strong> ${escapeHTML(publication.audience)}</p>` : ""}
+                </section>
+${learn.length ? `
+                <section class="pdp-section" id="learn" aria-labelledby="learnHeading">
+                    <h2 id="learnHeading">What you will learn</h2>
+                    <ul class="pdp-learn">${learn.map(function (item) {
+                        return `
+                        <li>${libraryIcon("check")}<span>${escapeHTML(item)}</span></li>`;
+                    }).join("")}
+                    </ul>
+                </section>
+` : ""}${toc.length ? `
+                <section class="pdp-section" id="contents" aria-labelledby="tocHeading">
+                    <h2 id="tocHeading">Table of contents</h2>
+                    <ol class="pdp-toc">${toc.map(function (entry, index) {
+                        return `
+                        <li>
+                            <span class="pdp-toc-number">${String(index + 1).padStart(2, "0")}</span>
+                            <span class="pdp-toc-title">${escapeHTML(entry.title)}${Array.isArray(entry.items) && entry.items.length ? `
+                                <span class="pdp-toc-items">${entry.items.map(escapeHTML).join(" · ")}</span>` : ""}</span>${Number.isInteger(entry.page) ? `
+                            <span class="pdp-toc-page"><span class="visually-hidden">Page </span>${entry.page}</span>` : ""}
+                        </li>`;
+                    }).join("")}
+                    </ol>
+                </section>
+` : ""}
+            </div>
+
+            <aside class="pdp-details" id="details" aria-labelledby="detailsHeading">
+                <h2 id="detailsHeading">Product details</h2>
+                <dl>${details.map(function (row) {
+                    return `
+                    <div>
+                        <dt>${escapeHTML(row[0])}</dt>
+                        <dd>${escapeHTML(row[1])}</dd>
+                    </div>`;
+                }).join("")}
+                </dl>
+            </aside>
+
+        </div>
+${samples.length ? `
+        <dialog class="sample-viewer" data-sample-viewer aria-labelledby="sampleViewerTitle">
+            <div class="sample-viewer-bar">
+                <span id="sampleViewerTitle" data-sample-position>Sample page</span>
+                <button type="button" data-sample-close>Close</button>
+            </div>
+            <figure class="sample-viewer-figure">
+                <img data-sample-image src="${TRANSPARENT_PIXEL}" alt="">
+                <figcaption data-sample-caption></figcaption>
+            </figure>
+            <div class="sample-viewer-controls">
+                <button type="button" data-sample-prev>← Previous</button>
+                <button type="button" data-sample-next>Next →</button>
+            </div>
+        </dialog>
+` : ""}${related.length ? `
+        <section class="pdp-related" id="related" aria-labelledby="relatedHeading">
+            <div class="shop-results-bar">
+                <h2 id="relatedHeading">You may also like</h2>
+                <a href="/library/" class="section-link">All publications →</a>
+            </div>
+            <div class="product-grid">${related.map(function (item) {
+                return libraryCard(model, item);
+            }).join("")}
+            </div>
+        </section>
+` : ""}${stickyAction ? `
+        <div class="pdp-sticky" data-pdp-sticky aria-hidden="true">
+            <div class="pdp-sticky-info">
+                <span class="pdp-sticky-title">${escapeHTML(publication.title)}</span>
+                <span class="pdp-sticky-price">${library.formatPrice(publication)}${free ? " · Free" : ""}</span>
+            </div>
+            ${stickyAction.replace("<a ", '<a tabindex="-1" ')}
+        </div>
+` : ""}
+        ${newsletter()}
+
+    </main>
+
+    ${footer(model)}
+
+    ${libraryScripts()}
+
+</body>
+
+</html>
+`;
+}
+
+function renderReader(model, publication) {
+    const readable = library.readableFile(publication);
+    const slug = publication.slug;
+    const pdfURL = library.fileURL(slug, readable.name);
+    const free = library.isFree(publication);
+    const pages = readable.kind === "full" && publication.file ? publication.file.pages : null;
+    const label = readable.kind === "sample" ? "Sample" : "Free digital edition";
+    const readerBuy = library.purchaseLink(publication);
+    const title = `${readable.kind === "sample" ? "Read a sample of " : "Read "}${publication.title}`;
+
+    return `${head(model, {
+        path: library.readerPath(slug),
+        title: `${title} — Mantech Media Library`,
+        socialTitle: publication.title,
+        description: publication.summary,
+        image: socialImageFor(publication),
+        // The publication page is the page to index and share.
+        robots: "noindex, follow",
+        pdfFrame: true
+    }).replace(`<link rel="canonical" href="${escapeHTML(absoluteURL(library.readerPath(slug)))}">`, `<link rel="canonical" href="${escapeHTML(absoluteURL(library.publicationPath(slug)))}">`)}
+
+<body class="library-page reader-page">
+
+    ${header(model)}
+
+    <main class="reader" data-pdf-reader data-pdf="${escapeHTML(pdfURL)}" data-title="${escapeHTML(publication.title)}">
+
+        <div class="reader-bar">
+            <a class="reader-back" href="${library.publicationPath(slug)}"><span aria-hidden="true">←</span> <span>${escapeHTML(publication.title)}</span></a>
+            <h1 class="reader-label">${escapeHTML(label)}${pages ? ` · ${pages} pages` : ""}</h1>
+            <div class="reader-actions">
+                <a class="library-button is-small is-secondary" href="${escapeHTML(pdfURL)}" target="_blank" rel="noopener">Open in new tab</a>
+                <a class="library-button is-small" href="${escapeHTML(pdfURL)}" download="${escapeHTML(free ? `${slug}-mantech-media.pdf` : `${slug}-sample-mantech-media.pdf`)}">${free ? "Download PDF" : "Download sample"}</a>${readerBuy ? `
+                <a class="library-button is-small" ${buyAttributes(readerBuy)}>Buy for ${library.formatPrice(publication)}</a>` : ""}
+            </div>
+        </div>
+
+        <div class="reader-stage" data-reader-stage>
+
+            <div class="reader-state" data-reader-state="loading" role="status">
+                <span class="reader-spinner" aria-hidden="true"></span>
+                <p>Loading ${escapeHTML(publication.title)}…</p>
+            </div>
+
+            <div class="reader-state" data-reader-state="native" hidden>
+                <h2>Read it in your device's PDF viewer</h2>
+                <p>This browser shows PDFs best in its own viewer, where you can zoom, search and keep your place.</p>
+                <div class="publication-actions">
+                    <a class="library-button" href="${escapeHTML(pdfURL)}" target="_blank" rel="noopener">Open the PDF</a>
+                    <a class="library-button is-secondary" href="${escapeHTML(pdfURL)}" download="${escapeHTML(free ? `${slug}-mantech-media.pdf` : `${slug}-sample-mantech-media.pdf`)}">Download</a>
+                </div>
+            </div>
+
+            <div class="reader-state" data-reader-state="error" role="alert" hidden>
+                <h2>This publication could not be loaded.</h2>
+                <p>The file may be temporarily unavailable, or your connection may have dropped. Try again, or <a href="${escapeHTML(pdfURL)}" target="_blank" rel="noopener">open the PDF directly</a>.</p>
+                <div class="publication-actions">
+                    <button type="button" class="library-button" data-reader-retry>Try again</button>
+                    <a class="library-button is-secondary" href="${library.publicationPath(slug)}">Back to the publication</a>
+                </div>
+            </div>
+
+            <noscript>
+                <div class="reader-state">
+                    <h2>Open the PDF</h2>
+                    <p><a href="${escapeHTML(pdfURL)}">Open ${escapeHTML(publication.title)} (PDF)</a> to read it in your browser's PDF viewer.</p>
+                </div>
+            </noscript>
+
+        </div>
+
+    </main>
+
+    ${libraryScripts()}
+
+</body>
+
+</html>
+`;
+}
+
+// ----------------------------------------------------------
 // Forwarding pages for retired stories (data/redirects.js)
 // ----------------------------------------------------------
 // GitHub Pages cannot send server redirects, so an old story address gets a
@@ -1594,6 +2603,10 @@ function refreshHandwrittenPage(model, relativePath) {
         return opening + mobileNavigation(model);
     }, "mobile navigation");
 
+    replace(/<div class="mobile-navigation-footer">[\s\S]*?<\/div>/, function () {
+        return mobileNavigationFooter(model);
+    }, "mobile navigation footer");
+
     replace(/<div class="footer-links">[\s\S]*?<\/footer>/, function () {
         return footerLinks(model);
     }, "footer links");
@@ -1628,6 +2641,14 @@ function renderSitemap(model, staticPages) {
         ...model.articles.map(function (article) {
             return { loc: articlePath(article), lastmod: article.updated || article.date };
         }),
+        ...(model.library && model.library.visible ? [
+            { loc: "/library/", lastmod: model.library.publications.map(function (publication) {
+                return publication.updatedOn || publication.publishedOn;
+            }).sort().pop() },
+            ...model.library.publications.map(function (publication) {
+                return { loc: library.publicationPath(publication.slug), lastmod: publication.updatedOn || publication.publishedOn };
+            })
+        ] : []),
         ...staticPages.map(function (page) {
             return { loc: `/${page}` };
         })
@@ -1669,6 +2690,21 @@ function removeStaleDirectories(directory, keep) {
 
 function main() {
     const data = loadData();
+
+    // The Library catalogue must be valid before anything is written. The
+    // local preview (scripts/build-preview.js) passes --preview so unapproved
+    // drafts can be shown there; the public build always requires approval.
+    const preview = process.argv.includes("--preview");
+    const libraryCheck = library.validateCatalogue(data.library, { root: ROOT, requireApproval: !preview });
+    if (libraryCheck.errors.length) {
+        console.error("The Library catalogue (data/library.json) has errors; nothing was built:");
+        libraryCheck.errors.forEach(function (message) {
+            console.error(`  ${message}`);
+        });
+        process.exitCode = 1;
+        return;
+    }
+
     const model = createModel(data);
 
     for (const article of model.articles) {
@@ -1702,6 +2738,24 @@ function main() {
             return category.slug;
         })))
     ];
+
+    // The Library: the storefront always exists (an "in preparation" page,
+    // kept out of search, until the first publication is published).
+    writeFile("library/index.html", renderLibraryIndex(model));
+    let readers = 0;
+    for (const publication of model.library.publications) {
+        writeFile(`library/${publication.slug}/index.html`, renderPublication(model, publication));
+        const readerFile = path.join(ROOT, "library", publication.slug, "read", "index.html");
+        if (library.readableFile(publication)) {
+            writeFile(`library/${publication.slug}/read/index.html`, renderReader(model, publication));
+            readers += 1;
+        } else if (fs.existsSync(readerFile)) {
+            fs.rmSync(path.dirname(readerFile), { recursive: true });
+        }
+    }
+    removed.push(...removeStaleDirectories("library", new Set(model.library.publications.map(function (publication) {
+        return publication.slug;
+    }))));
 
     const handwritten = [
         "index.html",
@@ -1743,6 +2797,13 @@ function main() {
     });
 
     console.log(`Built ${model.articles.length} article pages, ${model.nonEmpty.length} category pages and ${forwarded.length} forwarding pages.`);
+    const featured = library.homepagePublication(model.library.catalogue);
+    console.log(model.library.visible
+        ? `Library: ${model.library.publications.length} publication pages, ${readers} reader pages; homepage shows ${featured ? `${featured.publication.slug} (${featured.reason})` : "no publication"}.`
+        : "Library: no published publications; /library/ shows the \"in preparation\" page (noindex) and is not linked yet.");
+    libraryCheck.warnings.forEach(function (message) {
+        console.log(`  Library warning: ${message}`);
+    });
     if (removed.length) {
         console.log(`Removed stale generated pages: ${removed.join(", ")}`);
     }
@@ -1757,4 +2818,4 @@ if (require.main === module) {
     main();
 }
 
-module.exports = { loadData, createModel, storyVideo, renderArticle, renderCategory, renderHomepage, renderSitemap, escapeHTML, safeHTTPS, YOUTUBE_ID };
+module.exports = { loadData, createModel, storyVideo, renderArticle, renderCategory, renderHomepage, renderSitemap, renderLibraryIndex, renderPublication, renderReader, libraryHomepageSection, libraryHomepageStrip, escapeHTML, safeHTTPS, YOUTUBE_ID };

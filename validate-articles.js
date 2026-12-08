@@ -395,3 +395,33 @@ if (warnings.length > 0) {
         process.exitCode = 1;
     }
 }
+
+// ==========================================================
+// The Mantech Media Library (data/library.json)
+// ==========================================================
+// Published publications need an approval record, their files under
+// assets/library/<slug>/, and (when free) a valid PDF. Paid publications
+// must not include the full PDF. See scripts/library-core.js.
+{
+    const libraryCore = require("./scripts/library-core.js");
+    const libraryResult = libraryCore.validateCatalogue(libraryCore.loadCatalogue(ROOT), { root: ROOT });
+    if (libraryResult.errors.length > 0) {
+        console.error(`\nLibrary validation failed with ${libraryResult.errors.length} issue(s):`);
+        libraryResult.errors.forEach(function (error) {
+            console.error(`- ${error}`);
+        });
+        process.exitCode = 1;
+    } else {
+        const count = libraryCore.loadCatalogue(ROOT).publications.length;
+        console.log(`\nValidated the Library: ${count} published ${count === 1 ? "publication" : "publications"}.`);
+    }
+    if (libraryResult.warnings.length > 0) {
+        console.warn(`${libraryResult.warnings.length} Library warning(s):`);
+        libraryResult.warnings.forEach(function (warning) {
+            console.warn(`- ${warning}`);
+        });
+        if (strict) {
+            process.exitCode = 1;
+        }
+    }
+}

@@ -1,0 +1,184 @@
+{
+  "homepage": {
+    "featured": "grow-your-letter",
+    "fallback": "newest",
+    "heading": "Knowledge should be accessible.",
+    "text": "Explore practical guides, publications and resources covering technology, business and innovation."
+  },
+  "categories": [
+    {
+      "slug": "guides",
+      "name": "Guides",
+      "description": "Practical, step-by-step guides you can put to work."
+    },
+    {
+      "slug": "books",
+      "name": "Digital Books",
+      "description": "Longer reads on technology, business and the future."
+    },
+    {
+      "slug": "reports",
+      "name": "Research Reports",
+      "description": "Research and analysis, with every source listed."
+    },
+    {
+      "slug": "technology",
+      "name": "Technology",
+      "description": "Technology publications explained for builders, buyers and decision-makers."
+    },
+    {
+      "slug": "resources",
+      "name": "Toolkits & Resources",
+      "description": "Checklists, templates and reference material."
+    }
+  ],
+  "publications": [
+    {
+      "slug": "grow-your-letter",
+      "title": "Grow Your Letter",
+      "subtitle": "The Practical Guide to Building a Newsletter & Digital Publishing Business",
+      "author": "Mabasa Amukelani",
+      "publisher": "Mantech Media",
+      "category": "books",
+      "summary": "A practical, honest guide to starting a newsletter and digital publication with no team, no budget and no famous name, from the founder of Mantech Media.",
+      "description": [
+        "In June 2026 Mabasa Amukelani walked around his college campus asking strangers for their email addresses. Sixteen people signed up that day. By December 2026 the Mantech Media newsletter had about two hundred readers.",
+        "Grow Your Letter is the practical guide he wishes he'd had: how to decide what your publication is and who it is for, find stories worth publishing, write articles and emails people open, choose images that work, build your platform, work with other platforms and creators, grow your audience and turn your publication into a business.",
+        "It is written by someone a few steps ahead of you, not from the top of a mountain. The book is clear about where each piece of advice comes from: what the author did himself, what is general practice, and what he has not tested. Facts about laws, platforms and prices were checked in December 2026, with sources listed at the back.",
+        "At the back you'll find templates, checklists and a 30-day plan to get you from nothing to your first issues. It is written with South African readers in mind, but most of it will work wherever you are."
+      ],
+      "learn": [
+        "Decide what your publication is and who it's for",
+        "Find stories worth publishing",
+        "A formula for writing articles",
+        "Write newsletter emails people open and read",
+        "Choose the best types of images for digital publications",
+        "Build your digital publishing platform",
+        "Work with other media platforms and creators",
+        "Grow your audience",
+        "Turn your publication into a business",
+        "Templates, checklists and a 30-day plan to reach your first issues"
+      ],
+      "audience": "People who can write but haven't started a publication yet, and people who have started but aren't seeing growth. Written with South African readers in mind.",
+      "tableOfContents": [
+        {
+          "title": "Introduction: The Boy Who Coasted",
+          "page": 5
+        },
+        {
+          "title": "Chapter 1. Before You Build: Finding Your Publication's Identity",
+          "page": 11
+        },
+        {
+          "title": "Chapter 2. Finding Stories Worth Publishing",
+          "page": 17
+        },
+        {
+          "title": "Chapter 3. My Article Writing Formula",
+          "page": 23
+        },
+        {
+          "title": "Chapter 4. Newsletter Copywriting: Getting People to Open and Read",
+          "page": 30
+        },
+        {
+          "title": "Chapter 5. The 8 Best Types of Images for Digital Publications",
+          "page": 36
+        },
+        {
+          "title": "Chapter 6. Building Your Digital Publishing Platform",
+          "page": 42
+        },
+        {
+          "title": "Chapter 7. Working With Other Media Platforms",
+          "page": 48
+        },
+        {
+          "title": "Chapter 8. Growing Your Audience",
+          "page": 53
+        },
+        {
+          "title": "Chapter 9. Turning Your Publication Into a Business",
+          "page": 59
+        },
+        {
+          "title": "Chapter 10. Lessons From Building ManTech Media",
+          "page": 66
+        },
+        {
+          "title": "Conclusion: Preparing for the Unknown Users",
+          "page": 71
+        },
+        {
+          "title": "Resources: Templates, Checklists and Your 30-Day Plan",
+          "page": 73
+        },
+        {
+          "title": "Sources: Notes and Further Reading",
+          "page": 84
+        },
+        {
+          "title": "About the Author",
+          "page": 86
+        }
+      ],
+      "price": {
+        "amount": 80,
+        "currency": "ZAR"
+      },
+      "format": "PDF",
+      "language": "English",
+      "edition": "First edition",
+      "isbn": "",
+      "keywords": [
+        "newsletter",
+        "digital publishing",
+        "email marketing",
+        "content creation",
+        "South Africa",
+        "media business"
+      ],
+      "cover": {
+        "file": "cover.jpg",
+        "alt": "Cover of Grow Your Letter by Mabasa Amukelani: an open envelope with a rising bar chart and a sprouting plant, on a cream background."
+      },
+      "socialImage": "social.jpg",
+      "file": {
+        "name": "",
+        "bytes": 0,
+        "pages": 86,
+        "pagesSetByHand": true
+      },
+      "sample": {
+        "pages": [
+          {
+            "file": "sample-01.jpg",
+            "alt": "The contents page, listing the introduction, ten chapters, conclusion, resources, sources and about the author.",
+            "caption": "Contents"
+          },
+          {
+            "file": "sample-02.jpg",
+            "alt": "The first page of the introduction, The Boy Who Coasted.",
+            "caption": "Introduction: The Boy Who Coasted"
+          },
+          {
+            "file": "sample-03.jpg",
+            "alt": "The opening page of Chapter 1, Before You Build: Finding Your Publication's Identity.",
+            "caption": "Chapter 1 opening"
+          }
+        ],
+        "pdf": "grow-your-letter-sample.pdf"
+      },
+      "orderEmail": "mabasaamu0@gmail.com",
+      "launchOffer": {
+        "endsOn": "2027-03-09",
+        "priceAfter": 160
+      },
+      "publishedOn": "2026-12-08",
+      "approval": {
+        "approvedBy": "Mabasa Amukelani",
+        "approvedAt": "2026-12-08T00:45:31.095Z"
+      }
+    }
+  ]
+}

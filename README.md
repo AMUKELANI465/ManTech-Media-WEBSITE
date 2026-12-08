@@ -77,11 +77,26 @@ pages/advertising-disclosure.html    Advertising, sponsorship, Studio disclosure
 pages/privacy.html                   Privacy policy
 pages/contact.html, advertise.html, studio.html, work.html
 pages/editor.html                    Private, noindex editorial desk
+library/                             Library storefront (generated)
+library/<slug>/, library/<slug>/read/ One publication and its online reader (generated)
 404.html                             Not-found page (GitHub Pages serves it)
 ads.txt                              AdSense authorised seller declaration
 _docs/                               Audit and reports (not published: Jekyll skips _ folders)
 _editorial/drafts/                   AI-prepared drafts awaiting review (not published)
+_editorial/library/                  Draft Library publications and their files (not published)
 ```
+
+## The Mantech Media Library
+
+`/library/` is the site's digital bookstore of guides, reports and other
+publications. Drafts live privately in `_editorial/library/<slug>/`;
+published records are in `data/library.json` and their files in
+`assets/library/<slug>/`. Everything is managed with
+`node scripts/library.js` (new, attach, check, publish, unpublish, feature)
+and pre-rendered by `scripts/build-site.js`. Publishing needs the
+approving editor (`--approved-by`). Until the first publication is
+published, the Library is not linked anywhere and its page is `noindex`.
+Full instructions: `_docs/07-library.md`.
 
 ## How Subscribe works
 The homepage, category pages, and article pages use the MailerLite embedded
@@ -130,6 +145,10 @@ js/api-config.js              Public API URL and browser-side provider keys.
 js/editor.js                  Clerk sign-in and AI-assisted draft generation.
 js/editorial-desk.js          Editorial desk: story queue, editing, review actions.
 js/reactions.js               ManTech Reactions (hidden unless the API is configured).
+js/library.js                 Library search/filters, sample viewer, online reader.
+data/library.json             Published Library catalogue and homepage feature setting.
+scripts/library.js            Library management CLI (see _docs/07-library.md).
+scripts/library-core.js       Library rules and validation (shared).
 scripts/build-site.js         Pre-renders stories, sections and the sitemap.
 scripts/import-approved.js    Adds an approved, published desk record to the site.
 cloudflare-api/              Separately deployed Cloudflare Worker API.
