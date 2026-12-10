@@ -444,169 +444,32 @@ if (searchInput) {
 }
 
 // ==========================================================
-// NEWSLETTER SIGNUP (MailerLite)
+// NEWSLETTER SIGNUP (MailerLite embedded form)
 // ==========================================================
-// The form posts to the subscribe endpoint of the MailerLite embedded form
-// "UE3dbl" (the form's action attribute). No MailerLite script is loaded:
-// the request is made here, so the site's Content-Security-Policy can stay
-// strict ('self' scripts only) and the visitor sees exactly what MailerLite
-// answered. MailerLite returns HTTP 200 for both outcomes, so success means
-// {"success": true} in the response body and nothing else. The list uses
-// double opt-in: a successful request sends a confirmation email.
-// Without JavaScript the form still submits directly to MailerLite.
-document.querySelectorAll("form[data-newsletter-form]").forEach(function (form) {
+// Pages carry <div class="ml-embedded" data-form="UE3dbl">. MailerLite's
+// universal.js renders its own signup form into it and handles the signup,
+// the double opt-in confirmation email and the success message.
+// The script is loaded only on pages that have the form.
+if (document.querySelector(".ml-embedded")) {
 
-    const section = form.closest(".newsletter-inner") || form.parentElement;
-    const input = form.querySelector('input[type="email"]');
-    const button = form.querySelector('button[type="submit"]');
-    const status = form.querySelector(".newsletter-status");
-    const consent = section.querySelector(".newsletter-consent");
-    const done = section.querySelector(".newsletter-done");
-    const reset = section.querySelector(".newsletter-reset");
-    const buttonLabel = button.textContent;
-    const storageKey = "mantechNewsletterPending";
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-    let busy = false;
-
-    form.noValidate = true;
-
-    function setStatus(state, message) {
-        status.dataset.state = state;
-        status.textContent = message;
-    }
-
-    function showDone(focus) {
-        form.hidden = true;
-        if (consent) { consent.hidden = true; }
-        if (done) {
-            done.hidden = false;
-            if (focus) { done.focus(); }
-        }
-    }
-
-    function showForm() {
-        form.hidden = false;
-        if (consent) { consent.hidden = false; }
-        if (done) { done.hidden = true; }
-        setStatus("", "");
-        input.value = "";
-        input.removeAttribute("aria-invalid");
-        input.focus();
-    }
-
-    function setBusy(value) {
-        busy = value;
-        button.disabled = value;
-        form.setAttribute("aria-busy", value ? "true" : "false");
-        button.textContent = value ? "Subscribing…" : buttonLabel;
-    }
-
-    // A visitor who signed up on this device sees the reminder to confirm
-    // instead of the form. This is only a local note; MailerLite holds the list.
     try {
-        if (localStorage.getItem(storageKey) === "true") {
-            showDone(false);
-        }
+        // Flag left by the previous custom form; no longer used.
+        localStorage.removeItem("mantechNewsletterPending");
     } catch {
-        // Storage unavailable: show the form.
+        // Storage unavailable.
     }
 
-    input.addEventListener("input", function () {
-        if (input.getAttribute("aria-invalid") === "true" && emailPattern.test(input.value.trim())) {
-            input.removeAttribute("aria-invalid");
-            setStatus("", "");
-        }
-    });
+    window.ml = window.ml || function () {
+        (window.ml.q = window.ml.q || []).push(arguments);
+    };
+    window.ml("account", "2709829");
 
-    form.addEventListener("submit", async function (event) {
+    const mailerLiteScript = document.createElement("script");
+    mailerLiteScript.src = "https://assets.mailerlite.com/js/universal.js";
+    mailerLiteScript.async = true;
+    document.head.appendChild(mailerLiteScript);
 
-        event.preventDefault();
-
-        if (busy) {
-            return;
-        }
-
-        const email = input.value.trim();
-        input.value = email;
-
-        if (!email || !emailPattern.test(email) || !input.checkValidity()) {
-            input.setAttribute("aria-invalid", "true");
-            setStatus("error", email ? "That doesn't look like a complete email address. Check it and try again." : "Enter your email address to subscribe.");
-            input.focus();
-            return;
-        }
-
-        input.removeAttribute("aria-invalid");
-        setBusy(true);
-        setStatus("pending", "Sending your signup to MailerLite…");
-
-        const controller = new AbortController();
-        const timer = setTimeout(function () { controller.abort(); }, 15000);
-
-        try {
-            const response = await fetch(form.action, {
-                method: "POST",
-                body: new FormData(form),
-                headers: { Accept: "application/json" },
-                credentials: "omit",
-                referrerPolicy: "strict-origin-when-cross-origin",
-                signal: controller.signal
-            });
-
-            let result = null;
-            try {
-                result = await response.json();
-            } catch {
-                result = null;
-            }
-
-            if (response.ok && result && result.success === true) {
-                try {
-                    localStorage.setItem(storageKey, "true");
-                } catch {
-                    // The confirmation message still shows for this visit.
-                }
-                setStatus("success", "");
-                showDone(true);
-                return;
-            }
-
-            const fieldErrors = result && result.errors && result.errors.fields;
-            const emailError = fieldErrors && Array.isArray(fieldErrors.email) ? fieldErrors.email[0] : "";
-
-            if (emailError) {
-                input.setAttribute("aria-invalid", "true");
-                setStatus("error", `MailerLite didn't accept that address: ${emailError}`);
-                input.focus();
-            } else if (response.status === 429) {
-                setStatus("error", "Too many signup attempts. Please wait a minute and try again.");
-            } else {
-                setStatus("error", "The signup wasn't accepted. Please try again in a moment.");
-            }
-
-        } catch (error) {
-            setStatus("error", error && error.name === "AbortError"
-                ? "The newsletter service took too long to answer. Please try again."
-                : "We couldn't reach the newsletter service. Check your connection and try again.");
-        } finally {
-            clearTimeout(timer);
-            setBusy(false);
-        }
-
-    });
-
-    if (reset) {
-        reset.addEventListener("click", function () {
-            try {
-                localStorage.removeItem(storageKey);
-            } catch {
-                // Nothing stored.
-            }
-            showForm();
-        });
-    }
-
-});
+}
 
 
 // ==========================================================

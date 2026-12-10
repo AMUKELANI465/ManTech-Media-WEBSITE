@@ -99,15 +99,17 @@ published, the Library is not linked anywhere and its page is `noindex`.
 Full instructions: `_docs/07-library.md`.
 
 ## How Subscribe works
-The homepage, category pages, and article pages use the MailerLite embedded
-form with public form ID `UE3dbl` and account ID `2709829`. The hosted form
-handles signup and confirmation; no MailerLite API key is stored in this
-static repository. After a successful form submission, the browser stores a
-boolean flag to hide the form on that browser; the email address is not saved
-locally. A "Show signup form" control clears the flag. In MailerLite, confirm
-the destination group, double opt-in, consent fields and campaign-tracking
-settings. The loader is added only where a form is present. Review the
-MailerLite privacy policy linked from `pages/privacy.html`.
+Every page with a newsletter section (homepage, articles, categories, Library)
+carries MailerLite's embedded form: `<div class="ml-embedded" data-form="UE3dbl">`
+(account `2709829`). `js/main.js` loads MailerLite's `universal.js` only on
+pages with that element, and MailerLite renders the form, handles signup,
+double opt-in and the success message. No API key is stored in this repository.
+The page Content-Security-Policy (`index.html`, `pages/article.html`,
+`pages/category.html` and `contentSecurityPolicy()` in
+`scripts/build-site.js`) allows MailerLite's script, style, font, connect and
+frame origins; keep them in step. Form fields, double opt-in, the confirmation
+email and its sender are configured in MailerLite. Review the MailerLite privacy
+policy linked from `pages/privacy.html`.
 
 ## Security & SEO
 
