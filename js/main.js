@@ -464,6 +464,36 @@ if (document.querySelector(".ml-embedded")) {
     };
     window.ml("account", "2709829");
 
+    // When the email is already on the list, MailerLite answers with
+    // "fieldsToConfirm" and its webforms.min.js then runs
+    // $(".row-form").hide(); $(".row-confirm").show(); $(window).scrollTop(0)
+    // using a global jQuery "$" this site does not have, so the script
+    // crashes and the visitor sees nothing. This stand-in handles exactly
+    // those calls: it keeps the form, and shows an "already subscribed"
+    // message under it. It is only defined when no real "$" exists.
+    if (typeof window.$ === "undefined") {
+        const noop = function () { return this; };
+        window.$ = function (selector) {
+            const calls = { hide: noop, show: noop, scrollTop: noop };
+            if (selector === ".row-confirm") {
+                calls.show = function () {
+                    document.querySelectorAll(".ml-embedded").forEach(function (mount) {
+                        let note = mount.querySelector(".newsletter-already");
+                        if (!note) {
+                            note = document.createElement("p");
+                            note.className = "newsletter-already";
+                            note.setAttribute("role", "status");
+                            mount.appendChild(note);
+                        }
+                        note.textContent = "Your email is already subscribed. Thank you!";
+                    });
+                    return this;
+                };
+            }
+            return calls;
+        };
+    }
+
     const mailerLiteScript = document.createElement("script");
     mailerLiteScript.src = "https://assets.mailerlite.com/js/universal.js";
     mailerLiteScript.async = true;

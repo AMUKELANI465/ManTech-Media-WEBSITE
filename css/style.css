@@ -1255,6 +1255,15 @@ main,
     font-weight: 600;
 }
 
+.newsletter .newsletter-already {
+    margin: 14px auto 0;
+
+    color: #111111;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
 .newsletter-consent {
     display: block;
 
