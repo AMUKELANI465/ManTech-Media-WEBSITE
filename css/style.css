@@ -5354,6 +5354,10 @@ a:focus-visible > .book {
 }
 
 .book-dropup-link {
+    /* A full 44px tap target on phones. */
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     color: var(--library-gold);
     font-weight: 700;
     text-decoration: underline;
