@@ -219,12 +219,8 @@ test("a publication goes from draft to published, featured and back", () => {
     assert.match(reader, /canonical" href="https:\/\/www\.mant3chmedia\.co\.za\/library\/from-idea-to-inbox\/"/);
 
     const home = read(dir, "index.html");
-    // One book promotion, directly after the lead story. Its buttons go to the
-    // publication page; nothing on the homepage starts a purchase.
-    assert.equal(home.split('class="book-promo"').length, 2, "exactly one book promotion");
-    assert.ok(home.indexOf('class="book-promo"') > home.indexOf('id="featuredStory"'), "the promotion follows the lead story");
-    assert.ok(home.indexOf('class="book-promo"') < home.indexOf("watchHeading"), "and comes before the next section");
-    assert.match(home, /<section class="book-promo"[\s\S]*?New guide<span class="book-promo-wide"> from the Mantech Media Library[\s\S]*?<h2 id="bookPromoHeading"><a href="\/library\/from-idea-to-inbox\/">From Idea to Inbox<\/a><\/h2>[\s\S]*?A test subtitle[\s\S]*?<strong>Free<\/strong> digital edition[\s\S]*?<a class="book-promo-button" href="\/library\/from-idea-to-inbox\/">Get it free<\/a>[\s\S]*?href="\/library\/from-idea-to-inbox\/read\/">Read the free sample[\s\S]*?href="\/library\/">Browse the Library/);
+    // No book box on the homepage: the drop-up advert promotes the book (checked below).
+    assert.doesNotMatch(home, /book-promo/);
     assert.doesNotMatch(home, /class="library-strip"|class="library-feature"|Knowledge should be accessible/);
     // "Shop" takes Studio's place in the menus; Studio stays in the footer.
     assert.match(home, /<a href="\/library\/" class="nav-shop-link nav-library-link">Shop<\/a>/);
@@ -242,7 +238,7 @@ test("a publication goes from draft to published, featured and back", () => {
         const html = read(dir, page);
         assert.equal(html.split('id="bookDropup"').length, 2, page);
         assert.match(html, /<aside class="book-dropup" id="bookDropup" data-dropup="from-idea-to-inbox"[^>]*hidden>[\s\S]*?href="\/library\/from-idea-to-inbox\/">Download free</, page);
-        if (page !== "index.html") { assert.doesNotMatch(html, /class="book-promo"/, page); }
+        assert.doesNotMatch(html, /book-promo/, page);
     }
     assert.doesNotMatch(read(dir, "library/index.html"), /bookDropup/);
     // Storefront: a card with a direct free download, and the shop controls.
@@ -257,7 +253,8 @@ test("a publication goes from draft to published, featured and back", () => {
     // Feature, then hide, then restore.
     cli(dir, "feature", "from-idea-to-inbox");
     build(dir);
-    assert.equal(read(dir, "index.html").split('class="book-promo"').length, 2);
+    assert.doesNotMatch(read(dir, "index.html"), /book-promo/);
+    assert.equal(read(dir, "index.html").split('id="bookDropup"').length, 2, "the drop-up advert stays");
     cli(dir, "feature", "--none");
     cli(dir, "feature", "--fallback", "hide");
     build(dir);

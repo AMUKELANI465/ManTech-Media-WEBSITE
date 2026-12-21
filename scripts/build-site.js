@@ -1234,13 +1234,6 @@ ${top.length ? `
 
         </section>`);
 
-    // 1a. The Library's one homepage promotion, directly after the lead story
-    // (data/library.json "homepage"; hidden when there is nothing to show).
-    const bookPromo = homepageBookPromo(model);
-    if (bookPromo) {
-        parts.push(bookPromo);
-    }
-
     // 1b. Watch: the newest stories with video, as video cards. They link to
     // the article (where the video plays) and may repeat a story shown lower
     // down, so they are not counted as "shown".
@@ -1845,58 +1838,6 @@ function libraryDropup(model) {
         </div>
     </aside>
     <!-- /build:dropup -->`;
-}
-
-// The homepage's single book promotion, directly after the lead story: the
-// editor's featured publication, or the newest one (library.homepagePublication).
-// Every button goes to the publication page, where the existing purchase flow
-// lives; nothing here starts a purchase. Prices come from data/library.json.
-function homepageBookPromo(model) {
-    const choice = library.homepagePublication(model.library.catalogue);
-    if (!choice) {
-        return "";
-    }
-    const publication = choice.publication;
-    const url = library.publicationPath(publication.slug);
-    const free = library.isFree(publication);
-    const soon = publication.onSaleSoon === true;
-    const offer = library.launchOffer(publication);
-    const kind = publication.category === "guides" ? "guide" : "book";
-    const newest = newestPublication(model);
-    const label = choice.reason === "featured" && newest && newest.slug !== publication.slug ? "Featured" : "New";
-    const price = library.formatPrice(publication);
-    let priceLine = `<strong>${price}</strong>`;
-    if (free) {
-        priceLine = "<strong>Free</strong> digital edition";
-    } else if (offer) {
-        const period = !offer.days ? "the launch" : offer.days === 7 ? "the first week of launch" : `the first ${offer.days} days of launch`;
-        priceLine = `<strong>${price}</strong> launch price, then ${library.formatRand(offer.priceAfter)}${offer.percentOff > 0 ? `<span>${offer.percentOff}% off for ${period}.</span>` : ""}`;
-    }
-    const button = soon ? "On sale soon" : (free ? "Get it free" : `Get it · ${price}`);
-    const sample = library.readableFile(publication)
-        ? `\n                            <a class="book-promo-link" href="${library.readerPath(publication.slug)}">Read the free sample</a>`
-        : "";
-    return `<section class="book-promo" aria-labelledby="bookPromoHeading">
-            <div class="book-promo-inner">
-                <a class="book-promo-cover" href="${url}" tabindex="-1" aria-hidden="true">
-                    ${bookCover(model, publication, { decorative: true, className: "book-promo-book" })}
-                </a>
-                <div class="book-promo-body">
-                    <p class="book-promo-kicker">${label} ${kind}<span class="book-promo-wide"> from the Mantech Media Library</span></p>
-                    <h2 id="bookPromoHeading"><a href="${url}">${escapeHTML(publication.title)}</a></h2>${publication.subtitle ? `
-                    <p class="book-promo-subtitle">${escapeHTML(publication.subtitle)}</p>` : ""}
-                    <p class="book-promo-author">by ${escapeHTML(publication.author)}${formatLine(publication) ? ` · ${escapeHTML(formatLine(publication))}` : ""}</p>
-                    <p class="book-promo-summary">${escapeHTML(publication.summary)}</p>
-                    <div class="book-promo-buy">
-                        <p class="book-promo-price">${priceLine}</p>
-                        <div class="book-promo-actions">
-                            <a class="book-promo-button" href="${url}">${button}</a>${sample}
-                        </div>
-                    </div>
-                    <a class="book-promo-more" href="/library/">Browse the Library ${libraryIcon("arrow")}</a>
-                </div>
-            </div>
-        </section>`;
 }
 
 function libraryPromises(publications) {
@@ -2982,4 +2923,4 @@ if (require.main === module) {
     main();
 }
 
-module.exports = { loadData, createModel, storyVideo, renderArticle, renderCategory, renderHomepage, renderSitemap, renderLibraryIndex, renderPublication, renderReader, homepageBookPromo, libraryDropup, escapeHTML, safeHTTPS, YOUTUBE_ID };
+module.exports = { loadData, createModel, storyVideo, renderArticle, renderCategory, renderHomepage, renderSitemap, renderLibraryIndex, renderPublication, renderReader, libraryDropup, escapeHTML, safeHTTPS, YOUTUBE_ID };
