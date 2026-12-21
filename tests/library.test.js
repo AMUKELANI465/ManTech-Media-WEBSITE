@@ -225,7 +225,7 @@ test("a publication goes from draft to published, featured and back", () => {
     assert.ok(home.indexOf('class="book-promo"') > home.indexOf('id="featuredStory"'), "the promotion follows the lead story");
     assert.ok(home.indexOf('class="book-promo"') < home.indexOf("watchHeading"), "and comes before the next section");
     assert.match(home, /<section class="book-promo"[\s\S]*?New guide<span class="book-promo-wide"> from the Mantech Media Library[\s\S]*?<h2 id="bookPromoHeading"><a href="\/library\/from-idea-to-inbox\/">From Idea to Inbox<\/a><\/h2>[\s\S]*?A test subtitle[\s\S]*?<strong>Free<\/strong> digital edition[\s\S]*?<a class="book-promo-button" href="\/library\/from-idea-to-inbox\/">Get it free<\/a>[\s\S]*?href="\/library\/from-idea-to-inbox\/read\/">Read the free sample[\s\S]*?href="\/library\/">Browse the Library/);
-    assert.doesNotMatch(home, /library-strip|library-feature|Knowledge should be accessible/);
+    assert.doesNotMatch(home, /class="library-strip"|class="library-feature"|Knowledge should be accessible/);
     // "Shop" takes Studio's place in the menus; Studio stays in the footer.
     assert.match(home, /<a href="\/library\/" class="nav-shop-link nav-library-link">Shop<\/a>/);
     assert.doesNotMatch(home, /nav-studio-link/);
@@ -233,13 +233,18 @@ test("a publication goes from draft to published, featured and back", () => {
     assert.match(home, /<div class="footer-links">[\s\S]*?href="\/pages\/studio\.html">Studio</);
     // The mobile menu's Shop item, right under Home, goes to the newest book.
     assert.match(home, /<a href="\/">Home<\/a>\s*<a href="\/library\/from-idea-to-inbox\/" class="mobile-shop-link">[\s\S]*?Shop<\/span><span class="mobile-shop-note">New book: From Idea to Inbox · Free<\/span>/);
-    // No pop-up book advert anywhere: not on the homepage, articles, sections or hand-written pages.
-    const article = "articles/" + fs.readdirSync(path.join(dir, "articles")).find((name) => exists(dir, `articles/${name}/index.html`)) + "/index.html";
+    // The drop-up advert: on news pages (homepage, articles, sections and hand-written pages), once each,
+    // hidden until main.js runs. The Library's own pages don't carry it.
+    // A real story page, not one of the forwarding pages that only redirect an old address.
+    const article = "articles/" + fs.readdirSync(path.join(dir, "articles")).find((name) => exists(dir, `articles/${name}/index.html`) && !/http-equiv="refresh"/.test(read(dir, `articles/${name}/index.html`))) + "/index.html";
     const section = "category/" + fs.readdirSync(path.join(dir, "category")).find((name) => exists(dir, `category/${name}/index.html`)) + "/index.html";
-    for (const page of ["index.html", "pages/about.html", article, section, "library/index.html"]) {
-        assert.doesNotMatch(read(dir, page), /bookDropup|book-dropup/, page);
-        if (page !== "index.html") { assert.doesNotMatch(read(dir, page), /class="book-promo"/, page); }
+    for (const page of ["index.html", "pages/about.html", article, section]) {
+        const html = read(dir, page);
+        assert.equal(html.split('id="bookDropup"').length, 2, page);
+        assert.match(html, /<aside class="book-dropup" id="bookDropup" data-dropup="from-idea-to-inbox"[^>]*hidden>[\s\S]*?href="\/library\/from-idea-to-inbox\/">Download free</, page);
+        if (page !== "index.html") { assert.doesNotMatch(html, /class="book-promo"/, page); }
     }
+    assert.doesNotMatch(read(dir, "library/index.html"), /bookDropup/);
     // Storefront: a card with a direct free download, and the shop controls.
     const store = read(dir, "library/index.html");
     assert.match(store, /class="product-card" data-library-item/);

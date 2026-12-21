@@ -881,6 +881,8 @@ ${related.length ? `
 
     ${footer(model)}
 
+    ${libraryDropup(model)}
+
     <script src="/data/categories.js"></script>
     <script src="/data/articles.js"></script>
     <script src="/js/api-config.js"></script>
@@ -1047,6 +1049,8 @@ ${isLanding ? renderSectionLanding(model, category, stories) : standardCategoryB
     </main>
 
     ${footer(model)}
+
+    ${libraryDropup(model)}
 
     <script src="/data/categories.js"></script>
     <script src="/data/articles.js"></script>
@@ -1792,12 +1796,55 @@ function libraryScripts() {
     <script src="/js/library.js"></script>`;
 }
 
-// The newest publication: the one the mobile menu's Shop item points to. Null while the Library is empty.
+// The newest publication: the one the mobile menu's Shop item and the
+// drop-up advert point to. Null while the Library is empty.
 function newestPublication(model) {
     if (!model.library || !model.library.visible || !model.library.publications.length) {
         return null;
     }
     return model.library.publications.slice().sort(library.byNewestPublication)[0];
+}
+
+// A drop-up advert for the newest book along the bottom of every news page.
+// It rises a moment after the page opens; the handle drops it down to a slim
+// tab so reading carries on (js/main.js remembers that choice). Without
+// JavaScript it stays hidden. Kept between markers so builds replace it.
+function libraryDropup(model) {
+    const newest = newestPublication(model);
+    if (!newest) {
+        return "<!-- build:dropup --><!-- /build:dropup -->";
+    }
+    const url = library.publicationPath(newest.slug);
+    const kind = newest.category === "guides" ? "guide" : "book";
+    const free = library.isFree(newest);
+    const soon = newest.onSaleSoon === true;
+    const offer = library.launchOffer(newest);
+    const status = free ? `New free ${kind}` : (soon ? `New ${kind} · On sale soon` : `New ${kind} · Out now`);
+    const readable = library.readableFile(newest);
+    const pitch = offer ? `${launchNote(offer)}.` : escapeHTML(newest.subtitle || newest.summary || "");
+    return `<!-- build:dropup -->
+    <aside class="book-dropup" id="bookDropup" data-dropup="${escapeHTML(newest.slug)}" aria-label="New from the Mantech Media Library" hidden>
+        <button class="book-dropup-handle" id="bookDropupHandle" type="button" aria-expanded="true" aria-controls="bookDropupPanel">
+            <span class="book-dropup-handle-label">${status}</span>
+            <span class="book-dropup-chevron" aria-hidden="true"></span>
+            <span class="visually-hidden" data-dropup-action>Hide this advert</span>
+        </button>
+        <div class="book-dropup-panel" id="bookDropupPanel">
+            <a class="book-dropup-cover" href="${url}" tabindex="-1" aria-hidden="true">
+                ${bookCover(model, newest, { decorative: true, className: "book-mini book-dropup-book" })}
+            </a>
+            <div class="book-dropup-body">
+                <span class="book-dropup-tags"><span class="library-strip-tag">${soon ? "Coming soon" : `New ${kind}`}</span>${offer && offer.percentOff > 0 ? `<span class="library-strip-tag is-offer">Launch special · ${offer.percentOff}% off</span>` : ""}</span>
+                <p class="book-dropup-title"><a href="${url}">${escapeHTML(newest.title)}</a></p>
+                <p class="book-dropup-text">${free ? "Free to download." : `${library.formatPrice(newest)}${pitch ? `: ${pitch}` : ""}`}</p>
+                <div class="book-dropup-actions">
+                    <a class="book-dropup-button" href="${url}">${soon ? "See the book" : (free ? "Download free" : `Get it · ${library.formatPrice(newest)}`)}</a>${readable ? `
+                    <a class="book-dropup-link" href="${library.readerPath(newest.slug)}">Read the free sample</a>` : ""}
+                </div>
+            </div>
+        </div>
+    </aside>
+    <!-- /build:dropup -->`;
 }
 
 // The homepage's single book promotion, directly after the lead story: the
@@ -2682,6 +2729,10 @@ function renderForwardingPage(model, oldId, target) {
 // Refresh shared fragments inside hand-written pages
 // ----------------------------------------------------------
 
+// The first of the shared scripts at the foot of a page (any path style):
+// the drop-up advert goes just before it.
+const SITE_SCRIPT = /\n([ \t]*)<script src="(?:\.\.\/|\/)?(?:data\/categories|data\/articles|js\/main)\.js"><\/script>/;
+
 function refreshHandwrittenPage(model, relativePath) {
     const fullPath = path.join(ROOT, relativePath);
     let html = fs.readFileSync(fullPath, "utf8");
@@ -2712,9 +2763,15 @@ function refreshHandwrittenPage(model, relativePath) {
         return footerLinks(model);
     }, "footer links");
 
-    // The drop-up book advert was retired in December 2026: remove any left
-    // in a hand-written page.
-    html = html.replace(/\n[ \t]*<!-- build:dropup -->[\s\S]*?<!-- \/build:dropup -->[ \t]*(?=\n)/, "");
+    if (/<!-- build:dropup -->[\s\S]*?<!-- \/build:dropup -->/.test(html)) {
+        html = html.replace(/<!-- build:dropup -->[\s\S]*?<!-- \/build:dropup -->/, function () {
+            return libraryDropup(model);
+        });
+    } else if (SITE_SCRIPT.test(html)) {
+        html = html.replace(SITE_SCRIPT, function (match, indent) {
+            return `\n${indent}${libraryDropup(model).trimStart()}\n${match}`;
+        });
+    }
 
     if (relativePath === "index.html") {
         replace(/<!-- build:home -->[\s\S]*?<!-- \/build:home -->/, function () {
@@ -2925,4 +2982,4 @@ if (require.main === module) {
     main();
 }
 
-module.exports = { loadData, createModel, storyVideo, renderArticle, renderCategory, renderHomepage, renderSitemap, renderLibraryIndex, renderPublication, renderReader, homepageBookPromo, escapeHTML, safeHTTPS, YOUTUBE_ID };
+module.exports = { loadData, createModel, storyVideo, renderArticle, renderCategory, renderHomepage, renderSitemap, renderLibraryIndex, renderPublication, renderReader, homepageBookPromo, libraryDropup, escapeHTML, safeHTTPS, YOUTUBE_ID };
