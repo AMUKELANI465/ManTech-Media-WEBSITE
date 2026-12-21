@@ -5492,6 +5492,334 @@ a:focus-visible > .book {
     margin-top: 10px;
 }
 
+/* ---------- Homepage book promotion (one, after the lead story) ----------
+   Cream and green from the Grow Your Letter cover. Phones first: cover beside
+   the title, price and a full-width button underneath. */
+
+.book-promo {
+    --promo-cream: #efecd6;
+    --promo-green: #2e8b78;
+    --promo-green-dark: #236e5f;
+    --promo-ink: #1f2a28;
+    --promo-muted: #4f5a57;
+    width: calc(100% - 36px);
+    margin: -28px auto 44px;
+    border-radius: 12px;
+    background: var(--promo-cream);
+    color: var(--promo-ink);
+}
+
+.book-promo-inner {
+    display: grid;
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 4px 16px;
+    padding: 18px 16px;
+}
+
+.book-promo-body {
+    display: contents;
+}
+
+.book-promo-cover {
+    display: block;
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    align-self: start;
+}
+
+.book-promo .book-promo-book {
+    aspect-ratio: 2 / 3;
+    box-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.12),
+        0 10px 22px -10px rgba(31, 42, 40, 0.45);
+}
+
+.book-promo-kicker,
+.book-promo h2,
+.book-promo-subtitle,
+.book-promo-author {
+    grid-column: 2;
+    min-width: 0;
+}
+
+.book-promo-kicker {
+    margin: 0 0 2px;
+    color: var(--promo-green-dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.book-promo-wide,
+.book-promo-summary,
+.book-promo-more {
+    display: none;
+}
+
+.book-promo h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.book-promo h2 a {
+    color: inherit;
+}
+
+.book-promo h2 a:hover {
+    color: var(--promo-green-dark);
+}
+
+.book-promo-subtitle {
+    margin: 4px 0 0;
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.book-promo-author {
+    margin: 4px 0 0;
+    color: var(--promo-muted);
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.book-promo-buy {
+    grid-column: 1 / -1;
+    margin-top: 12px;
+}
+
+.book-promo-price {
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+.book-promo-price strong {
+    color: var(--promo-green-dark);
+    font-family: var(--serif);
+    font-size: 21px;
+}
+
+.book-promo-price span {
+    display: block;
+    margin-top: 2px;
+    color: var(--promo-muted);
+    font-size: 12px;
+}
+
+.book-promo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 18px;
+}
+
+.book-promo-button {
+    display: inline-flex;
+    flex: 1 1 100%;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 24px;
+    border-radius: 6px;
+    background: var(--promo-green);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.2s ease;
+}
+
+.book-promo-button:hover {
+    background: var(--promo-green-dark);
+}
+
+/* Text links keep a 44px touch target. */
+.book-promo-link {
+    display: inline-flex;
+}
+
+.book-promo-link,
+.book-promo-more {
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    color: var(--promo-ink);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.book-promo-link {
+    margin-bottom: -10px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.book-promo-link:hover,
+.book-promo-more:hover {
+    color: var(--promo-green-dark);
+}
+
+.book-promo a:focus-visible {
+    outline: 2px solid var(--promo-ink);
+    outline-offset: 3px;
+}
+
+/* The narrowest phones: a smaller cover gives the words more room. */
+@media (max-width: 359px) {
+    .book-promo-inner {
+        grid-template-columns: 64px minmax(0, 1fr);
+        gap: 3px 12px;
+        padding: 16px 14px;
+    }
+
+    .book-promo h2 {
+        font-size: 19px;
+    }
+
+    .book-promo-subtitle {
+        font-size: 12.5px;
+    }
+}
+
+@media (min-width: 701px) {
+    .book-promo {
+        width: min(var(--page-width), calc(100% - 84px));
+        margin: -54px auto 72px;
+    }
+
+    .book-promo-inner {
+        grid-template-columns: 170px minmax(0, 1fr);
+        gap: 36px;
+        align-items: center;
+        padding: 36px 40px;
+    }
+
+    .book-promo-body {
+        display: block;
+        min-width: 0;
+    }
+
+    .book-promo-cover {
+        grid-row: auto;
+    }
+
+    .book-promo-wide {
+        display: inline;
+    }
+
+    .book-promo-kicker {
+        margin-bottom: 6px;
+    }
+
+    .book-promo h2 {
+        font-size: 34px;
+    }
+
+    .book-promo-subtitle {
+        margin-top: 6px;
+        font-size: 16px;
+    }
+
+    .book-promo-author {
+        margin-top: 6px;
+        font-size: 13px;
+    }
+
+    .book-promo-summary {
+        display: block;
+        max-width: 62ch;
+        margin: 12px 0 0;
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .book-promo-buy {
+        margin-top: 20px;
+    }
+
+    .book-promo-price {
+        margin-bottom: 12px;
+        font-size: 15px;
+    }
+
+    .book-promo-price strong {
+        font-size: 24px;
+    }
+
+    .book-promo-price span {
+        font-size: 13px;
+    }
+
+    .book-promo-button {
+        flex: 0 0 auto;
+        min-height: 46px;
+    }
+
+    .book-promo-link {
+        margin-bottom: 0;
+    }
+
+    .book-promo-more {
+        display: inline-flex;
+        margin-top: 4px;
+    }
+}
+
+@media (min-width: 1001px) {
+    .book-promo-inner {
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 48px;
+        padding: 40px 56px;
+    }
+
+    .book-promo-body {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: end;
+        column-gap: 48px;
+    }
+
+    .book-promo-kicker,
+    .book-promo h2,
+    .book-promo-subtitle,
+    .book-promo-author,
+    .book-promo-summary,
+    .book-promo-more {
+        grid-column: 1;
+    }
+
+    .book-promo-buy {
+        grid-column: 2;
+        grid-row: 1 / span 6;
+        align-self: center;
+        margin: 0;
+        padding-left: 40px;
+        border-left: 1px solid rgba(31, 42, 40, 0.15);
+    }
+
+    .book-promo-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .book-promo-link {
+        justify-content: center;
+    }
+
+    .book-promo-more {
+        justify-self: start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .book-promo-button {
+        transition: none;
+    }
+}
+
 /* ---------- Storefront ---------- */
 
 .shop-page main {
