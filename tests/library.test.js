@@ -152,7 +152,7 @@ test("the empty Library builds an unlinked, noindex holding page and leaves the 
     const index = read(dir, "library/index.html");
     assert.match(index, /noindex, follow/);
     assert.match(index, /Our first publication is on its way/);
-    assert.doesNotMatch(read(dir, "index.html"), /library-feature|library-strip|Discover our books|href="\/library\/"/);
+    assert.doesNotMatch(read(dir, "index.html"), /book-promo|library-feature|library-strip|Discover our books|href="\/library\/"/);
     assert.doesNotMatch(read(dir, "sitemap.xml"), /\/library\//);
     assert.doesNotMatch(read(dir, "pages/about.html"), /href="\/library\/"/);
     assert.doesNotMatch(read(dir, "pages/about.html"), /bookDropup|mobile-shop-link/);
@@ -219,27 +219,27 @@ test("a publication goes from draft to published, featured and back", () => {
     assert.match(reader, /canonical" href="https:\/\/www\.mant3chmedia\.co\.za\/library\/from-idea-to-inbox\/"/);
 
     const home = read(dir, "index.html");
-    assert.match(home, /Knowledge should be accessible\./);
-    assert.match(home, /New in the Library/);
-    assert.match(home, /href="\/library\/from-idea-to-inbox\/" class="library-button">View publication/);
+    // One book promotion, directly after the lead story. Its buttons go to the
+    // publication page; nothing on the homepage starts a purchase.
+    assert.equal(home.split('class="book-promo"').length, 2, "exactly one book promotion");
+    assert.ok(home.indexOf('class="book-promo"') > home.indexOf('id="featuredStory"'), "the promotion follows the lead story");
+    assert.ok(home.indexOf('class="book-promo"') < home.indexOf("watchHeading"), "and comes before the next section");
+    assert.match(home, /<section class="book-promo"[\s\S]*?New guide<span class="book-promo-wide"> from the Mantech Media Library[\s\S]*?<h2 id="bookPromoHeading"><a href="\/library\/from-idea-to-inbox\/">From Idea to Inbox<\/a><\/h2>[\s\S]*?A test subtitle[\s\S]*?<strong>Free<\/strong> digital edition[\s\S]*?<a class="book-promo-button" href="\/library\/from-idea-to-inbox\/">Get it free<\/a>[\s\S]*?href="\/library\/from-idea-to-inbox\/read\/">Read the free sample[\s\S]*?href="\/library\/">Browse the Library/);
+    assert.doesNotMatch(home, /library-strip|library-feature|Knowledge should be accessible/);
     // "Shop" takes Studio's place in the menus; Studio stays in the footer.
     assert.match(home, /<a href="\/library\/" class="nav-shop-link nav-library-link">Shop<\/a>/);
     assert.doesNotMatch(home, /nav-studio-link/);
     assert.match(home, /<div class="mobile-navigation-footer">[\s\S]*?<a href="\/library\/">Shop<\/a>/);
     assert.match(home, /<div class="footer-links">[\s\S]*?href="\/pages\/studio\.html">Studio</);
-    // The strip advertising the newest publication opens the homepage, above the top stories.
-    assert.match(home, /<aside class="library-strip"[\s\S]*?New guide · Free[\s\S]*?href="\/library\/from-idea-to-inbox\/">Download free[\s\S]*?href="\/library\/">Discover our books/);
-    assert.ok(home.indexOf("library-strip") < home.indexOf("featuredSection"), "the strip comes before the top stories");
     // The mobile menu's Shop item, right under Home, goes to the newest book.
     assert.match(home, /<a href="\/">Home<\/a>\s*<a href="\/library\/from-idea-to-inbox\/" class="mobile-shop-link">[\s\S]*?Shop<\/span><span class="mobile-shop-note">New book: From Idea to Inbox · Free<\/span>/);
-    // The drop-up advert: on news pages (built and hand-written), once each, hidden until main.js runs.
-    for (const page of ["index.html", "pages/about.html"]) {
-        const html = read(dir, page);
-        assert.equal(html.split('id="bookDropup"').length, 2, page);
-        assert.match(html, /<aside class="book-dropup" id="bookDropup" data-dropup="from-idea-to-inbox"[^>]*hidden>[\s\S]*?href="\/library\/from-idea-to-inbox\/">Download free</);
+    // No pop-up book advert anywhere: not on the homepage, articles, sections or hand-written pages.
+    const article = "articles/" + fs.readdirSync(path.join(dir, "articles")).find((name) => exists(dir, `articles/${name}/index.html`)) + "/index.html";
+    const section = "category/" + fs.readdirSync(path.join(dir, "category")).find((name) => exists(dir, `category/${name}/index.html`)) + "/index.html";
+    for (const page of ["index.html", "pages/about.html", article, section, "library/index.html"]) {
+        assert.doesNotMatch(read(dir, page), /bookDropup|book-dropup/, page);
+        if (page !== "index.html") { assert.doesNotMatch(read(dir, page), /class="book-promo"/, page); }
     }
-    assert.doesNotMatch(read(dir, "library/index.html"), /bookDropup/);
-    assert.match(home, /href="\/library\/" class="library-button is-gold">Discover our books/);
     // Storefront: a card with a direct free download, and the shop controls.
     const store = read(dir, "library/index.html");
     assert.match(store, /class="product-card" data-library-item/);
@@ -252,11 +252,11 @@ test("a publication goes from draft to published, featured and back", () => {
     // Feature, then hide, then restore.
     cli(dir, "feature", "from-idea-to-inbox");
     build(dir);
-    assert.match(read(dir, "index.html"), /Featured publication/);
+    assert.equal(read(dir, "index.html").split('class="book-promo"').length, 2);
     cli(dir, "feature", "--none");
     cli(dir, "feature", "--fallback", "hide");
     build(dir);
-    assert.doesNotMatch(read(dir, "index.html"), /library-feature/);
+    assert.doesNotMatch(read(dir, "index.html"), /book-promo/);
     assert.match(read(dir, "index.html"), /nav-library-link/, "the Library stays in the navigation");
     cli(dir, "feature", "--fallback", "newest");
     assert.match(cliFails(dir, "feature", "not-published").stderr, /not published/);
@@ -271,7 +271,7 @@ test("a publication goes from draft to published, featured and back", () => {
     assert.equal(redraft.approval, undefined, "a republish needs a fresh approval");
     build(dir);
     assert.ok(!exists(dir, "library/from-idea-to-inbox"));
-    assert.doesNotMatch(read(dir, "index.html"), /library-feature|nav-library-link/);
+    assert.doesNotMatch(read(dir, "index.html"), /book-promo|nav-library-link/);
     assert.match(read(dir, "index.html"), /class="nav-shop-link nav-studio-link">Studio</, "Studio returns while the Library is empty");
 });
 
