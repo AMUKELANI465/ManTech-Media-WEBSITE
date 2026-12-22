@@ -1,0 +1,154 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "anglo-american-los-bronces-suspended-chile",
+    "title": "Anglo American Suspends Chile's Los Bronces Copper Mine After River Spills",
+    "description": "Chile's regulator ordered a 10-day halt at Anglo American's Los Bronces mine after discharges into a river that feeds Santiago. Shares fell up to 3.3%.",
+    "category": "business",
+    "topics": [
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Anglo American has suspended operations at its Los Bronces copper mine in Chile for 10 days, after the country's environmental regulator ordered a halt following repeated discharges from the mine into a nearby river."
+      },
+      {
+        "type": "paragraph",
+        "text": "The London- and Johannesburg-listed miner confirmed the immediate suspension on 19 December, saying it followed \"a further discharge from the operation's cathode plant into the nearby river\"."
+      },
+      {
+        "type": "heading",
+        "text": "What happened"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anglo American says record snowfall in the region, and the water released as it melts, have created difficult conditions at Los Bronces. That water caused a number of discharges from the cathode plant in recent weeks."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chile's environmental regulator, the Superintendencia del Medio Ambiente (SMA), announced charges against the company over the discharges on 17 December. On 18 December, Anglo said it would file a formal response within the required 22 business days and that the mine was still operating within the limits of the high water levels."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bloomberg reported that the regulator ordered the shutdown on Saturday, 19 December, after a string of discharges into sources of drinking water for Santiago. It said the latest spill sent acidic, metal-laden leach solution into a tributary of the Mapocho River, according to the SMA."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "nXLv6VlaVLc",
+        "title": "Chile suspends Anglo American copper mine after toxic river spill",
+        "publisher": "Al Jazeera English",
+        "url": "https://www.youtube.com/watch?v=nXLv6VlaVLc",
+        "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
+        "relevance": "Al Jazeera English report on the same 10-day suspension order this story covers.",
+        "attribution": "Video: \"Chile suspends Anglo American copper mine after toxic river spill\" by Al Jazeera English, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Health emergency and market reaction"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chile's Health Ministry has declared an emergency, Bloomberg reported, while the Environment Ministry says tap water is still safe to drink and supplies are unaffected."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anglo American shares fell as much as 3.3% in London on Monday, trading at £33.06 by mid-morning, according to Bloomberg. The SMA has filed three charges that could lead to fines or the revocation of the company's permits."
+      },
+      {
+        "type": "quote",
+        "text": "Our priority is to stop the discharges as quickly and safely as we can, following which we will do whatever is possible to ensure that this situation does not happen again. We will also conduct a full investigation to ensure we fully understand the root causes.",
+        "attribution": "Duncan Wanblad, chief executive of Anglo American, as quoted by Bloomberg",
+        "url": "https://www.moneyweb.co.za/mineweb/anglo-slumps-after-chile-copper-mine-ordered-to-shut-over-spill/"
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chile is one of Anglo American's most important countries. The company also part-owns the Collahuasi copper mine there, and is buying Teck Resources, whose flagship mine is also in Chile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Los Bronces is 50.1% owned by Anglo American Sur. Inversiones Mineras Becrux, a joint venture of Codelco and Mitsui, holds 29.5%, and Mitsubishi holds 20.4%. Anglo says it will assess any effect on copper production and costs in due course."
+      },
+      {
+        "type": "source",
+        "text": "Anglo American: Update re. Los Bronces (December 19, 2026)",
+        "url": "https://www.angloamerican.com/media/press-releases/2026/19-12-2026"
+      },
+      {
+        "type": "source",
+        "text": "Anglo American: Update re. Los Bronces weather conditions (December 18, 2026)",
+        "url": "https://www.angloamerican.com/media/press-releases/2026/18-12-2026"
+      },
+      {
+        "type": "source",
+        "text": "Moneyweb (Bloomberg): Anglo slumps after Chile copper mine ordered to shut over spill (December 2026)",
+        "url": "https://www.moneyweb.co.za/mineweb/anglo-slumps-after-chile-copper-mine-ordered-to-shut-over-spill/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/anglo-american-los-bronces-suspended-chile.jpg",
+      "alt": "The Mapocho River flowing between green banks and trees in Vitacura, Santiago, with buildings behind",
+      "creditText": "The Mapocho River in Vitacura, Santiago, 2025, Carlos Figueroa Rojas via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Mapocho,_Vitacura,_Santiago_20250804.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "The suspension, the snowfall explanation, the SMA charges and the 22-day response come from Anglo American's own statements. The share price, the health emergency, the Wanblad quote, the ownership split and the Mapocho detail come from Bloomberg. The photo shows the Mapocho River in Santiago in 2025, not the spill or the mine.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Chile suspends Anglo American copper mine after toxic river spill",
+        "publisher": "Al Jazeera English",
+        "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
+        "videoId": "nXLv6VlaVLc",
+        "url": "https://www.youtube.com/watch?v=nXLv6VlaVLc",
+        "relevance": "Al Jazeera English report on the same 10-day suspension order this story covers.",
+        "attribution": "Video: \"Chile suspends Anglo American copper mine after toxic river spill\" by Al Jazeera English, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+        "uploaded": "2026-12-20",
+        "length": "1:48"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches on 22 December 2026 for the story subject, limited to official channels and established broadcasters."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Anglo American: Update re. Los Bronces (December 19, 2026)",
+      "url": "https://www.angloamerican.com/media/press-releases/2026/19-12-2026"
+    },
+    {
+      "title": "Anglo American: Update re. Los Bronces weather conditions (December 18, 2026)",
+      "url": "https://www.angloamerican.com/media/press-releases/2026/18-12-2026"
+    },
+    {
+      "title": "Moneyweb (Bloomberg): Anglo slumps after Chile copper mine ordered to shut over spill (December 2026)",
+      "url": "https://www.moneyweb.co.za/mineweb/anglo-slumps-after-chile-copper-mine-ordered-to-shut-over-spill/"
+    }
+  ]
+}

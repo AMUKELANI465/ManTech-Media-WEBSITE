@@ -1,0 +1,142 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "china-humanoid-robot-standards-2028",
+    "title": "China Sets Target of 100 Humanoid Robot Standards by 2028",
+    "description": "Nine Chinese government bodies issued a national plan for humanoid robot standards, covering safety, AI models and hardware, as production heads past 100,000.",
+    "category": "robotics",
+    "topics": [
+      "artificial-intelligence"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "China has published a national plan to create at least 100 key standards for humanoid robots by 2028, covering everything from motors and chips to AI models, safety and ethics."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Ministry of Industry and Information Technology (MIIT) published the final 2026 guide for building a national humanoid robot standards system on 18 December. Eight other government bodies issued it jointly, including the Cyberspace Administration of China, the National Development and Reform Commission and the State Administration for Market Regulation, TechNode Global reported."
+      },
+      {
+        "type": "heading",
+        "text": "What the plan covers"
+      },
+      {
+        "type": "paragraph",
+        "text": "The 14-page guide organises the work into six areas:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "common foundations, such as terminology, capability grades, digital identity, testing and reliability;",
+          "brain-inspired systems and intelligent computing, including foundation models, world models and coordination between several robots;",
+          "limbs and components, such as sensors, actuators, chips, batteries and connectors;",
+          "complete robots and systems, including operating systems and simulation platforms;",
+          "applications in factories, elderly care, transport, healthcare, emergency response and aerospace; and",
+          "safety and ethics, from physical safety and data protection to model security and social impact."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The plan also calls for more than 200 companies and public institutions to promote and use the standards, and for test and validation facilities. It is a framework for writing future standards, not a single certification or rule that robots must meet. Each standard will still have to be drafted and approved separately."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "4HwPgkgzmEM",
+        "title": "China Issues Guidelines for Developing National Standards System for Humanoid Robot Industry",
+        "publisher": "CCTV Video News Agency",
+        "url": "https://www.youtube.com/watch?v=4HwPgkgzmEM",
+        "channelUrl": "https://www.youtube.com/@CCTVVideoNewsAgency",
+        "relevance": "Chinese state broadcaster CCTV's report on the same standards guidelines this story explains.",
+        "attribution": "Video: \"China Issues Guidelines for Developing National Standards System for Humanoid Robot Industry\" by CCTV Video News Agency, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why China is doing this"
+      },
+      {
+        "type": "paragraph",
+        "text": "China's humanoid robot industry is growing quickly. The State Council said more than 400 humanoid robot models were developed in the country in the first half of 2026 and that output passed 40,000 units. It expects full-year production to exceed 100,000 units, with humanoid robots and other AI-driven machines being tested in more than 300 settings."
+      },
+      {
+        "type": "paragraph",
+        "text": "Common standards make it easier for parts from different suppliers to work together, for buyers to compare robots, and for regulators to judge whether a machine is safe to work near people. The guide also calls for China's work to be aligned with international standards."
+      },
+      {
+        "type": "heading",
+        "text": "Analysis: why it matters beyond China"
+      },
+      {
+        "type": "paragraph",
+        "text": "Chinese companies such as Unitree sell humanoid and four-legged robots around the world. Whoever writes the first detailed standards for these machines can shape how they are built, tested and sold elsewhere, including in African markets that import Chinese technology."
+      },
+      {
+        "type": "source",
+        "text": "TechNode Global: China targets 100 humanoid robot standards by 2028 (December 21, 2026)",
+        "url": "https://technode.global/2026/12/21/china-humanoid-robot-standards-2028/"
+      },
+      {
+        "type": "source",
+        "text": "Science and Technology Daily (Chinese): report on the national humanoid robot standards guide (December 18, 2026)",
+        "url": "https://www.stdaily.com/web/gdxw/2026-12/18/content_632303.html"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/china-humanoid-robot-standards-2028.jpg",
+      "alt": "A Unitree G1 humanoid robot standing on display at a technology expo in 2024",
+      "creditText": "Unitree G1 humanoid robot, 2024, Sayanesy via Wikimedia Commons, CC0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+      "rights": "public-domain"
+    },
+    "researchNotes": "The video is from CCTV, China's state broadcaster, and presents the government's view. It is an official channel. The production figures are the State Council's, as reported by TechNode Global, and are not independently verified. The final section is ManTech Media analysis and is labelled as such. The Chinese-language source was located but not read in full.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "China Issues Guidelines for Developing National Standards System for Humanoid Robot Industry",
+        "publisher": "CCTV Video News Agency",
+        "channelUrl": "https://www.youtube.com/@CCTVVideoNewsAgency",
+        "videoId": "4HwPgkgzmEM",
+        "url": "https://www.youtube.com/watch?v=4HwPgkgzmEM",
+        "relevance": "Chinese state broadcaster CCTV's report on the same standards guidelines this story explains.",
+        "attribution": "Video: \"China Issues Guidelines for Developing National Standards System for Humanoid Robot Industry\" by CCTV Video News Agency, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCmv5DbNpxH8X2eQxJBqEjKQ",
+        "uploaded": "2026-12-20",
+        "length": "1:58"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches on 22 December 2026 for the story subject, limited to official channels and established broadcasters."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "TechNode Global: China targets 100 humanoid robot standards by 2028 (December 21, 2026)",
+      "url": "https://technode.global/2026/12/21/china-humanoid-robot-standards-2028/"
+    },
+    {
+      "title": "Science and Technology Daily (Chinese): report on the national humanoid robot standards guide (December 18, 2026)",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/18/content_632303.html"
+    }
+  ]
+}

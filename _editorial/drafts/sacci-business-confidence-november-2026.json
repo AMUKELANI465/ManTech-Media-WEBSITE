@@ -1,0 +1,129 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "sacci-business-confidence-november-2026",
+    "title": "South African Business Confidence Recovers on Tourism and Exports",
+    "description": "SACCI's business confidence index rose to 137.2 in October and 136.5 in November, helped by tourist arrivals and exports, though it warns of risks.",
+    "category": "business",
+    "topics": [
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "South African business confidence recovered in October and November, helped by more foreign tourists and higher merchandise export volumes, according to the South African Chamber of Commerce and Industry (SACCI)."
+      },
+      {
+        "type": "paragraph",
+        "text": "SACCI's Business Confidence Index rose to 137.2 in October and eased slightly to 136.5 in November, compared with 134.3 in September, Bloomberg reported. The index averaged 130.6 in the 11 months to November, up from 120.6 in the same period of 2025."
+      },
+      {
+        "type": "heading",
+        "text": "What helped"
+      },
+      {
+        "type": "paragraph",
+        "text": "SACCI said more overseas tourists and, to a lesser extent, more new vehicle sales played a significant role in supporting business sentiment compared with November last year."
+      },
+      {
+        "type": "paragraph",
+        "text": "Department of Tourism figures show 10.2 million international arrivals in the first 11 months of 2026, including 984,000 in November. That puts the country on track to pass the 10.5 million recorded in 2025."
+      },
+      {
+        "type": "heading",
+        "text": "What is holding it back"
+      },
+      {
+        "type": "paragraph",
+        "text": "SACCI described the outlook as mixed. Its main concerns are tight financial conditions and weak economic performance, against a background of high and unstable oil prices."
+      },
+      {
+        "type": "paragraph",
+        "text": "Compared with a year earlier, a weaker and volatile rand, higher inflation, depressed manufacturing output and lower precious metal prices also weighed on sentiment, the chamber said. Real economic activity remains suppressed, Bloomberg reported."
+      },
+      {
+        "type": "heading",
+        "text": "Reasons for hope"
+      },
+      {
+        "type": "paragraph",
+        "text": "SACCI pointed to S&P Global Ratings' credit rating upgrade as a sign of improved public-sector performance. It also said November's municipal elections give local governments a chance to improve service delivery."
+      },
+      {
+        "type": "quote",
+        "text": "Not only do households demand improved service delivery, but sound public services and finances are also critically important for the business community to conduct activities.",
+        "attribution": "South African Chamber of Commerce and Industry, as quoted by Bloomberg",
+        "url": "https://www.moneyweb.co.za/news/south-africa/sa-business-confidence-recovers-on-tourism-arrivals/"
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Business confidence is an early signal of whether companies are likely to hire and invest. A sustained recovery would matter for jobs, but SACCI warns that the gains are fragile."
+      },
+      {
+        "type": "source",
+        "text": "Moneyweb (Bloomberg): SA business confidence recovers on tourism arrivals (December 2026)",
+        "url": "https://www.moneyweb.co.za/news/south-africa/sa-business-confidence-recovers-on-tourism-arrivals/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/sacci-business-confidence-november-2026.jpg",
+      "alt": "The Leonardo tower under construction in Sandton, Johannesburg, rising above surrounding buildings in 2019",
+      "creditText": "The Leonardo under construction, Sandton, 2019, David-comaslethe via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Africa_reaches_for_new_heights.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "VIDEO REQUIRED: no suitable publisher video was found. Only one source. SACCI's own release was not found; all figures come from Bloomberg via Moneyweb. The photo of Sandton is a general business image from 2019.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "WATCH: What November's business confidence numbers tell us about the year ahead",
+        "publisher": "BusinessDayTV",
+        "channelUrl": "https://www.youtube.com/@BusinessDayTelevision",
+        "videoId": "blEg2FV6tmA",
+        "url": "https://www.youtube.com/watch?v=blEg2FV6tmA",
+        "relevance": "Business Day TV interview with Richard Downing, SACCI economist, about the November 2026 Business Confidence Index this story covers.",
+        "attribution": "Video: \"WATCH: What November's business confidence numbers tell us about the year ahead\" by BusinessDayTV, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UC0zNxSWbEEivYccTaV_ebdQ",
+        "uploaded": "2026-12-21",
+        "length": "6:28"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above. The same video is embedded on Business Day's own article page (businessday.co.za/bdtv/2026-12-22-watch-what-novembers-business-confidence-numbers-tell-us-about-the-year-ahead/), which names Richard Downing of SACCI as the guest. Relevance was judged from the title, date and Business Day's page; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: SACCI business confidence index; business confidence South Africa November 2026; SACCI BCI; South African Chamber of Commerce business confidence.",
+      "Checked for uploads by SABC News, eNCA, Newzroom Afrika, BusinessDayTV and CNBC Africa.",
+      "Second search, 22 December 2026: web searches for SACCI business confidence November 2026 video; found Business Day TV's segment on businessday.co.za and took the YouTube ID from its embed; confirmed in the BusinessDayTV channel's uploads list."
+    ],
+    "rejectedCandidates": [
+      "BusinessDayTV, SACCI interview (uYOWi6J5X2o): about four months old and about an earlier reading. Not used."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Moneyweb (Bloomberg): SA business confidence recovers on tourism arrivals (December 2026)",
+      "url": "https://www.moneyweb.co.za/news/south-africa/sa-business-confidence-recovers-on-tourism-arrivals/"
+    }
+  ]
+}

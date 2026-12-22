@@ -1,0 +1,158 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "ethekwini-storm-durban-homes-flooded",
+    "title": "Durban Storm Floods Homes in Six eThekwini Wards, Affecting 350 People",
+    "description": "A severe storm dropped up to 55mm of rain in two hours on parts of Durban, affecting about 150 households. Where it hit and what the weather service says.",
+    "category": "south-africa",
+    "topics": [
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A severe thunderstorm flooded homes, blocked roads with fallen trees and damaged electricity infrastructure across parts of Durban on Saturday evening, 19 December. The eThekwini Municipality says about 150 households, or roughly 350 people, were affected."
+      },
+      {
+        "type": "paragraph",
+        "text": "Some areas recorded up to 55mm of rain in two hours, with strong winds and lightning, according to the municipality. No injuries or deaths have been reported in eThekwini."
+      },
+      {
+        "type": "heading",
+        "text": "Where it hit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mayor Mxolisi Phakathi said six wards were among the worst affected: Wards 41, 50, 53, 60, 72 and 106."
+      },
+      {
+        "type": "quote",
+        "text": "At this stage, we have identified six wards that have been severely affected: Wards 41, 50, 53, 60, 72 and 106. The full extent of the impact across the Municipality is still being quantified.",
+        "attribution": "Mxolisi Phakathi, mayor of eThekwini, as quoted by Moneyweb",
+        "url": "https://www.moneyweb.co.za/news/south-africa/ethekwini-identifies-six-wards-worst-hit-by-severe-storms/"
+      },
+      {
+        "type": "paragraph",
+        "text": "Daily Maverick listed the affected areas as KwaMashu and Ntuzuma; Phoenix; Amaoti in Inanda; Verulam, Redcliffe and Hazelmere; and Welbedacht and Savanna Park."
+      },
+      {
+        "type": "paragraph",
+        "text": "Displaced residents are staying with neighbours, friends and relatives, and the municipality has authorised mass care centres to provide emergency accommodation if needed. Phakathi said the city is assessing the humanitarian needs of affected households and will publish its damage report when the assessment is complete."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "qDjmFBZoUMw",
+        "title": "Severe storm leaves trail of destruction in eThekwini – Mlondi Radebe reports",
+        "publisher": "SABC News",
+        "url": "https://www.youtube.com/watch?v=qDjmFBZoUMw",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "relevance": "SABC News report from the affected eThekwini areas the day after the storm this story covers.",
+        "attribution": "Video: \"Severe storm leaves trail of destruction in eThekwini – Mlondi Radebe reports\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Clean-up and more warnings"
+      },
+      {
+        "type": "paragraph",
+        "text": "Phakathi was due to lead mop-up operations on Monday, 21 December, in Wards 53, 59, 60 and 106, including Canelands, Waterloo and Amaoti, Moneyweb reported."
+      },
+      {
+        "type": "paragraph",
+        "text": "The South African Weather Service (Saws) had issued a Yellow Level 4 warning for severe thunderstorms before the storm. On Sunday afternoon it upgraded the alert for Monday to an Orange Level 5 warning over most of KwaZulu-Natal, excluding the south coast, adjacent interior and extreme south, Daily Maverick reported."
+      },
+      {
+        "type": "paragraph",
+        "text": "Saws senior forecaster Tokelo Chiloane said the risk of severe weather would not necessarily end when the warnings expired, and that further warnings could be issued during the week. He advised festive-season travellers to plan around forecasts and never to drive through flooded roads or bridges, \"even when the water appears shallow\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "Elsewhere in KwaZulu-Natal, SABC News reported that storms had killed two people: a ten-year-old boy who died when a wall collapsed in the King Cetshwayo District, and a woman who was electrocuted in the uMshwathi Local Municipality."
+      },
+      {
+        "type": "heading",
+        "text": "What to do"
+      },
+      {
+        "type": "paragraph",
+        "text": "Residents can follow Saws warnings on its website and app before travelling. The municipality says emergency services are prioritising life-threatening incidents."
+      },
+      {
+        "type": "source",
+        "text": "Moneyweb: eThekwini identifies six wards worst hit by severe storms (December 20, 2026)",
+        "url": "https://www.moneyweb.co.za/news/south-africa/ethekwini-identifies-six-wards-worst-hit-by-severe-storms/"
+      },
+      {
+        "type": "source",
+        "text": "Daily Maverick: Orange Level 5 warning issued for KZN after fierce storm hits eThekwini (December 20, 2026)",
+        "url": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/"
+      },
+      {
+        "type": "source",
+        "text": "SABC News (YouTube): Homes damaged after severe storm battered eThekwini (December 20, 2026)",
+        "url": "https://www.youtube.com/watch?v=YlrXlO6eK3o"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/ethekwini-storm-durban-homes-flooded.jpg",
+      "alt": "The swollen, muddy mouth of the Umgeni River in Durban after a storm in 2007, with waves beyond",
+      "creditText": "Umgeni River mouth after a storm in 2007, Chris Bloom via Wikimedia Commons, CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Umgeni_River_Mouth_(423344700).jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "The two deaths elsewhere in KZN come only from the description of an SABC News video (YlrXlO6eK3o), which was not watched. Remove that paragraph if you cannot confirm it. An SABC video found in searches mentions a woman's body found near the Umgeni River; no link to the storm was established, so it is left out. The photo shows the Umgeni River mouth after a storm in March 2007, not this storm. The credit says so. The video title contains an en dash because that is YouTube's exact title.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Severe storm leaves trail of destruction in eThekwini – Mlondi Radebe reports",
+        "publisher": "SABC News",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "videoId": "qDjmFBZoUMw",
+        "url": "https://www.youtube.com/watch?v=qDjmFBZoUMw",
+        "relevance": "SABC News report from the affected eThekwini areas the day after the storm this story covers.",
+        "attribution": "Video: \"Severe storm leaves trail of destruction in eThekwini – Mlondi Radebe reports\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+        "uploaded": "2026-12-20",
+        "length": "4:01"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches on 22 December 2026 for the story subject, limited to official channels and established broadcasters."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Moneyweb: eThekwini identifies six wards worst hit by severe storms (December 20, 2026)",
+      "url": "https://www.moneyweb.co.za/news/south-africa/ethekwini-identifies-six-wards-worst-hit-by-severe-storms/"
+    },
+    {
+      "title": "Daily Maverick: Orange Level 5 warning issued for KZN after fierce storm hits eThekwini (December 20, 2026)",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/"
+    },
+    {
+      "title": "SABC News (YouTube): Homes damaged after severe storm battered eThekwini (December 20, 2026)",
+      "url": "https://www.youtube.com/watch?v=YlrXlO6eK3o"
+    }
+  ]
+}

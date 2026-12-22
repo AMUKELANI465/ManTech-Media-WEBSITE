@@ -1,0 +1,126 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "airtel-money-terrapay-xend-cross-border",
+    "title": "Airtel Money Links Six African Markets to TerraPay for Cross-Border Transfers",
+    "description": "Airtel Money customers in Kenya, Uganda, Tanzania, Rwanda, Zambia and Malawi can send money across 30 corridors through TerraPay's Xend network.",
+    "category": "african-innovation",
+    "topics": [
+      "business"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Airtel Money has connected its mobile wallets in six African countries to TerraPay's Xend network, letting customers send and receive money across borders directly from their phones."
+      },
+      {
+        "type": "paragraph",
+        "text": "The two companies announced the partnership on 16 December. It covers Airtel Money customers in Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya, and opens 30 payment corridors between those markets through a single integration."
+      },
+      {
+        "type": "heading",
+        "text": "How it works"
+      },
+      {
+        "type": "paragraph",
+        "text": "Xend is TerraPay's wallet interoperability network, which lets mobile wallets run by different companies in different countries send money to one another. TerraPay is a cross-border payments company that has spent about a decade building licences and compliance systems in many markets."
+      },
+      {
+        "type": "paragraph",
+        "text": "Neither company has published the fees or transfer limits customers will pay, TechCentral reported."
+      },
+      {
+        "type": "quote",
+        "text": "Cross-border payments remain an important use case for many Airtel Money customers. Through our partnership with TerraPay, we are extending the utility of Airtel Money wallets by enabling customers to send and receive funds across selected markets through a simple and trusted digital experience.",
+        "attribution": "Ian Ferrao, CEO of Airtel Money",
+        "url": "https://www.prnewswire.com/news-releases/airtel-money-partners-with-terrapay-to-simplify-cross-border-payments-302968907.html"
+      },
+      {
+        "type": "paragraph",
+        "text": "TerraPay founder and CEO Ambar Sur called Airtel's set-up of \"six countries, thirty corridors, one integration\" a model for the industry."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sending money across African borders is still expensive. World Bank figures for early 2025, cited by TechCentral, put the global average cost of sending $200 through a bank at 14.55% of the amount, against about 5% through mobile operators or money transfer operators. Sending $200 from Rwanda to Kenya cost an average of 17.7%. The United Nations Sustainable Development Goals aim to bring remittance costs below 3% by 2030."
+      },
+      {
+        "type": "paragraph",
+        "text": "Airtel Money is one of Africa's largest mobile money services. Airtel Africa says the business processed $196 billion in transactions in its 2026 financial year, and it had about 53 million monthly active users when it listed, TechCentral reported. It operates in 13 African countries."
+      },
+      {
+        "type": "paragraph",
+        "text": "Days earlier, Absa also signed up to TerraPay's network to widen its own cross-border payments, TechCentral reported."
+      },
+      {
+        "type": "heading",
+        "text": "What is still unclear"
+      },
+      {
+        "type": "paragraph",
+        "text": "The announcement does not say when all 30 corridors will be live, what customers will pay, or whether Airtel's other seven markets will join. ManTech Media will update this story when the companies publish those details."
+      },
+      {
+        "type": "source",
+        "text": "PR Newswire (TerraPay): Airtel Money partners with TerraPay to simplify cross-border payments (December 16, 2026)",
+        "url": "https://www.prnewswire.com/news-releases/airtel-money-partners-with-terrapay-to-simplify-cross-border-payments-302968907.html"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Airtel Money plugs six African markets into TerraPay's Xend (December 2026)",
+        "url": "https://techcentral.co.za/airtel-money-terrapay-xend-cross-border-payments/289704/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/airtel-money-terrapay-xend-cross-border.jpg",
+      "alt": "A smiling mobile money agent behind a counter with MTN and Airtel signs in Uganda",
+      "creditText": "Mobile money agent in Uganda, 2017, Emolot via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Mobile_money_agent_with_MTN_and_Airtel.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "VIDEO REQUIRED: no suitable publisher video was found. The story cannot be approved until one is found or the editor records an exception. Market list, corridor count and quotes come from the companies' press release. Airtel Money's transaction value, user numbers and the World Bank cost figures come from TechCentral and were not checked against the original World Bank data. The photo was taken in Uganda in 2017 and shows a general mobile money agent, not this service.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "Video Required",
+    "serverStatus": "No video to check.",
+    "videos": [],
+    "searches": [
+      "YouTube, 22 December 2026: Airtel Money TerraPay; Airtel Money Xend; TerraPay Xend; Airtel Money cross-border payments; Airtel Africa TerraPay partnership.",
+      "Checked for uploads by Airtel Africa, TerraPay, CNBC Africa, Citizen TV Kenya, NTV Uganda and KTN News.",
+      "Second search, 22 December 2026: web searches for Airtel Money TerraPay video and youtube.com results; checked TerraPay's official channel (@terrapay), whose latest uploads are general product videos (Digital Wallets 101, Pula Advisors, Swift x TerraPay) with nothing about Airtel Money; checked recent BusinessDayTV, eNCA and SABC News uploads. Still nothing suitable."
+    ],
+    "rejectedCandidates": [
+      "Frontier Africa Reports, 'Airtel Money, TerraPay float Cross-Border Transfers in 6 African Countries' (8umhJpvDntE, 16 December 2026): about the same announcement, but from a small outlet rather than the original publisher or an established broadcaster, and its description gives no information about the content. Not used.",
+      "No upload from Airtel, TerraPay or an established broadcaster about this partnership was found."
+    ],
+    "concerns": [
+      "VIDEO REQUIRED: no suitable publisher video was found. The story cannot be approved until one is found or the editor records an exception."
+    ],
+    "editorMustCheck": "Cannot be approved until a suitable publisher video is found, or the editor records an exception."
+  },
+  "sources": [
+    {
+      "title": "PR Newswire (TerraPay): Airtel Money partners with TerraPay to simplify cross-border payments (December 16, 2026)",
+      "url": "https://www.prnewswire.com/news-releases/airtel-money-partners-with-terrapay-to-simplify-cross-border-payments-302968907.html"
+    },
+    {
+      "title": "TechCentral: Airtel Money plugs six African markets into TerraPay's Xend (December 2026)",
+      "url": "https://techcentral.co.za/airtel-money-terrapay-xend-cross-border-payments/289704/"
+    }
+  ],
+  "videoRequired": true
+}

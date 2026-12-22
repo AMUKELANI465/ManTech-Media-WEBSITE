@@ -1,0 +1,141 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "truecaller-spam-calls-south-africa-108-million",
+    "title": "South Africans Received 108 Million Spam Calls a Day Before the Festive Season",
+    "description": "Truecaller counted 6.6 billion spam calls in South Africa in October and November, most of them sales calls. What the law says and how to stop them.",
+    "category": "south-africa",
+    "topics": [
+      "devices"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "South Africans received an average of 108 million spam calls a day in October and November, according to the caller identification app Truecaller. In a statement on 14 December, the company said it identified 6.6 billion spam calls in the two months."
+      },
+      {
+        "type": "paragraph",
+        "text": "Truecaller says its users blocked 2.5 billion of those calls, up 17.6% on a year earlier, while the number of spam calls answered fell 5.6% to 503 million, TechCabal reported."
+      },
+      {
+        "type": "heading",
+        "text": "Sales calls take over"
+      },
+      {
+        "type": "paragraph",
+        "text": "The biggest change is in the type of call. Sales calls made up 60.9% of spam calls in October and 54.6% in November, compared with 4.8% and 4% in the same months of 2025, according to Truecaller."
+      },
+      {
+        "type": "paragraph",
+        "text": "Calls from telecommunications companies became the second-largest group in November at 9.1%, up from 5.7% a year earlier. Financial services accounted for 8.2%."
+      },
+      {
+        "type": "quote",
+        "text": "That shift tells us scammers are dressing up as exactly what people are expecting at this time of year: the deal, the delivery, the special offer.",
+        "attribution": "Mmathebe Zvobwo, Truecaller's director of market development for South Africa, as quoted by TechCabal",
+        "url": "https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/"
+      },
+      {
+        "type": "paragraph",
+        "text": "A call that Truecaller labels as spam is not necessarily fraudulent or illegal. Many are unwanted marketing calls from real businesses."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "xm_XKhUwGo0",
+        "title": "Bottom Line | 108 million spam calls a day",
+        "publisher": "SABC News",
+        "url": "https://www.youtube.com/watch?v=xm_XKhUwGo0",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "relevance": "SABC News interview with Truecaller's Mmathebe Zvobwo about the same spam-call figures this story reports.",
+        "attribution": "Video: \"Bottom Line | 108 million spam calls a day\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What the law says"
+      },
+      {
+        "type": "paragraph",
+        "text": "Section 69 of the Protection of Personal Information Act (POPIA) governs direct marketing by phone, SMS and email. Businesses generally need a person's consent before sending unsolicited electronic marketing. There is a limited exception for existing customers: a company may market its own similar products if it got the customer's details during a sale and gave them a chance to object."
+      },
+      {
+        "type": "paragraph",
+        "text": "In October 2026, the National Consumer Commission launched a National Opt-Out Registry, a free government service that lets consumers block unwanted direct marketing calls, SMSes and other electronic messages."
+      },
+      {
+        "type": "heading",
+        "text": "How to protect yourself"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Register your number on the National Consumer Commission's opt-out registry.",
+          "Ask any business that calls you where it got your number, and tell it to stop. Under POPIA you can object to direct marketing.",
+          "Search an unknown number before calling it back, and never share banking details or one-time PINs on a call you did not expect.",
+          "Use your phone's or network's spam-blocking features, or a caller ID app."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Truecaller's figures come from its own users and have not been independently audited. They are a measure of the calls its app detected, not of all calls in South Africa."
+      },
+      {
+        "type": "source",
+        "text": "TechCabal: Truecaller data shows South Africa gets 108 million spam calls daily (December 21, 2026)",
+        "url": "https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/truecaller-spam-calls-south-africa-108-million.jpg",
+      "alt": "A tall cellphone mast with antennas against a blue sky in Johannesburg",
+      "creditText": "Cellphone mast in Johannesburg, 2021, TapticInfo via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:5G_Cell_Tower_in_Johannesburg.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Truecaller's own 14 December statement was not found; all figures come from TechCabal's report of it. The daily average checks out: 6.6 billion over 61 days is about 108 million. The SABC video description says spam calls were 'up 9% year-on-year'; TechCabal does not give that figure, so it is left out. The 'How to protect yourself' list is ManTech Media's general advice based on POPIA and the opt-out registry, not Truecaller's.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Bottom Line | 108 million spam calls a day",
+        "publisher": "SABC News",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "videoId": "xm_XKhUwGo0",
+        "url": "https://www.youtube.com/watch?v=xm_XKhUwGo0",
+        "relevance": "SABC News interview with Truecaller's Mmathebe Zvobwo about the same spam-call figures this story reports.",
+        "attribution": "Video: \"Bottom Line | 108 million spam calls a day\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+        "uploaded": "2026-12-20",
+        "length": "11:55"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches on 22 December 2026 for the story subject, limited to official channels and established broadcasters."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "TechCabal: Truecaller data shows South Africa gets 108 million spam calls daily (December 21, 2026)",
+      "url": "https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "science-breakthrough-2026-ai-mathematics",
+    "title": "Science Names AI's Transformation of Mathematics Breakthrough of the Year",
+    "description": "The journal Science picked AI's impact on mathematics as its 2026 Breakthrough of the Year, while warning that many AI proofs are still unverified.",
+    "category": "science-emerging-tech",
+    "topics": [
+      "artificial-intelligence"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The journal Science has named artificial intelligence's transformation of mathematics as its 2026 Breakthrough of the Year. The choice was announced on 17 December by the American Association for the Advancement of Science (AAAS), which publishes the journal."
+      },
+      {
+        "type": "paragraph",
+        "text": "AAAS says AI has moved from struggling with basic arithmetic to producing solutions to some of mathematics' most famous unsolved problems in a short time."
+      },
+      {
+        "type": "heading",
+        "text": "What AI achieved this year"
+      },
+      {
+        "type": "paragraph",
+        "text": "According to AAAS, AI systems this year generated hundreds of mathematical manuscripts and challenged long-held assumptions in theoretical computer science. Earlier this autumn, they reportedly solved the Riemann hypothesis, a 167-year-old problem about how prime numbers are distributed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Quanta Magazine, which covers mathematics and science, traced the same run of results in a documentary published two days after the award. It describes a sequence that ran from the disproof of Paul Erdős's unit distance conjecture to a race to solve the Navier-Stokes equations, which describe how fluids flow, before the reported Riemann proof."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Riemann hypothesis, first proposed by Bernhard Riemann in 1859, has long been one of the best-known open problems in mathematics. Science's own wording is careful: it says the problem was \"reportedly\" solved."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "PFJg8_-cTds",
+        "title": "The Year Mathematics Changed Forever",
+        "publisher": "Quanta Magazine",
+        "url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
+        "channelUrl": "https://www.youtube.com/@QuantaScienceChannel",
+        "relevance": "Quanta Magazine's documentary on how AI changed mathematics in 2026, including the reported Riemann hypothesis proof, the subject of Science's award.",
+        "attribution": "Video: \"The Year Mathematics Changed Forever\" by Quanta Magazine, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why the choice is controversial"
+      },
+      {
+        "type": "paragraph",
+        "text": "AAAS says the achievements have caused \"considerable controversy\". Many AI-generated proofs are extremely complex and hard for people to follow, and have not yet been rigorously checked by independent experts."
+      },
+      {
+        "type": "paragraph",
+        "text": "The developments have also unsettled mathematicians. AAAS says they raise concerns about researchers' livelihoods and about unequal access to the computing power needed to use these systems."
+      },
+      {
+        "type": "quote",
+        "text": "Ultimately, breakthroughs mean little without humans that can convert the lines of code to knowledge that serves the public good.",
+        "attribution": "Holden Thorp, editor-in-chief of the Science family of journals",
+        "url": "https://www.eurekalert.org/news-releases/1155717"
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mathematics underpins much of modern technology, from encryption that protects online banking to the algorithms behind search and AI itself. If AI systems can reliably produce new, correct proofs, the pace of discovery could change sharply. Until those proofs are independently verified, though, mathematicians are treating the biggest claims with caution."
+      },
+      {
+        "type": "source",
+        "text": "AAAS / EurekAlert!: Breakthrough of the Year: AI's transformation of mathematics (December 17, 2026)",
+        "url": "https://www.eurekalert.org/news-releases/1155717"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/science-breakthrough-2026-ai-mathematics.jpg",
+      "alt": "A blackboard covered in handwritten mathematical diagrams and equations in a university lecture room",
+      "creditText": "Mathematics blackboard at Tel Aviv University, MathKnight via Wikimedia Commons, CC BY 2.5",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Math01.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Only the AAAS release was read in full. Further details found in searches (names of researchers, exact manuscript counts, OpenAI's Navier-Stokes claim) were left out because they could not be verified. The Erdős and Navier-Stokes mentions come only from the description of Quanta's own video and are attributed to Quanta. The Riemann hypothesis is described as 'reportedly' solved, as Science does. Do not strengthen this. The Quanta video is 28 minutes long and was published two days after the award; it covers the same developments but is not about the award itself. Image licence is CC BY 2.5; Commons notes the author was assumed from the upload history.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "The Year Mathematics Changed Forever",
+        "publisher": "Quanta Magazine",
+        "channelUrl": "https://www.youtube.com/@QuantaScienceChannel",
+        "videoId": "PFJg8_-cTds",
+        "url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
+        "relevance": "Quanta Magazine's documentary on how AI changed mathematics in 2026, including the reported Riemann hypothesis proof, the subject of Science's award.",
+        "attribution": "Video: \"The Year Mathematics Changed Forever\" by Quanta Magazine, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCTpmmkp1E4nmZqWPS-dl5bg",
+        "uploaded": "2026-12-19",
+        "length": "28:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches on 22 December 2026 for the story subject, limited to official channels and established broadcasters."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "AAAS / EurekAlert!: Breakthrough of the Year: AI's transformation of mathematics (December 17, 2026)",
+      "url": "https://www.eurekalert.org/news-releases/1155717"
+    }
+  ]
+}

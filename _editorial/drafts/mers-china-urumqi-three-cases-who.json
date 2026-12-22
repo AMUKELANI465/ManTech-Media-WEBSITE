@@ -1,0 +1,147 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "mers-china-urumqi-three-cases-who",
+    "title": "China Reports Three MERS Cases, One Fatal, With No Known Source",
+    "description": "WHO says China has reported three MERS cases in Urumqi, one fatal, none linked to travel or camels. What is known and why the source matters.",
+    "category": "news",
+    "topics": [
+      "science-emerging-tech"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "China has reported three laboratory-confirmed cases of Middle East respiratory syndrome (MERS), including one death, in Urumqi, the capital of the Xinjiang region. The World Health Organization (WHO) says the source of the infections has not been found."
+      },
+      {
+        "type": "paragraph",
+        "text": "China's National Disease Control and Prevention Administration notified WHO of the cases on 18 December. They are the first MERS cases reported in China since 2015, when the country's only earlier case was imported."
+      },
+      {
+        "type": "heading",
+        "text": "The three cases"
+      },
+      {
+        "type": "paragraph",
+        "text": "According to WHO's Disease Outbreak News report, all three patients were over 50 and had underlying conditions. None were health workers."
+      },
+      {
+        "type": "list",
+        "items": [
+          "A man aged 50 to 59 was admitted to hospital on 21 November and has recovered.",
+          "A woman over 80 was admitted on 17 November. She remains in hospital and is improving.",
+          "A woman over 70 was admitted on 19 November to the same hospital as the second patient, moved to intensive care on 27 November and died. Bloomberg reported that she died on 2 December of multiple organ failure."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "None of the three had travelled outside Urumqi in the 14 days before falling ill, and none reported contact with MERS patients, camels or camel products. Investigators found no epidemiological link between them. WHO says the two women in the same hospital were on different floors and cared for by different staff."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "Cs2W5js59-4",
+        "title": "W.H.O Yet to Identify Source of China's Mers Cases | WION News",
+        "publisher": "WION",
+        "url": "https://www.youtube.com/watch?v=Cs2W5js59-4",
+        "channelUrl": "https://www.youtube.com/@WION",
+        "relevance": "WION report on WHO's statement that the source of the three Urumqi cases is still unknown, the focus of this story.",
+        "attribution": "Video: \"W.H.O Yet to Identify Source of China's Mers Cases | WION News\" by WION, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why the source matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "MERS is caused by a coronavirus that usually passes to people from dromedary camels. Most cases since 2012 have been in Saudi Arabia and the Middle East. WHO says the virus in the Urumqi cases belongs to clade B, lineage 5, and is 99.87% similar to sequences found in camels in Kazakhstan in December 2025."
+      },
+      {
+        "type": "paragraph",
+        "text": "Health authorities traced 367 contacts of the three patients. Bloomberg reported that 81 of them were health workers."
+      },
+      {
+        "type": "paragraph",
+        "text": "WHO counts 2,649 MERS cases and 967 deaths worldwide from 2012 to 20 December 2026, a case fatality rate of about 37%. The virus does not spread easily between people, but it has caused outbreaks in hospitals."
+      },
+      {
+        "type": "heading",
+        "text": "What happens next"
+      },
+      {
+        "type": "paragraph",
+        "text": "WHO last assessed the global risk from MERS as moderate, on 29 January 2026, and says it will update that assessment."
+      },
+      {
+        "type": "paragraph",
+        "text": "WHO's general advice is unchanged: people who handle animals should wash their hands before and after touching them and avoid sick animals, and people should not drink raw camel milk or eat meat that has not been properly cooked."
+      },
+      {
+        "type": "source",
+        "text": "World Health Organization: Disease Outbreak News, Middle East respiratory syndrome (MERS), China (DON638, December 2026)",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+      },
+      {
+        "type": "source",
+        "text": "Moneyweb (Bloomberg): WHO probes unexplained spread of deadly MERS virus in China (December 2026)",
+        "url": "https://www.moneyweb.co.za/news-fast-news/who-probes-unexplained-spread-of-deadly-mers-virus-in-china/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/mers-china-urumqi-three-cases-who.jpg",
+      "alt": "A coloured electron microscope image of round MERS coronavirus particles",
+      "creditText": "MERS coronavirus particles, NIAID via Wikimedia Commons, Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Middle_East_respiratory_syndrome-related_coronavirus.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "Case details, contact numbers, global totals and the risk assessment come from WHO DON638. The date of death (2 December) and the 81 health-worker contacts come from Bloomberg only and are attributed to it. The prevention advice in the final paragraph is taken from the DON page's advice section. Image is public domain (US government, NIAID).",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "W.H.O Yet to Identify Source of China's Mers Cases | WION News",
+        "publisher": "WION",
+        "channelUrl": "https://www.youtube.com/@WION",
+        "videoId": "Cs2W5js59-4",
+        "url": "https://www.youtube.com/watch?v=Cs2W5js59-4",
+        "relevance": "WION report on WHO's statement that the source of the three Urumqi cases is still unknown, the focus of this story.",
+        "attribution": "Video: \"W.H.O Yet to Identify Source of China's Mers Cases | WION News\" by WION, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UC_gUM8rL-Lrg6O3adPW9K1g",
+        "uploaded": "2026-12-21",
+        "length": "1:58"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches on 22 December 2026 for the story subject, limited to official channels and established broadcasters."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "World Health Organization: Disease Outbreak News, Middle East respiratory syndrome (MERS), China (DON638, December 2026)",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+    },
+    {
+      "title": "Moneyweb (Bloomberg): WHO probes unexplained spread of deadly MERS virus in China (December 2026)",
+      "url": "https://www.moneyweb.co.za/news-fast-news/who-probes-unexplained-spread-of-deadly-mers-virus-in-china/"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "pepkor-plusb-bank-mteto-nyati-chair",
+    "title": "Pepkor Gets Final Bank Approval and Names Mteto Nyati as Chair-Designate",
+    "description": "PlusB, the bank from the owner of PEP and Ackermans, won final registration, and Eskom chair Mteto Nyati joins Pepkor's board to become its chairman.",
+    "category": "business",
+    "topics": [
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Pepkor Holdings, the owner of PEP and Ackermans, has cleared the final regulatory hurdle to open its own bank, and has picked Eskom chairman Mteto Nyati to lead its board."
+      },
+      {
+        "type": "heading",
+        "text": "Final approval for PlusB"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Prudential Authority approved the registration of PlusB as a bank under section 17(1) of the Banks Act on 15 December, EWN and TechCentral reported. It is the final stage of an application that first won regulatory approval in November 2025."
+      },
+      {
+        "type": "paragraph",
+        "text": "According to TechCentral, PlusB is due to launch between April and September 2027 and is aiming for 1.8 million primary banking customers by 2032. Pepkor has capped the cost of building the bank at R920 million. PlusB is led by Merwe Scholtz, who began his career at Capitec."
+      },
+      {
+        "type": "heading",
+        "text": "A new chairman"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pepkor said in a stock exchange announcement on Friday, 18 December, that Nyati will join its board as an independent non-executive director on 1 January 2027. It intends to confirm him as chairman after its annual general meeting in February."
+      },
+      {
+        "type": "paragraph",
+        "text": "The seat has been empty for six months. Wendy Luhabe stepped down as chair on 30 June, and lead independent director Ian Kirk has acted in the role since, according to TechCentral."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nyati has a long technology career. He spent 12 years at IBM and six at Microsoft, where he ran the South African subsidiary, and became CEO of MTN South Africa in July 2015. He later ran Altron until January 2022 and is executive chairman of consulting firm Business Systems Group (BSG)."
+      },
+      {
+        "type": "paragraph",
+        "text": "He has chaired Eskom's board since October 2023 and was reappointed in September for a term that runs to October 2029, News24 reported, as cited by TechCentral. Pepkor's announcement lists the Eskom and BSG roles as positions he currently holds."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "With a bank of its own, Pepkor, best known for low-cost clothing, can take deposits and offer accounts directly to the customers who shop in its stores. Nyati will oversee that expansion from the board."
+      },
+      {
+        "type": "source",
+        "text": "EWN: Pepkor receives Prudential Authority approval to establish PlusB bank (December 15, 2026)",
+        "url": "https://www.ewn.co.za/2026/12/15/pepkor-receives-prudential-authority-approval-to-establish-plusb-bank"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Pepkor PlusB banking licence (December 2026)",
+        "url": "https://techcentral.co.za/pepkor-plusb-banking-licence/289639/"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Mteto Nyati to chair Pepkor as it prepares to open a bank (December 2026)",
+        "url": "https://techcentral.co.za/mteto-nyati-chair-pepkor/289726/"
+      },
+      {
+        "type": "source",
+        "text": "The Citizen: Eskom chairman to lead Pepkor board from 2027 (December 2026)",
+        "url": "https://citizen.co.za/business/eskom-chairman-to-lead-pepkor-board-from-2027"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/pepkor-plusb-bank-mteto-nyati-chair.jpg",
+      "alt": "The front of a PEP store on a street corner in Prince Albert, Western Cape",
+      "creditText": "PEP store in Prince Albert, 2013, Suzi-k via Wikimedia Commons, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Prince_Albert_Pep_Stores.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "VIDEO REQUIRED: no suitable publisher video was found. Pepkor's SENS announcement itself was not read; the appointment details come from TechCentral and The Citizen. The photo shows a PEP store in 2013 (CC BY-SA 3.0); it is about 1,000 pixels wide.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "Video Required",
+    "serverStatus": "No video to check.",
+    "videos": [],
+    "searches": [
+      "YouTube, 22 December 2026: Pepkor PlusB bank; PlusB banking licence; Pepkor bank Prudential Authority; Mteto Nyati Pepkor chairman; Pepkor chairman Nyati.",
+      "Checked for uploads by SABC News, eNCA, Newzroom Afrika, BusinessDayTV, Business Day and Moneyweb.",
+      "Second search, 22 December 2026: web searches for Pepkor PlusB Nyati video and youtube.com results; checked recent BusinessDayTV, eNCA and SABC News uploads. Coverage exists only in text (News24, TechCentral, ITWeb). Still nothing suitable."
+    ],
+    "rejectedCandidates": [
+      "ATLAS Business Network, 'SA Inflation Hits 5.4%, Highest Since Early 2024 | Atlas Daily' (PHYNjl5fKbQ, 16 December 2026): mentions the PlusB approval in a 30-second segment of a general briefing, from a small channel that says its visuals are AI-generated. Not used.",
+      "BusinessDayTV items about Pepkor's banking plans found in the search are months old and do not cover this approval or the chairman appointment."
+    ],
+    "concerns": [
+      "VIDEO REQUIRED: no suitable publisher video was found."
+    ],
+    "editorMustCheck": "Cannot be approved until a suitable publisher video is found, or the editor records an exception."
+  },
+  "sources": [
+    {
+      "title": "EWN: Pepkor receives Prudential Authority approval to establish PlusB bank (December 15, 2026)",
+      "url": "https://www.ewn.co.za/2026/12/15/pepkor-receives-prudential-authority-approval-to-establish-plusb-bank"
+    },
+    {
+      "title": "TechCentral: Pepkor PlusB banking licence (December 2026)",
+      "url": "https://techcentral.co.za/pepkor-plusb-banking-licence/289639/"
+    },
+    {
+      "title": "TechCentral: Mteto Nyati to chair Pepkor as it prepares to open a bank (December 2026)",
+      "url": "https://techcentral.co.za/mteto-nyati-chair-pepkor/289726/"
+    },
+    {
+      "title": "The Citizen: Eskom chairman to lead Pepkor board from 2027 (December 2026)",
+      "url": "https://citizen.co.za/business/eskom-chairman-to-lead-pepkor-board-from-2027"
+    }
+  ],
+  "videoRequired": true
+}

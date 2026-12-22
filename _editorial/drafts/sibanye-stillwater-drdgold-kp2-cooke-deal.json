@@ -1,0 +1,112 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "sibanye-stillwater-drdgold-kp2-cooke-deal",
+    "title": "Sibanye-Stillwater Sells Two Gold Surface Assets to DRDGold in R818m Share Deal",
+    "description": "Sibanye-Stillwater will swap a mothballed plant and a dormant tailings dam for about 21.1 million new DRDGold shares, raising its stake to about 51.2%.",
+    "category": "business",
+    "topics": [
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Sibanye-Stillwater has agreed to sell two idle gold surface assets on the West Rand to its subsidiary DRDGold in an all-share deal valued at about R818 million, Moneyweb reported. The deal was announced on Monday, 21 December."
+      },
+      {
+        "type": "heading",
+        "text": "What is being sold"
+      },
+      {
+        "type": "paragraph",
+        "text": "The first asset is the KP2 plant, a mothballed gold processing plant at Kloof that is on care and maintenance, together with its infrastructure. It is priced at R195 million."
+      },
+      {
+        "type": "paragraph",
+        "text": "The second is the dormant Cooke 4 South tailings storage facility. It holds an indicated resource of 45.29 million tonnes at 0.30 grams of gold a tonne, or about 435,000 ounces of gold. Both assets sit next to DRDGold's existing West Rand operations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tailings are the leftover material from old mining. DRDGold specialises in reprocessing them to recover gold that earlier operations missed."
+      },
+      {
+        "type": "heading",
+        "text": "How the deal works"
+      },
+      {
+        "type": "paragraph",
+        "text": "DRDGold will pay with new shares rather than cash. Based on an illustrative 30-day volume-weighted average price of R38.73 a share, it would issue about 21.1 million new shares in total, including about 16.1 million for Cooke 4 South. The KP2 plant will be paid for in shares priced at the 30-day average just before the deal's final condition is met."
+      },
+      {
+        "type": "paragraph",
+        "text": "As a result, Sibanye-Stillwater's stake in DRDGold would rise from about 50.02% to 51.21%. DRDGold will take on the environmental and rehabilitation obligations for both assets from the closing date."
+      },
+      {
+        "type": "quote",
+        "text": "The transaction allows us to unlock immediate value from non-core assets, increase our participation in DRDGold and position these surface assets within an operating model that has a demonstrated track record of creating shareholder value through tailings reprocessing.",
+        "attribution": "Richard Stewart, CEO of Sibanye-Stillwater, as quoted by Moneyweb",
+        "url": "https://www.moneyweb.co.za/news/companies-and-deals/sibanye-stillwater-sells-r818m-in-gold-assets-to-drdgold/"
+      },
+      {
+        "type": "heading",
+        "text": "What happens next"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sibanye-Stillwater said the announcement is voluntary because the deal falls below the 5% size threshold under the JSE Listings Requirements. Both companies expect it to take effect in the first half of 2027, subject to conditions including approval by DRDGold shareholders to issue the new shares."
+      },
+      {
+        "type": "paragraph",
+        "text": "The deal builds on Far West Gold Recoveries, an earlier transfer of Sibanye surface assets to DRDGold that Stewart described as a \"highly successful partnership\"."
+      },
+      {
+        "type": "source",
+        "text": "Moneyweb: Sibanye-Stillwater sells R818m in gold assets to DRDGold (December 21, 2026)",
+        "url": "https://www.moneyweb.co.za/news/companies-and-deals/sibanye-stillwater-sells-r818m-in-gold-assets-to-drdgold/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/sibanye-stillwater-drdgold-kp2-cooke-deal.jpg",
+      "alt": "Sibanye-Stillwater executives at the Johannesburg Stock Exchange for the listing of the new holding company in February 2020",
+      "creditText": "Sibanye-Stillwater listing at the JSE, 2020, Nabucco Fisico via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:JSE_2020.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "VIDEO REQUIRED: no suitable publisher video was found. Only one source: the companies' SENS announcement was not found. All figures come from Moneyweb. Please check them against the SENS announcement before approval. R818 million is an illustrative value based on the R38.73 average share price; the final value will depend on the share price at completion. The photo shows Sibanye-Stillwater's listing at the JSE in February 2020, not this deal.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "Video Required",
+    "serverStatus": "No video to check.",
+    "videos": [],
+    "searches": [
+      "YouTube, 22 December 2026: Sibanye-Stillwater DRDGold; Sibanye DRDGold KP2; DRDGold Cooke 4 South; DRDGold Sibanye deal December 2026; Richard Stewart Sibanye DRDGold.",
+      "Checked for uploads by Sibanye-Stillwater, DRDGold, BusinessDayTV, SABC News, eNCA and Newzroom Afrika.",
+      "Second search, 22 December 2026: web searches for Sibanye DRDGold R818m video and youtube.com results; checked the official DRDGOLD and Sibanye-Stillwater channels (latest uploads are results presentations and a Mt Lyell project video, nothing about this deal); checked recent BusinessDayTV, eNCA and SABC News uploads. BusinessDayTV's 'Market Report - 21 Dec 2026 | The Close' (bnxkEIMlgGM) is a general market wrap whose description does not mention the deal: not used."
+    ],
+    "rejectedCandidates": [
+      "No video about this transaction was found. The most recent official Sibanye-Stillwater and DRDGold uploads are results presentations from earlier in the year."
+    ],
+    "concerns": [
+      "VIDEO REQUIRED: no suitable publisher video was found."
+    ],
+    "editorMustCheck": "Cannot be approved until a suitable publisher video is found, or the editor records an exception."
+  },
+  "sources": [
+    {
+      "title": "Moneyweb: Sibanye-Stillwater sells R818m in gold assets to DRDGold (December 21, 2026)",
+      "url": "https://www.moneyweb.co.za/news/companies-and-deals/sibanye-stillwater-sells-r818m-in-gold-assets-to-drdgold/"
+    }
+  ],
+  "videoRequired": true
+}

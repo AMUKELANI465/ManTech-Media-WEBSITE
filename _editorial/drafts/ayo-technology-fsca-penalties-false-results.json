@@ -1,0 +1,142 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "ayo-technology-fsca-penalties-false-results",
+    "title": "FSCA Fines Ayo Technology and Three Executives R10.2m Over False Results",
+    "description": "The FSCA has fined Ayo Technology Solutions and three people linked to it a combined R10.2 million over false interim results published in 2018.",
+    "category": "business",
+    "topics": [
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The Financial Sector Conduct Authority (FSCA) has fined Ayo Technology Solutions and three people linked to the company a combined R10.2 million over financial statements it says were false, misleading or deceptive."
+      },
+      {
+        "type": "paragraph",
+        "text": "The FSCA said in a statement on Monday, 21 December, that Ayo's interim financial statements for the period ended 28 February 2018 broke section 81(1)(a) of the Financial Markets Act, Moneyweb and MyBroadband reported."
+      },
+      {
+        "type": "quote",
+        "text": "Ayo's published interim financial statements for the period ended 28 February 2018 were false, misleading or deceptive regarding material respects.",
+        "attribution": "Financial Sector Conduct Authority, as quoted by Moneyweb",
+        "url": "https://www.moneyweb.co.za/news/companies-and-deals/ayo-technology-and-execs-sanctioned-combined-r10m-for-false-financial-statements/"
+      },
+      {
+        "type": "heading",
+        "text": "Who was fined"
+      },
+      {
+        "type": "paragraph",
+        "text": "The company itself was fined R6 million."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kevin Hardy, Ayo's CEO at the time, was fined R500,000. He signed the interim statements, which were published on 15 May 2018. The FSCA said he \"knew or ought reasonably to have known\" that they contained false, misleading or deceptive material facts."
+      },
+      {
+        "type": "paragraph",
+        "text": "Khalid Abdulla, a non-executive director of Ayo at the time, was fined R3 million, the largest penalty on an individual. The FSCA said he \"formulated and instructed certain adjustments be made\" to the statements."
+      },
+      {
+        "type": "paragraph",
+        "text": "Abdul Malick Salie, then chief investment officer of Ayo's parent company, African Equity Empowerment Investments (AEEI), was fined R700,000. The FSCA said he also formulated and instructed adjustments. AEEI later cut its stake in Ayo to 49% after the listing, Moneyweb reported."
+      },
+      {
+        "type": "heading",
+        "text": "A long history of scrutiny"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ayo listed on the JSE in December 2017 and was delisted in 2025. Its listing was controversial from the start, after a multibillion-rand investment by the Public Investment Corporation (PIC) valued the company far higher than expected."
+      },
+      {
+        "type": "paragraph",
+        "text": "That investment became one of the best-known deals examined by the Mpati Commission of Inquiry into the PIC, which investigated governance failures at the state-owned asset manager."
+      },
+      {
+        "type": "paragraph",
+        "text": "In 2020, the JSE censured Ayo and fined it R6.5 million for publishing incorrect, false and misleading information in its unaudited interim results for the 2018 and 2019 financial periods."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "The PIC invests the pensions of government employees. Penalties like these are one of the few ways regulators can hold companies and directors to account when listed company accounts mislead investors, including the public pension money behind the PIC."
+      },
+      {
+        "type": "paragraph",
+        "text": "The reports did not say whether Ayo or the three individuals will challenge the penalties."
+      },
+      {
+        "type": "source",
+        "text": "Moneyweb: Ayo Technology and execs sanctioned combined R10m for false financial statements (December 21, 2026)",
+        "url": "https://www.moneyweb.co.za/news/companies-and-deals/ayo-technology-and-execs-sanctioned-combined-r10m-for-false-financial-statements/"
+      },
+      {
+        "type": "source",
+        "text": "MyBroadband: South African tech company and senior execs fined R10.2 million over dodgy financial results (December 2026)",
+        "url": "https://mybroadband.co.za/news/banking/683969-south-african-tech-company-and-senior-execs-fined-r10-2-million-over-dodgy-financial-results.html"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: JSE fines Ayo R6.5m over false and misleading financials (2020)",
+        "url": "https://techcentral.co.za/jse-fines-ayo-r6-5m-over-false-and-misleading-financials/100792/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/ayo-technology-fsca-penalties-false-results.jpg",
+      "alt": "The entrance of the Johannesburg Stock Exchange building in Sandton, photographed in 2007",
+      "creditText": "Johannesburg Stock Exchange building, 2007, Andres de Wet via Wikimedia Commons, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Johannesburg_Stock_Exchange.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "VIDEO REQUIRED: no suitable publisher video was found. The FSCA's own statement was not found on its website; the penalties and quotes come from Moneyweb and MyBroadband, which agree. The total, R10.2 million, is the sum of the four penalties. Moneyweb names Hardy as Kevin Andrew Warwick Hardy; the shorter name is used here.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "Video Required",
+    "serverStatus": "No video to check.",
+    "videos": [],
+    "searches": [
+      "YouTube, 22 December 2026: Ayo Technology FSCA; Ayo Technology fine; FSCA penalty Ayo; Ayo Technology Solutions R10 million; Khalid Abdulla FSCA.",
+      "Checked for uploads by SABC News, eNCA, Newzroom Afrika, BusinessDayTV and Moneyweb.",
+      "Second search, 22 December 2026: web searches for Ayo Technology FSCA R10.2m video and youtube.com results (results were only the music track 'Ayo Technology'); checked recent BusinessDayTV, eNCA and SABC News uploads. Still nothing suitable."
+    ],
+    "rejectedCandidates": [
+      "No video about the 21 December FSCA penalties was found. Results for Ayo were about the 2019 PIC inquiry and are years old."
+    ],
+    "concerns": [
+      "VIDEO REQUIRED: no suitable publisher video was found."
+    ],
+    "editorMustCheck": "Cannot be approved until a suitable publisher video is found, or the editor records an exception."
+  },
+  "sources": [
+    {
+      "title": "Moneyweb: Ayo Technology and execs sanctioned combined R10m for false financial statements (December 21, 2026)",
+      "url": "https://www.moneyweb.co.za/news/companies-and-deals/ayo-technology-and-execs-sanctioned-combined-r10m-for-false-financial-statements/"
+    },
+    {
+      "title": "MyBroadband: South African tech company and senior execs fined R10.2 million over dodgy financial results (December 2026)",
+      "url": "https://mybroadband.co.za/news/banking/683969-south-african-tech-company-and-senior-execs-fined-r10-2-million-over-dodgy-financial-results.html"
+    },
+    {
+      "title": "TechCentral: JSE fines Ayo R6.5m over false and misleading financials (2020)",
+      "url": "https://techcentral.co.za/jse-fines-ayo-r6-5m-over-false-and-misleading-financials/100792/"
+    }
+  ],
+  "videoRequired": true
+}
