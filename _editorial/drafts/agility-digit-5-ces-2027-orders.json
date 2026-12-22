@@ -1,0 +1,138 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "agility-digit-5-ces-2027-orders",
+    "title": "Agility Robotics Says Digit 5 Has $300 Million in Orders Ahead of Its CES Debut",
+    "description": "Agility will show a Digit 5 prototype at CES 2027 and says it has over $300 million in committed orders. What the company has announced, and the caveats.",
+    "category": "robotics",
+    "topics": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Agility Robotics, the US maker of the Digit humanoid robot, will show a prototype of its next-generation robot, Digit 5, at CES 2027 in Las Vegas, which runs from 6 to 9 January. The company says it has more than $300 million in committed multi-year orders for the robot."
+      },
+      {
+        "type": "paragraph",
+        "text": "Digit 5 was first announced in September. Agility says it is designed to work close to people without the safety cages that traditional industrial robots need. The company expects early customer access in the first half of 2027, with general availability by the end of 2027."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "oyq9BOwK5XI",
+        "title": "Introducing Digit 5",
+        "publisher": "Agility",
+        "url": "https://www.youtube.com/watch?v=oyq9BOwK5XI",
+        "channelUrl": "https://www.youtube.com/@AgilityRobotics",
+        "relevance": "Agility's own introduction of Digit 5, the robot that will be shown at CES 2027 and whose orders this story reports.",
+        "attribution": "Video: \"Introducing Digit 5\" by Agility, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What Agility has announced"
+      },
+      {
+        "type": "paragraph",
+        "text": "In a business update on 16 December, Agility said GXO, the logistics company, will put Digit into two more US warehouses, in North Carolina and Tennessee, from early 2027. Digit has already moved more than 100,000 totes at a GXO site in Georgia, according to the company."
+      },
+      {
+        "type": "paragraph",
+        "text": "Agricultural machinery maker AGCO has signed an agreement for a Digit deployment at its factory in Hesston, Kansas, expected to begin in 2027. Agility's own risk statement describes this as a planned pilot. In all, Agility says it signed agreements for eight new customer facility deployments in 2026, five of them since early October."
+      },
+      {
+        "type": "paragraph",
+        "text": "The company also says it raised about $465 million in gross capital, including a private placement led by Foxconn. It says the money will help scale production of Digit 5 at its factory in Salem, Oregon."
+      },
+      {
+        "type": "quote",
+        "text": "The next frontier in humanoid robotics isn't proving that robots can do real work. It's scaling them across the global economy.",
+        "attribution": "Peggy Johnson, CEO of Agility Robotics, in the company's CES announcement",
+        "url": "https://6ix.com/news/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+      },
+      {
+        "type": "heading",
+        "text": "The caveats"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are company claims. Agility says the $300 million in orders is subject to contractual milestones, product features and specifications, and it has not said how the total breaks down by customer. It also cites an estimated $9 billion market opportunity over five years, but says that figure is based on internal assumptions and is not contracted orders, backlog or revenue guidance."
+      },
+      {
+        "type": "paragraph",
+        "text": "Neither announcement gives a revenue figure. Agility's own forward-looking statements list risks including delays in product development and manufacturing, and uncertainty over whether pilots and conditional orders turn into deployments and revenue."
+      },
+      {
+        "type": "source",
+        "text": "Agility Robotics (press release via 6ix): Agility Robotics highlights growing commercial momentum and advances in physical AI (16 December 2026)",
+        "url": "https://6ix.com/news/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai"
+      },
+      {
+        "type": "source",
+        "text": "Agility Robotics (press release via 6ix): Agility Robotics to showcase next-generation humanoid robot Digit 5 at CES 2027 (15 December 2026)",
+        "url": "https://6ix.com/news/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/agility-digit-5-ces-2027-orders.jpg",
+      "alt": "Agility Robotics' teal and grey Digit humanoid robot standing in a workshop, an earlier model than Digit 5",
+      "creditText": "Digit Bot Bop, Steve Jurvetson via Flickr, CC BY 2.0",
+      "creditUrl": "https://www.flickr.com/photos/44124348109@N01/51863923028",
+      "rights": "creative-commons",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "researchNotes": "All facts are from Agility's two press releases (15 and 16 December 2026), read in full via 6ix.com's reproduction of the GlobeNewswire text because GlobeNewswire and SEC.gov blocked the research tools. Every figure is a company claim and labelled as such. Some secondary coverage mentioned bill-of-materials cost targets and a revenue outlook; neither appears in the releases, so they are left out. The Flickr photo shows an earlier Digit, not Digit 5, and has no recorded date; the alt text says so. The editor may want to cite the GlobeNewswire originals instead of 6ix.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Introducing Digit 5",
+        "publisher": "Agility",
+        "channelUrl": "https://www.youtube.com/@AgilityRobotics",
+        "videoId": "oyq9BOwK5XI",
+        "url": "https://www.youtube.com/watch?v=oyq9BOwK5XI",
+        "relevance": "Agility's own introduction of Digit 5, the robot that will be shown at CES 2027 and whose orders this story reports.",
+        "attribution": "Video: \"Introducing Digit 5\" by Agility, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCN-StetwWuVYf-MU2_NVj4A",
+        "uploaded": "2026-09-15",
+        "length": "1:10"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: Agility Robotics Digit 5; Agility Robotics GXO; Agility Robotics CES 2027. Checked Agility's official channel and GXO."
+    ],
+    "rejectedCandidates": [
+      "TazTech, RoboFrontier, Foreseer, MACHINEKIND: commentary channels re-using footage. Not used.",
+      "The Robot Report, 'Agility Robotics' new Digit 5' (5fLaqJL7Rtc): established trade publication, but Agility's own video was preferred."
+    ],
+    "concerns": [
+      "The video was published in September 2026, when Digit 5 was first announced; it does not cover the December business update. No newer Agility video was found."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Agility Robotics (press release via 6ix): Agility Robotics highlights growing commercial momentum and advances in physical AI (16 December 2026)",
+      "url": "https://6ix.com/news/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai"
+    },
+    {
+      "title": "Agility Robotics (press release via 6ix): Agility Robotics to showcase next-generation humanoid robot Digit 5 at CES 2027 (15 December 2026)",
+      "url": "https://6ix.com/news/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+    }
+  ]
+}

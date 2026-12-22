@@ -1,0 +1,135 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "esa-ministers-back-european-astronaut-transport",
+    "title": "Europe Takes Its First Step Towards Launching Its Own Astronauts",
+    "description": "ESA's member states have moved €260 million to start work on a European crew vehicle and lunar robotics. What was agreed in Rome, and what comes next.",
+    "category": "science-emerging-tech",
+    "topics": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The European Space Agency's member states have agreed to start developing Europe's own ability to send astronauts into space, at an intermediate ministerial meeting in Rome on 15 December. Until now, European astronauts have relied on US and Russian spacecraft."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ministers adopted a resolution called \"Boosting European Space Exploration\". It moves €260 million already committed to ESA's exploration programme into three areas."
+      },
+      {
+        "type": "paragraph",
+        "text": "€100 million goes to preparatory studies and technology for a European crew transport capability. Another €100 million goes to robotic lunar activities, including the Luna Bridge mission with Japan, and to adapting a habitation module built for NASA's Gateway lunar station for use in low Earth orbit or on the Moon. The remaining €60 million pays for the seventh and eighth European Service Modules, which power NASA's Orion capsule, as part of an agreement with NASA on the Artemis programme."
+      },
+      {
+        "type": "quote",
+        "text": "Today, Europe has made a historic decision. Ministers have given ESA a mandate to develop autonomous European capabilities in space exploration.",
+        "attribution": "ESA Director General Josef Aschbacher, as reported by SpacePolicyOnline",
+        "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+      },
+      {
+        "type": "paragraph",
+        "text": "Aschbacher said ESA aims to be able to launch its own astronauts within ten years."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "lemxzw2zKGo",
+        "title": "IMM26: Press conference (Official ESA broadcast)",
+        "publisher": "European Space Agency, ESA",
+        "url": "https://www.youtube.com/watch?v=lemxzw2zKGo",
+        "channelUrl": "https://www.youtube.com/@EuropeanSpaceAgency",
+        "relevance": "ESA's official closing press conference of the Rome ministerial meeting, where the decisions in this story were announced.",
+        "attribution": "Video: \"IMM26: Press conference (Official ESA broadcast)\" by European Space Agency, ESA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why Europe is changing course"
+      },
+      {
+        "type": "paragraph",
+        "text": "ESA has had to rethink several partnerships. Russia's invasion of Ukraine ended cooperation on launches and on the Rosalind Franklin Mars rover, which is now due to launch in 2028 with NASA's help. This year NASA paused the Gateway station, in which ESA had invested heavily. The International Space Station is expected to stop operating around 2030."
+      },
+      {
+        "type": "heading",
+        "text": "What comes next"
+      },
+      {
+        "type": "paragraph",
+        "text": "The decision funds studies, not a spacecraft. According to Payload, ESA's aim is to build support for a ten-year programme of about €10 billion, to be put to ministers at the agency's next full budget meeting in 2028. The Rome resolution asks Aschbacher to draw up proposals for a crew-rated launch and transport capability, heavy-lift launchers and robotic hardware for the Moon and Mars. Ministers will also be asked in 2028 whether Europe should use commercial space stations or build its own."
+      },
+      {
+        "type": "source",
+        "text": "SpacePolicyOnline: ESA makes \"historic decision\" for future spaceflight (15 December 2026)",
+        "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+      },
+      {
+        "type": "source",
+        "text": "Payload: ESA ends 2026 on a path to independence (December 2026)",
+        "url": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/esa-ministers-back-european-astronaut-transport.jpg",
+      "alt": "NASA's Orion spacecraft and its European-built service module with a solar array, photographed in space with the Moon in the background",
+      "creditText": "Orion and its European Service Module approach the Moon during Artemis I, November 2022, NASA via Wikimedia Commons, Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Artemis_1_-_Orion_and_ESM_approach_Moon.jpg",
+      "rights": "public-domain",
+      "licence": "Public domain (NASA)",
+      "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    "researchNotes": "Resolution name, funding split and the 2028 €10bn proposal come from Payload; the Aschbacher quote, the 23 member states, the ten-year aim and background on Russia, Gateway, ISS and Rosalind Franklin from SpacePolicyOnline. ESA's own outcome page could not be found in the research tools, so the story relies on these two specialist outlets and ESA's press conference video. The image is a public-domain NASA photo from Artemis I (2022), not from this year.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "IMM26: Press conference (Official ESA broadcast)",
+        "publisher": "European Space Agency, ESA",
+        "channelUrl": "https://www.youtube.com/@EuropeanSpaceAgency",
+        "videoId": "lemxzw2zKGo",
+        "url": "https://www.youtube.com/watch?v=lemxzw2zKGo",
+        "relevance": "ESA's official closing press conference of the Rome ministerial meeting, where the decisions in this story were announced.",
+        "attribution": "Video: \"IMM26: Press conference (Official ESA broadcast)\" by European Space Agency, ESA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
+        "uploaded": "2026-12-15",
+        "length": "48:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: ESA human spaceflight decision Rome ministerial; European Space Agency Rome resolution astronauts. Checked ESA, BBC News and SpaceWatch.Global TV."
+    ],
+    "rejectedCandidates": [
+      "BBC News, 'Europe's new race to space' (GA38VaxswrE): relevant and embeddable, but published before the meeting's outcome.",
+      "SpaceWatch.Global TV interviews from IMM26: specialist trade channel; ESA's own broadcast was preferred.",
+      "Cosmic Herald, OTown Publishing: not established publishers. Not used."
+    ],
+    "concerns": [
+      "The video is a 48-minute press conference; the editor may want to note in the story where the key announcement comes."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "SpacePolicyOnline: ESA makes \"historic decision\" for future spaceflight (15 December 2026)",
+      "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+    },
+    {
+      "title": "Payload: ESA ends 2026 on a path to independence (December 2026)",
+      "url": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/"
+    }
+  ]
+}

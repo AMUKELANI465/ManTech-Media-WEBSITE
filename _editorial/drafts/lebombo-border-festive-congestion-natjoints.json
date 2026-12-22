@@ -1,0 +1,153 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "lebombo-border-festive-congestion-natjoints",
+    "title": "Lebombo Border Under Strain as Festive Traffic to Mozambique Nears Its Peak",
+    "description": "Lebombo recorded more than 22,000 traveller movements overnight, the BMA says, as NatJoints visits the border post. What travellers need to know.",
+    "category": "south-africa",
+    "topics": [
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The Lebombo border post between South Africa and Mozambique recorded more than 22,000 traveller movements overnight, the Border Management Authority (BMA) says, as festive traffic approaches its expected peak between 22 and 24 December."
+      },
+      {
+        "type": "paragraph",
+        "text": "A delegation from the National Joint Operational and Intelligence Structure (NatJoints) is visiting the port of entry on Tuesday 22 December to assess staffing, coordination between government departments and the border facilities."
+      },
+      {
+        "type": "quote",
+        "text": "We have been experiencing a high number of travellers, and we were a little bit overwhelmed, and as a result of that, a decision was made that we also need to bring immigration officers from the inspectorate of the Department of Home Affairs.",
+        "attribution": "Nkhuliseni Luvhengo, BMA assistant commissioner, speaking to EWN",
+        "url": "https://www.ewn.co.za/bma-eases-long-queues-at-some-of-sas-busiest-land-ports"
+      },
+      {
+        "type": "paragraph",
+        "text": "The BMA says extra staff and processing points have improved the flow at Lebombo, Beitbridge and other land ports, but volumes remain heavy. Beitbridge recorded nearly 16,000 movements in the latest 24-hour period."
+      },
+      {
+        "type": "heading",
+        "text": "People leaving without being processed"
+      },
+      {
+        "type": "paragraph",
+        "text": "eNCA reported on Tuesday that it had seen people leaving South Africa at Lebombo without being properly processed, as kilometres of traffic and limited staffing put pressure on border operations. Some were stopped by border officials, and members of the South African National Defence Force were deployed to vulnerable points along the border to prevent illegal crossings."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "Vjv1HIkPAf8",
+        "title": "Officials step up border security amid festive congestion at Lebombo",
+        "publisher": "eNCA",
+        "url": "https://www.youtube.com/watch?v=Vjv1HIkPAf8",
+        "channelUrl": "https://www.youtube.com/@encanews",
+        "relevance": "eNCA's report from Lebombo on festive congestion and the security deployment described in this story.",
+        "attribution": "Video: \"Officials step up border security amid festive congestion at Lebombo\" by eNCA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "How the pressure built"
+      },
+      {
+        "type": "paragraph",
+        "text": "Earlier in December, truck queues on the N4 towards Mozambique reportedly stretched for up to 40km, and drivers reported delays of 48 hours to five days, the Sowetan reported. BMA commissioner Michael Masiapato said the authority had added a processing point, deployed border guards alongside Cross-Border Road Transport Agency officials on the corridor, and agreed further measures with the South African Revenue Service to move cargo through the port."
+      },
+      {
+        "type": "paragraph",
+        "text": "Masiapato said Lebombo processed 30,150 people on Christmas Eve last year, more than Beitbridge, and that more Malawian travellers now use the Mozambique route instead of crossing directly through Beitbridge. The BMA expects daily volumes of about 25,000 travellers around 23 and 24 December."
+      },
+      {
+        "type": "heading",
+        "text": "Advice for travellers"
+      },
+      {
+        "type": "paragraph",
+        "text": "The BMA asks travellers to arrive early, make sure their documents are in order, allow extra time for processing and follow officials' instructions."
+      },
+      {
+        "type": "source",
+        "text": "EWN: BMA eases long queues at some of SA's busiest land ports (22 December 2026)",
+        "url": "https://www.ewn.co.za/bma-eases-long-queues-at-some-of-sas-busiest-land-ports"
+      },
+      {
+        "type": "source",
+        "text": "eNCA: Lebombo border security tightened as festive traffic surges (22 December 2026)",
+        "url": "https://www.enca.com/news-top-stories-videos/lebombo-border-security-tightened-festive-traffic-surges"
+      },
+      {
+        "type": "source",
+        "text": "Sowetan: Officials promise shorter queues at Lebombo border post (14 December 2026)",
+        "url": "https://www.sowetan.co.za/news/2026-12-14-officials-promise-shorter-queues-at-lebombo-border-post/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/lebombo-border-festive-congestion-natjoints.jpg",
+      "alt": "Traders' stalls and umbrellas line the EN4 road at Ressano Garcia, the Mozambican town on the other side of the Lebombo border, with trucks in the distance",
+      "creditText": "Ressano Garcia at the South Africa–Mozambique border, 2013, Raul Soler via Wikimedia Commons, CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Ressano_Garcia_(8663793684).jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "researchNotes": "Overnight movement figures, the NatJoints visit and the Luvhengo quote are from EWN (22 Dec). The unprocessed crossings and SANDF deployment are eNCA's own reporting (22 Dec) and are attributed to eNCA. Truck queue lengths, delays, Masiapato's measures, last year's Christmas Eve figure and the expected peak come from the Sowetan (14 Dec), which cites Masiapato's video message. Other outlets gave a shorter truck queue (about 15km) on a different day; the story attributes the 40km figure to the Sowetan's report. The NatJoints visit outcome was not known when this was prepared. Image is from 2013 and shows the Mozambican side of the border, not this week's queues.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Officials step up border security amid festive congestion at Lebombo",
+        "publisher": "eNCA",
+        "channelUrl": "https://www.youtube.com/@encanews",
+        "videoId": "Vjv1HIkPAf8",
+        "url": "https://www.youtube.com/watch?v=Vjv1HIkPAf8",
+        "relevance": "eNCA's report from Lebombo on festive congestion and the security deployment described in this story.",
+        "attribution": "Video: \"Officials step up border security amid festive congestion at Lebombo\" by eNCA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCI3RT5PGmdi1KVp9FG_CneA",
+        "uploaded": "2026-12-21",
+        "length": "1:51"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026 (sorted by upload date): Lebombo border festive; Lebombo border post queues; NATJOINTS Lebombo. Checked uploads by eNCA, SABC News and Newzroom Afrika."
+    ],
+    "rejectedCandidates": [
+      "SABC News, 'Lebombo Border | Festive traffic chaos as travellers head to Mozambique' (YvvRX0GnOw4): relevant and embeddable; eNCA's report was preferred because it covers the security deployment this story reports. Could be used instead.",
+      "Newzroom Afrika, 'NATJOINTS to visit Lebombo border post' (fnkCOvVTas0): relevant, but posted before the visit."
+    ],
+    "concerns": [
+      "eNCA's YouTube upload date (21 December, US Pacific time) is a day earlier than its web article (22 December, 07:30). Both refer to the same report."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "EWN: BMA eases long queues at some of SA's busiest land ports (22 December 2026)",
+      "url": "https://www.ewn.co.za/bma-eases-long-queues-at-some-of-sas-busiest-land-ports"
+    },
+    {
+      "title": "eNCA: Lebombo border security tightened as festive traffic surges (22 December 2026)",
+      "url": "https://www.enca.com/news-top-stories-videos/lebombo-border-security-tightened-festive-traffic-surges"
+    },
+    {
+      "title": "Sowetan: Officials promise shorter queues at Lebombo border post (14 December 2026)",
+      "url": "https://www.sowetan.co.za/news/2026-12-14-officials-promise-shorter-queues-at-lebombo-border-post/"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "r36-tzaneen-bus-crash-festive-road-deaths",
+    "title": "R36 Bus Crash Toll Rises to 16 as Festive Road Deaths Mount",
+    "description": "A bus and truck collision near Tzaneen has killed 16 people, the RTMC says, after a Pongola crash killed nine members of one family. What is known.",
+    "category": "south-africa",
+    "topics": [
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The death toll from Monday's collision between a bus and a truck on the R36 near Tzaneen in Limpopo has risen to 16, according to the Road Traffic Management Corporation (RTMC). Limpopo's provincial government first reported 14 dead and seven injured. SABC News later reported 16 dead and 19 injured."
+      },
+      {
+        "type": "paragraph",
+        "text": "The crash happened on the morning of Monday 21 December near Mokgolobotho in the Mopani District, on the stretch of the R36 between Tzaneen and Nkowankowa. According to the Limpopo government, a truck jackknifed in wet weather and the bus collided with it. The RTMC described it as a head-on collision. The RTMC and the police are investigating the cause."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "H9faMEwosJ8",
+        "title": "16 killed, 19 injured near Tzaneen, Limpopo",
+        "publisher": "SABC News",
+        "url": "https://www.youtube.com/watch?v=H9faMEwosJ8",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "relevance": "SABC News report from the R36 crash near Tzaneen that this story covers, with the updated toll of 16 dead.",
+        "attribution": "Video: \"16 killed, 19 injured near Tzaneen, Limpopo\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Three major crashes in two days"
+      },
+      {
+        "type": "paragraph",
+        "text": "The RTMC says at least 30 people have died in three major crashes in Limpopo, KwaZulu-Natal and the Free State since Sunday:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "R36, Limpopo: 16 dead after the bus and truck collision near Tzaneen.",
+          "N2 near Pongola, KwaZulu-Natal: nine members of the same family died in a head-on collision between a Toyota Fortuner and a truck at about 19:45 on Sunday 20 December. RTMC spokesperson Simon Zwane said they were travelling home after a traditional ceremony.",
+          "N1 near Koppies, Free State: the RTMC says five people died and eight were seriously injured when a bus overturned near the R723 off-ramp. News24 earlier reported four deaths and more than 30 injuries in an N1 bus crash near Kroonstad. The two sets of figures had not been reconciled when this story was prepared."
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "There is no destination worth risking your life or the lives of other people. Please respect the rules of the road, be mindful of other road users and never drive after consuming alcohol.",
+        "attribution": "Limpopo Premier Phophi Ramathuba, as reported by News24",
+        "url": "https://www.news24.com/southafrica/news/23-killed-in-separate-limpopo-and-kzn-crashes-as-festive-season-road-deaths-mount-20261221/"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ramathuba said she was concerned about the number of fatal crashes in the province since the start of the festive season, including recent crashes at Maphalle and Musina."
+      },
+      {
+        "type": "heading",
+        "text": "What the RTMC is asking drivers to do"
+      },
+      {
+        "type": "paragraph",
+        "text": "The RTMC expects traffic to rise sharply before Christmas as people travel for celebrations, weddings, initiation ceremonies and religious pilgrimages. Since its festive road safety campaign began on 1 December, the RTMC says authorities have stopped and checked more than 742,000 vehicles, issued 181,414 fines and arrested 4,721 road users. Of those arrests, 2,148 were for drunk driving, 44% of the total."
+      },
+      {
+        "type": "paragraph",
+        "text": "The corporation says its research shows that alcohol contributes to more than 27% of fatal crashes in South Africa. It asks motorists not to drive after drinking, to arrange other transport if they plan to drink, and not to carry passengers on the back of bakkies. Severe thunderstorms are forecast for KwaZulu-Natal, Mpumalanga, Gauteng and Limpopo, and drivers are asked to keep a safe following distance and adjust their speed to the weather."
+      },
+      {
+        "type": "source",
+        "text": "News24: 23 killed in separate Limpopo and KZN crashes as festive season road deaths mount (21 December 2026)",
+        "url": "https://www.news24.com/southafrica/news/23-killed-in-separate-limpopo-and-kzn-crashes-as-festive-season-road-deaths-mount-20261221/"
+      },
+      {
+        "type": "source",
+        "text": "The Citizen: RTMC sounds warning after 30 die in three road crashes (December 2026)",
+        "url": "https://citizen.co.za/news/rtmc-sounds-christmas-road-warning-after-people-die-major-crashes"
+      },
+      {
+        "type": "source",
+        "text": "eNCA: Limpopo bus crash kills 14 people, injures seven on R36 (21 December 2026)",
+        "url": "https://www.enca.com/news-top-stories/limpopo-bus-crash-kills-14-people-injures-seven-r36"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/r36-tzaneen-bus-crash-festive-road-deaths.jpg",
+      "alt": "An empty two-lane tarred road at dawn in Limpopo, lined with dark bush under a red and purple sky",
+      "creditText": "Dawn on the road to Kruger (road west of Pafuri Gate, Limpopo), Bernard Dupont via Wikimedia Commons, CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dawn_on_the_road_to_Kruger_..._(52772489263).jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "researchNotes": "Death tolls differ by source and time: the Limpopo government's first figure was 14 dead and 7 injured (News24, eNCA, 21 Dec); the RTMC (via The Citizen) and SABC News later gave 16, with SABC reporting 19 injured. The story leads with the RTMC's 16 and states the earlier figure. The Free State crash figures differ between the RTMC (5 dead, 8 seriously injured, near Koppies) and News24's earlier report (4 dead, 30+ injured, near Kroonstad); both are given and attributed. Enforcement figures and advice come from the RTMC statement reported by The Citizen. Recheck the toll on the day of approval. Image is illustrative: it shows a Limpopo road, not the crash site, and no crash scene is shown deliberately.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "16 killed, 19 injured near Tzaneen, Limpopo",
+        "publisher": "SABC News",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "videoId": "H9faMEwosJ8",
+        "url": "https://www.youtube.com/watch?v=H9faMEwosJ8",
+        "relevance": "SABC News report from the R36 crash near Tzaneen that this story covers, with the updated toll of 16 dead.",
+        "attribution": "Video: \"16 killed, 19 injured near Tzaneen, Limpopo\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+        "uploaded": "2026-12-21",
+        "length": "2:03"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026 (sorted by upload date): Limpopo R36 bus crash; R36 Tzaneen crash; Pongola N2 crash. Checked uploads by SABC News, eNCA, Newzroom Afrika and Radio 702."
+    ],
+    "rejectedCandidates": [
+      "SABC News, '14 killed in R36 crash between Tzaneen and Nkowankowa' (wIDdF10iWWM): earlier report with the superseded toll of 14; the later SABC report was preferred.",
+      "PMTV Lesotho, '16 DEAD IN HORROR R36 CRASH' (ikiRacs-ipw): not an established broadcaster, 2-second clip. Not used.",
+      "Newzroom Afrika, 'Nine family members were killed in a head-on collision in Pongola' (NGSOTXHxypY): relevant to the Pongola crash and embeddable; could be added as a second video if the editor wants one."
+    ],
+    "concerns": [
+      "The video's description mentions bodies found in nearby bushes; the editor should check the footage is suitable before approving."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "News24: 23 killed in separate Limpopo and KZN crashes as festive season road deaths mount (21 December 2026)",
+      "url": "https://www.news24.com/southafrica/news/23-killed-in-separate-limpopo-and-kzn-crashes-as-festive-season-road-deaths-mount-20261221/"
+    },
+    {
+      "title": "The Citizen: RTMC sounds warning after 30 die in three road crashes (December 2026)",
+      "url": "https://citizen.co.za/news/rtmc-sounds-christmas-road-warning-after-people-die-major-crashes"
+    },
+    {
+      "title": "eNCA: Limpopo bus crash kills 14 people, injures seven on R36 (21 December 2026)",
+      "url": "https://www.enca.com/news-top-stories/limpopo-bus-crash-kills-14-people-injures-seven-r36"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "mest-africa-invests-in-three-ai-startups",
+    "title": "MEST Africa Invests $300,000 in Three AI Startups From Its First AI Cohort",
+    "description": "MEST Africa has put $100,000 each into Omaya Care, Rodium AI and Afriklang at the end of its first year-long AI Startup Program. What each startup does.",
+    "category": "african-innovation",
+    "topics": [
+      "artificial-intelligence"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The Meltwater Entrepreneurial School of Technology (MEST), the Accra-based training programme and investor, has invested $300,000 in three African AI startups at the end of its first AI Startup Program. Each received $100,000 in pre-seed equity funding."
+      },
+      {
+        "type": "paragraph",
+        "text": "The year-long programme combined seven months of technical and business training with four months of incubation. It brought together 29 founders from West and East Africa, and seven AI ventures went on to incubation. Meltwater and MEST founder Jorn Lyseggen attended the final pitches and awarded the funding."
+      },
+      {
+        "type": "heading",
+        "text": "The three startups"
+      },
+      {
+        "type": "paragraph",
+        "text": "Omaya Care builds AI software for maternal healthcare, starting in Ghana. Its voice and WhatsApp assistant, Oma, checks in on patients during pregnancy and after birth, identifies risk factors and passes concerns to medical staff."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rodium AI offers developers access to more than 200 AI models through a single API, with local payment options including mobile money. MEST says it tackles barriers to model access, payment and software development across African markets."
+      },
+      {
+        "type": "paragraph",
+        "text": "Afriklang, with roots in Francophone West Africa, builds data infrastructure that supplies African-language training data to the global AI industry."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Artificial intelligence presents an unprecedented opportunity for African entrepreneurs to build world-class solutions tailored to regional needs while serving global markets,\" said Emily Fiagbedzi, the AI Startup Program's director. She said the programme's goal was to help founders \"build defensible commercial value using proprietary data, workflow integration, and deep domain expertise\"."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "LgxsnhEkChA",
+        "title": "MEST AI Startup Program Class of 2026 Graduation",
+        "publisher": "MEST Africa",
+        "url": "https://www.youtube.com/watch?v=LgxsnhEkChA",
+        "channelUrl": "https://www.youtube.com/@MESTghana",
+        "relevance": "MEST's own video of the graduation of the AI Startup Program Class of 2026, the cohort from which the three funded startups came.",
+        "attribution": "Video: \"MEST AI Startup Program Class of 2026 Graduation\" by MEST Africa, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pre-seed funding is the earliest stage of investment, usually to build a product and test whether customers will pay. The three choices show where MEST sees early openings for African AI: health services, the infrastructure developers need to use AI models, and training data in African languages."
+      },
+      {
+        "type": "paragraph",
+        "text": "MEST has not disclosed the size of the stakes it took. The other ventures in incubation were Skan Africa, DIGBA Technologies, Urbans Africa and CyberPlug."
+      },
+      {
+        "type": "source",
+        "text": "Techlabari (MEST announcement): Omaya Care, Rodium AI, and Afriklang each secure $100,000 in MEST Africa's first AI Startup Program (December 2026)",
+        "url": "https://techlabari.com/omaya-care-rodium-ai-and-afriklang-each-secure-100000-in-mest-africas-first-ai-startup-program/"
+      },
+      {
+        "type": "source",
+        "text": "3news: Startup Roundup, MEST puts US$300,000 into three AI startups (17 December 2026)",
+        "url": "https://3news.com/business/startups/startup-roundup-17-december-2026"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/mest-africa-invests-in-three-ai-startups.jpg",
+      "alt": "Students and developers working on laptops and desktop computers in a computer room at the University of Ghana, Legon, in 2007",
+      "creditText": "Technology developers at the University of Ghana, Legon, 2007, Paul Scott via Wikimedia Commons, CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Technology_developers_at_the_Universtiy_of_Ghana,_in_Legon,_Greater_Accra,_Ghana.jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "researchNotes": "Programme details, startup descriptions and the Fiagbedzi quote come from MEST's announcement as published by Techlabari. Reported announcement dates differ (12 and 14 December), so the story gives no exact date. The list of other incubated ventures and the undisclosed stakes come from secondary roundups found in search (3news, Wisevoter) and Techlabari's class list; the editor may want to confirm them with MEST. The 'Why it matters' section is analysis. The image is illustrative and from 2007: it does not show MEST or the funded founders, as the alt text says. A second independent source would strengthen this story.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "MEST AI Startup Program Class of 2026 Graduation",
+        "publisher": "MEST Africa",
+        "channelUrl": "https://www.youtube.com/@MESTghana",
+        "videoId": "LgxsnhEkChA",
+        "url": "https://www.youtube.com/watch?v=LgxsnhEkChA",
+        "relevance": "MEST's own video of the graduation of the AI Startup Program Class of 2026, the cohort from which the three funded startups came.",
+        "attribution": "Video: \"MEST AI Startup Program Class of 2026 Graduation\" by MEST Africa, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCFmd4fVRf_ZaRo2eJxomCSw",
+        "uploaded": "2026-08-18",
+        "length": "1:47"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: MEST Africa AI startups; MEST AI Startup Program investment; Omaya Care; Afriklang; Rodium AI. Checked MEST Africa's official channel."
+    ],
+    "rejectedCandidates": [
+      "MEST Africa, '2027 MEST AI Startup Program applications' videos: about the next intake, not this cohort."
+    ],
+    "concerns": [
+      "The video is from August 2026 and shows the cohort's graduation after the training phase, not the December investment announcement. No video of the investment announcement was found. The editor should decide whether this is relevant enough."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Techlabari (MEST announcement): Omaya Care, Rodium AI, and Afriklang each secure $100,000 in MEST Africa's first AI Startup Program (December 2026)",
+      "url": "https://techlabari.com/omaya-care-rodium-ai-and-afriklang-each-secure-100000-in-mest-africas-first-ai-startup-program/"
+    },
+    {
+      "title": "3news: Startup Roundup, MEST puts US$300,000 into three AI startups (17 December 2026)",
+      "url": "https://3news.com/business/startups/startup-roundup-17-december-2026"
+    }
+  ]
+}

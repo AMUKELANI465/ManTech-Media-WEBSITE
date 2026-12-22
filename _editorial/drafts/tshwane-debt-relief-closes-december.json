@@ -1,0 +1,149 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "tshwane-debt-relief-closes-december",
+    "title": "Tshwane's 70% Debt Write-Off Closes on 31 December: Who Qualifies",
+    "description": "The City of Tshwane's debt relief programme ends on 31 December. What residents and businesses must pay to qualify, and the walk-in centre dates.",
+    "category": "south-africa",
+    "topics": [
+      "business"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The City of Tshwane is urging residents and businesses with unpaid municipal accounts to apply for its debt relief programme before it closes on 31 December 2026. Qualifying customers can have up to 70% of older debt written off."
+      },
+      {
+        "type": "paragraph",
+        "text": "The programme has run since 1 July. The city will open dedicated walk-in centres from 28 to 31 December, spokesperson Oarabile Motabogi told EWN."
+      },
+      {
+        "type": "heading",
+        "text": "Who qualifies, and what you must pay"
+      },
+      {
+        "type": "paragraph",
+        "text": "Residential customers must first settle their accounts for the last 12 months. They then qualify for a 70% write-off on debt older than a year. Businesses must settle their accounts for the last 24 months to qualify for the same 70% reduction on debt older than two years."
+      },
+      {
+        "type": "paragraph",
+        "text": "Residential and business customers who settle their outstanding principal debt in full can also have all accumulated interest written off, EWN reported."
+      },
+      {
+        "type": "paragraph",
+        "text": "Registered indigent and child-headed households can have 100% of their municipal debt written off, the city says. They pay only for use above the free basic electricity and water allowances. For families of a deceased account holder, debt older than two years may be written off, with only the last two years to be settled, subject to the right documents."
+      },
+      {
+        "type": "paragraph",
+        "text": "The remaining balance can be paid through flexible repayment arrangements, the city says. Customers who keep their accounts up to date get a 25% discount at selected city facilities, such as parks, swimming pools and the zoo."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "a3HZprS8tj0",
+        "title": "City of Tshwane offers a deal to indebted customers",
+        "publisher": "Newzroom Afrika",
+        "url": "https://www.youtube.com/watch?v=a3HZprS8tj0",
+        "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+        "relevance": "Newzroom Afrika interview with Tshwane finance MMC Joel Masilela about the debt write-off offer this story explains.",
+        "attribution": "Video: \"City of Tshwane offers a deal to indebted customers\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why the city is doing this"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tshwane's finance MMC, Joel Masilela, told Newzroom Afrika that the city wants to increase its revenue from unpaid rates and taxes. Municipal debt is a national concern: Gauteng metros owe Eskom billions, and EWN reports that Ekurhuleni recently paid R1.5 billion towards an R8 billion Eskom debt."
+      },
+      {
+        "type": "heading",
+        "text": "A warning about scams"
+      },
+      {
+        "type": "paragraph",
+        "text": "The city has previously warned that the programme is free. Anyone asking for a fee to arrange a write-off is not acting for the city. Apply at a municipal office or through the city's official channels."
+      },
+      {
+        "type": "source",
+        "text": "City of Tshwane: City of Tshwane gives residents and businesses a fresh start through Debt Relief Programme (2026)",
+        "url": "https://www.tshwane.gov.za/?p=102175"
+      },
+      {
+        "type": "source",
+        "text": "EWN: Tshwane urges residents and businesses to claim up to 70% debt write-off before festive deadline (22 December 2026)",
+        "url": "https://www.ewn.co.za/the-city-of-tshwane-is-urging-residents-and-businesses-with-outstanding-municipal-accounts-to-take-advantage-of-its-festive-debt-relief-programme-before-it-closes-at-the-end-of-this-month"
+      },
+      {
+        "type": "source",
+        "text": "The Citizen (Rekord): Scammers exploit debt relief programme, metro warns (28 July 2026)",
+        "url": "https://www.citizen.co.za/rekord/news-headlines/2026/07/28/scammers-exploit-debt-relief-programme-metro-warns/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/tshwane-debt-relief-closes-december.jpg",
+      "alt": "Pretoria City Hall, a sandstone building with a domed clock tower, behind statues and flowering pink trees",
+      "creditText": "Pretoria City Hall, 2013, Leo za1 via Wikimedia Commons, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Old_Pretoria_City_Hall-003.jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "researchNotes": "Programme terms come from the City of Tshwane's own page (programme 1 July to 31 December 2026) and EWN's 22 December report, which gives the 12-month and 24-month conditions and the Motabogi quote. The 'Festive Bonanza' write-off figures come from EWN; the city's page describes the programme in more general terms. The Masilela point is from Newzroom Afrika's video description. The scam warning is from the city's earlier warning reported by Rekord (July 2026), found in search; the editor may want to confirm it is still current. The Ekurhuleni figure is EWN's. Not financial advice: readers should check their own account with the city.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "City of Tshwane offers a deal to indebted customers",
+        "publisher": "Newzroom Afrika",
+        "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+        "videoId": "a3HZprS8tj0",
+        "url": "https://www.youtube.com/watch?v=a3HZprS8tj0",
+        "relevance": "Newzroom Afrika interview with Tshwane finance MMC Joel Masilela about the debt write-off offer this story explains.",
+        "attribution": "Video: \"City of Tshwane offers a deal to indebted customers\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCQMML3hAsx-Mz9j9ZN0tThQ",
+        "uploaded": "2026-12-21",
+        "length": "13:44"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: Tshwane debt relief incentive; City of Tshwane debt write-off. Checked Newzroom Afrika, SABC News, eNCA and the City of Tshwane's channel."
+    ],
+    "rejectedCandidates": [
+      "City of Tshwane, 'Media briefing on the Debt Relief Programme, 18 March 2025' (pkOwF4LUqpg): official, but about an earlier programme with different terms.",
+      "SABC News and eNCA items found were one to four years old."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "City of Tshwane: City of Tshwane gives residents and businesses a fresh start through Debt Relief Programme (2026)",
+      "url": "https://www.tshwane.gov.za/?p=102175"
+    },
+    {
+      "title": "EWN: Tshwane urges residents and businesses to claim up to 70% debt write-off before festive deadline (22 December 2026)",
+      "url": "https://www.ewn.co.za/the-city-of-tshwane-is-urging-residents-and-businesses-with-outstanding-municipal-accounts-to-take-advantage-of-its-festive-debt-relief-programme-before-it-closes-at-the-end-of-this-month"
+    },
+    {
+      "title": "The Citizen (Rekord): Scammers exploit debt relief programme, metro warns (28 July 2026)",
+      "url": "https://www.citizen.co.za/rekord/news-headlines/2026/07/28/scammers-exploit-debt-relief-programme-metro-warns/"
+    }
+  ]
+}

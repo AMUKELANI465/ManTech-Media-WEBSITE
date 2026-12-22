@@ -1,0 +1,140 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "pirates-retain-carling-knockout-beat-chiefs",
+    "title": "Mbuthuma Double as Pirates Beat Chiefs 3-1 to Retain the Carling Knockout",
+    "description": "Orlando Pirates beat Kaizer Chiefs 3-1 in Durban to win the Carling Knockout for a second year running, with Yanela Mbuthuma scoring twice.",
+    "category": "south-african-football",
+    "topics": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Orlando Pirates retained the Carling Knockout, beating Kaizer Chiefs 3-1 in the final at Moses Mabhida Stadium in Durban on Saturday 12 December. Striker Yanela Mbuthuma scored twice and set up the third."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is Pirates' second successive Carling Knockout title and their third League Cup overall, after 2011 and 2025, SuperSport reported. Chiefs hold the record of 13 League Cup titles but have not won one since 2010."
+      },
+      {
+        "type": "heading",
+        "text": "How the final unfolded"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pirates led after five minutes. Chiefs defender Rushwin Dortley's back-pass fell short of goalkeeper Brandon Petersen, and Mbuthuma ran clear to score. Ten minutes later Petersen tipped away a long-range curling shot from Thalente Mbatha that looked headed for the top corner."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chiefs levelled in the 29th minute. Kamogelo Sebelebele tripped Pule Mmodi in the box, and Wandile Duba scored the penalty, his fifth goal in this season's competition, SuperSport reported."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pirates went ahead again ten minutes into the second half, when Sebelebele drove in from the right and found Mbuthuma, who scored with a low shot on the half-turn from a tight angle. Chiefs came close to a second equaliser in the 66th minute, when Mfundo Vilakazi's long-range shot clipped the outside of the post."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mbuthuma then turned provider, crossing for Tshepang Moremi to make it 3-1. IOL gives the goal in the 72nd minute and SuperSport in the 73rd."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "wv6M1I-ZN9Q",
+        "title": "Trophy lift and medals | Carling Knockout Final 2026",
+        "publisher": "SuperSport",
+        "url": "https://www.youtube.com/watch?v=wv6M1I-ZN9Q",
+        "channelUrl": "https://www.youtube.com/@supersport",
+        "relevance": "SuperSport's official footage of Orlando Pirates lifting the Carling Knockout trophy after the final this story reports.",
+        "attribution": "Video: \"Trophy lift and medals | Carling Knockout Final 2026\" by SuperSport, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What it means"
+      },
+      {
+        "type": "paragraph",
+        "text": "For coach Abdeslam Ouaddou, the cup follows the domestic treble Pirates won last season, IOL noted. It also gave Pirates some revenge at the same ground where Chiefs beat them in the 2024 Nedbank Cup final."
+      },
+      {
+        "type": "paragraph",
+        "text": "IOL noted that Pirates' surprise selection of Makhehleni Makhaula in midfield struggled against Chiefs' sharper attacking play in the first half, before Pirates took control after the break."
+      },
+      {
+        "type": "paragraph",
+        "text": "For Chiefs, it is another cup-final defeat against their biggest rivals, and the wait for a first League Cup title since 2010 goes on."
+      },
+      {
+        "type": "source",
+        "text": "SuperSport: Pirates down Chiefs to claim Carling Knockout glory (12 December 2026)",
+        "url": "https://supersport.com/football/news/a654f41d-c8d1-4769-afd9-7198ceef868a/pirates-down-chiefs-to-claim-carling-knockout-glory"
+      },
+      {
+        "type": "source",
+        "text": "IOL: Mbuthuma brace helps Orlando Pirates beat Kaizer Chiefs 3-1 in Carling Knockout final (12 December 2026)",
+        "url": "https://iol.co.za/sport/soccer/psl/2026-12-12-mbuthuma-sinks-kaizer-chiefs-as-orlando-pirates-defend-carling-knockout-crown/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/pirates-retain-carling-knockout-beat-chiefs.jpg",
+      "alt": "Inside Moses Mabhida Stadium in Durban on a sunny day, showing blue and orange seats, the pitch and the stadium's arch, seen from the arch swing",
+      "creditText": "Moses Mabhida Stadium, Durban, 2015, South African Tourism via Wikimedia Commons, CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Moses_Mabhida_Stadium,_Durban,_KwaZulu-Natal,_South_Africa_(19890567824).jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "researchNotes": "Result, goal sequence and title history come from SuperSport's report; the 72nd-minute timing, the Ouaddou treble note and the 2024 Nedbank Cup context from IOL. The two disagree on Moremi's minute (72' IOL, 73' SuperSport), which the story states. The final was on 12 December, so this is a follow-up to the live preview story 'Chiefs and Pirates Meet in a Durban Cup Final as Sundowns Lead the League'. The editor may prefer to add the result there instead. The image shows the venue, not the final.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Trophy lift and medals | Carling Knockout Final 2026",
+        "publisher": "SuperSport",
+        "channelUrl": "https://www.youtube.com/@supersport",
+        "videoId": "wv6M1I-ZN9Q",
+        "url": "https://www.youtube.com/watch?v=wv6M1I-ZN9Q",
+        "relevance": "SuperSport's official footage of Orlando Pirates lifting the Carling Knockout trophy after the final this story reports.",
+        "attribution": "Video: \"Trophy lift and medals | Carling Knockout Final 2026\" by SuperSport, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCZH6G3Z5XINU6r92QN1l5Lw",
+        "uploaded": "2026-12-12",
+        "length": "5:27"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: Pirates Chiefs Carling Knockout final highlights 2026; SuperSport Carling Knockout final. Checked SuperSport and the clubs' channels."
+    ],
+    "rejectedCandidates": [
+      "Many full-match and goal highlight uploads by channels such as NTOKOTO, Diski Premiership, RILINDE SPORTS MEDIA, Full Match and Diski Tube, and Ekazi: unofficial re-uploads of broadcast footage. Not used.",
+      "SuperSport, 'Half-Time Analysis | Carling Knockout Final 2026' (tHVtyYDoAGA): official but covers only the first half."
+    ],
+    "concerns": [
+      "No official goal highlights from SuperSport were found; the trophy-lift video shows the presentation, not the goals."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "SuperSport: Pirates down Chiefs to claim Carling Knockout glory (12 December 2026)",
+      "url": "https://supersport.com/football/news/a654f41d-c8d1-4769-afd9-7198ceef868a/pirates-down-chiefs-to-claim-carling-knockout-glory"
+    },
+    {
+      "title": "IOL: Mbuthuma brace helps Orlando Pirates beat Kaizer Chiefs 3-1 in Carling Knockout final (12 December 2026)",
+      "url": "https://iol.co.za/sport/soccer/psl/2026-12-12-mbuthuma-sinks-kaizer-chiefs-as-orlando-pirates-defend-carling-knockout-crown/"
+    }
+  ]
+}

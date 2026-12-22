@@ -1,0 +1,128 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "origin-enterprises-jse-listing",
+    "title": "Origin Enterprises Lists on the JSE at R3.12bn Without Raising Any Capital",
+    "description": "Origin Enterprises listed on the JSE Main Board at R8 a share, the exchange's fourth new listing of 2026. What the company owns and what it plans.",
+    "category": "business",
+    "topics": [
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Origin Enterprises listed on the General Segment of the JSE's Main Board on Friday 11 December at R8 a share, giving it an initial market value of R3.12 billion. The listing was by introduction: no new shares were sold and no capital was raised."
+      },
+      {
+        "type": "paragraph",
+        "text": "Patrycja Kula-Verster, the JSE's equity origination manager, told The National it was the fourth new listing on the exchange this year and the first South African company to list in 12 months."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "QjgJ1I932VU",
+        "title": "WATCH: Origin Enterprises makes its JSE debut",
+        "publisher": "BusinessDayTV",
+        "url": "https://www.youtube.com/watch?v=QjgJ1I932VU",
+        "channelUrl": "https://www.youtube.com/@BusinessDayTelevision",
+        "relevance": "Business Day TV interview with Origin director Ryan Shayne about the JSE listing this story covers.",
+        "attribution": "Video: \"WATCH: Origin Enterprises makes its JSE debut\" by BusinessDayTV, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What Origin owns"
+      },
+      {
+        "type": "paragraph",
+        "text": "For now, Origin has one operating business: Taigan M-Stretch, a Johannesburg manufacturer of multilayered plastic stretch film used to wrap pallets for the beverage, milling and logistics sectors. The National reports annualised revenue of about R200 million for the business."
+      },
+      {
+        "type": "paragraph",
+        "text": "Origin was formed in August 2026 as the listed company. Its owners had assembled a portfolio of consumer, retail, wholesale, manufacturing and property businesses through a group called Blue Vale, but delays caused by the group's structure and the need to restate three years of financial statements under full IFRS led them to restructure, with Taigan M-Stretch as the starting point."
+      },
+      {
+        "type": "heading",
+        "text": "The plan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Director Ryan Shayne told The National that the listing is a platform for acquiring stable, cash-generating businesses and growing them, possibly using Origin's shares to help pay for acquisitions. The company says it is looking for majority stakes in established businesses with a proven track record."
+      },
+      {
+        "type": "paragraph",
+        "text": "The shares are tightly held. The controlling shareholder, East Anglo, owns 70.04%, and 120 public shareholders hold 10.38%, just above the JSE's 10% minimum free float. Shayne said he expects trading to increase as the company grows."
+      },
+      {
+        "type": "source",
+        "text": "The National: Origin Enterprises lists on JSE at R3.12bn valuation (14 December 2026)",
+        "url": "https://thenational.co.za/news/2026-12-14-origin-enterprises-lists-on-jse-at-r3-12bn-valuation/"
+      },
+      {
+        "type": "source",
+        "text": "Origin Enterprises: company website",
+        "url": "https://www.originenterprises.co.za/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/origin-enterprises-jse-listing.jpg",
+      "alt": "The curved glass Johannesburg Stock Exchange building in Sandton, with the JSE logo near the top, seen from the Exchange Square entrance between stone office blocks",
+      "creditText": "Johannesburg Stock Exchange building, 2007, Andres de Wet via Wikimedia Commons, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Johannesburg_Stock_Exchange.jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "researchNotes": "Facts come from The National's report (14 Dec), which cites the JSE and Origin's pre-listing statement, and from Business Day TV's interview description. The listing was on 11 December, so this is about 11 days old; the editor may prefer a fresher business story. Origin's pre-listing statement also makes claims about the founders' track record (four billion-rand businesses, 75 acquisitions); these are company claims and were left out. The image is from 2007.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "WATCH: Origin Enterprises makes its JSE debut",
+        "publisher": "BusinessDayTV",
+        "channelUrl": "https://www.youtube.com/@BusinessDayTelevision",
+        "videoId": "QjgJ1I932VU",
+        "url": "https://www.youtube.com/watch?v=QjgJ1I932VU",
+        "relevance": "Business Day TV interview with Origin director Ryan Shayne about the JSE listing this story covers.",
+        "attribution": "Video: \"WATCH: Origin Enterprises makes its JSE debut\" by BusinessDayTV, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UC0zNxSWbEEivYccTaV_ebdQ",
+        "uploaded": "2026-12-18",
+        "length": "7:27"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: Origin Enterprises JSE. Checked BusinessDayTV, the JSE's own channel and CNBC Africa."
+    ],
+    "rejectedCandidates": [
+      "JSE, 'Origin Enterprises lists on our Main Board this morning' (G66b-HMirzw): official 24-minute listing ceremony stream, embeddable; a possible alternative.",
+      "The Money Maze, Frontier Africa Reports, Arise News: smaller channels or not the original publisher. Not used."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "The National: Origin Enterprises lists on JSE at R3.12bn valuation (14 December 2026)",
+      "url": "https://thenational.co.za/news/2026-12-14-origin-enterprises-lists-on-jse-at-r3-12bn-valuation/"
+    },
+    {
+      "title": "Origin Enterprises: company website",
+      "url": "https://www.originenterprises.co.za/"
+    }
+  ]
+}

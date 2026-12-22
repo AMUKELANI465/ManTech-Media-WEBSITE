@@ -1,0 +1,151 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "us-congress-passes-ai-chip-export-controls",
+    "title": "US Congress Passes AI Chip Export Controls Aimed at China",
+    "description": "The US House voted 331-0 for a package of AI chip export controls a day after the Senate. What the bill does, and why Nvidia is at the centre of it.",
+    "category": "artificial-intelligence",
+    "topics": [
+      "business"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The US House of Representatives voted 331-0 on Monday 21 December to pass a package of export controls on advanced AI chips and chipmaking equipment, a day after the Senate passed it by unanimous consent. The bill now goes to President Donald Trump to be signed into law."
+      },
+      {
+        "type": "paragraph",
+        "text": "The package, introduced in the Senate by Tom Cotton as the Export Controls Modernization Act (S. 6088), combines measures that had been included in the annual defence bill, which has stalled. Supporters moved them as a separate bill to pass them before the holiday recess."
+      },
+      {
+        "type": "heading",
+        "text": "What the bill does"
+      },
+      {
+        "type": "paragraph",
+        "text": "The bill brings together three main measures. The first, the AI OVERWATCH Act, requires the Commerce Department's Bureau of Industry and Security to require licences for exports of certain powerful AI chips to countries of concern, including China, and to notify Congress. Roll Call reports that the final text applies a \"presumption of denial\" to those chips rather than an outright ban, which Commerce could waive."
+      },
+      {
+        "type": "paragraph",
+        "text": "The second, the Chip Security Act, requires location-tracking or similar security mechanisms on export-controlled AI chips, to help detect smuggling. The third, the MATCH Act, aims to align US controls on chipmaking equipment with allied suppliers, so that Chinese companies cannot buy from other countries what they are barred from buying from the US."
+      },
+      {
+        "type": "paragraph",
+        "text": "SiliconANGLE reports that the package also includes Senator Dave McCormick's Remote Access Security Act, which would extend export controls to remote access to controlled technology."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "J4cGF7ZmTjE",
+        "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
+        "publisher": "NBC News",
+        "url": "https://www.youtube.com/watch?v=J4cGF7ZmTjE",
+        "channelUrl": "https://www.youtube.com/@NBCNews",
+        "relevance": "NBC News report on the House vote that sent this export-control package to the president, as this story covers.",
+        "attribution": "Video: \"House passes bill to curb AI chip smuggling amid Nvidia probe\" by NBC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why now"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pressure for the bill grew after congressional hearings on the smuggling of Nvidia chips to China. Nvidia chief executive Jensen Huang acknowledged to the Senate Banking Committee on 3 December that computers containing Nvidia chips had been smuggled into China, but denied that the company knowingly broke export controls, SiliconANGLE reported. A Singapore-based Nvidia customer is under investigation by US prosecutors over possible smuggling and denies wrongdoing."
+      },
+      {
+        "type": "quote",
+        "text": "These export controls make sure that China can't buy the best chips, that they can't steal or smuggle them because we know where they go, and that they can't remotely access chips.",
+        "attribution": "Brian Mast, chair of the House Foreign Affairs Committee, as reported by Roll Call",
+        "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+      },
+      {
+        "type": "heading",
+        "text": "Objections from allies"
+      },
+      {
+        "type": "paragraph",
+        "text": "The MATCH Act has drawn criticism from Europe. NBC News reported that the European Union said it \"regrets\" the measure's approval, arguing that extraterritorial export controls are not an appropriate approach between close partners. The Netherlands, home of chip equipment maker ASML, has lobbied against it."
+      },
+      {
+        "type": "source",
+        "text": "NBC News: House passes AI chip export restrictions, sending bill to Trump's desk (21 December 2026)",
+        "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+      },
+      {
+        "type": "source",
+        "text": "Roll Call: Chips export package cleared for Trump's signature (21 December 2026)",
+        "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+      },
+      {
+        "type": "source",
+        "text": "SiliconANGLE: Senate passes AI chip export control package after hearings on Nvidia chip smuggling (20 December 2026)",
+        "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/us-congress-passes-ai-chip-export-controls.jpg",
+      "alt": "The east front of the United States Capitol in Washington at dusk, with its dome lit up",
+      "creditText": "US Capitol at dusk, 2013, Martin Falbisoner via Wikimedia Commons, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "researchNotes": "Vote count, timing and the three main parts come from NBC News and Roll Call; the 'presumption of denial' detail and the Mast quote from Roll Call; the bill number, Remote Access Security Act and Huang's testimony from SiliconANGLE; the EU reaction from NBC News. Some outlets (Reuters via other publications) describe the bill as banning sales of Nvidia's Blackwell chips to China; Roll Call's reading of the final text is a licence requirement with a presumption of denial, so the story uses Roll Call's description and attributes it. Coverage of the Nvidia matter includes claims about Huang's private life; they are not relevant to the bill and are left out. Whether Trump will sign was not confirmed when this was prepared.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "House passes bill to curb AI chip smuggling amid Nvidia probe",
+        "publisher": "NBC News",
+        "channelUrl": "https://www.youtube.com/@NBCNews",
+        "videoId": "J4cGF7ZmTjE",
+        "url": "https://www.youtube.com/watch?v=J4cGF7ZmTjE",
+        "relevance": "NBC News report on the House vote that sent this export-control package to the president, as this story covers.",
+        "attribution": "Video: \"House passes bill to curb AI chip smuggling amid Nvidia probe\" by NBC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
+        "uploaded": "2026-12-21",
+        "length": "2:57"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026 (sorted by upload date): Senate chip export bill Nvidia China; House passes chip export controls. Checked NBC News, FRANCE 24 English and Bloomberg."
+    ],
+    "rejectedCandidates": [
+      "FRANCE 24 English, 'US Senate passes AI chip export control bill in wake of Nvidia scandal' (i4pppusTcxA): relevant and embeddable, but covers only the Senate vote.",
+      "The News Grandpa, The Policy Journal, MIRROR NOW: not established broadcasters or commentary channels. Not used."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "NBC News: House passes AI chip export restrictions, sending bill to Trump's desk (21 December 2026)",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+    },
+    {
+      "title": "Roll Call: Chips export package cleared for Trump's signature (21 December 2026)",
+      "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+    },
+    {
+      "title": "SiliconANGLE: Senate passes AI chip export control package after hearings on Nvidia chip smuggling (20 December 2026)",
+      "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    }
+  ]
+}

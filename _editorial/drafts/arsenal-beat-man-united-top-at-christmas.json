@@ -1,0 +1,136 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "arsenal-beat-man-united-top-at-christmas",
+    "title": "Arsenal Hold Off Manchester United 3-2 to Stay Top at Christmas",
+    "description": "Arsenal beat United 3-2 at the Emirates to go six points clear, leaving United bottom of the Premier League at Christmas for the first time since 1936.",
+    "category": "premier-league",
+    "topics": [],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Arsenal beat Manchester United 3-2 at the Emirates Stadium on Sunday 20 December, restoring their six-point lead over second-placed Manchester City and leaving United bottom of the Premier League at Christmas."
+      },
+      {
+        "type": "paragraph",
+        "text": "According to Sky Sports, it is the first time United have been bottom at Christmas since 1936, and only the third time in their history. They are a point behind Ipswich Town and Crystal Palace."
+      },
+      {
+        "type": "heading",
+        "text": "How the goals came"
+      },
+      {
+        "type": "paragraph",
+        "text": "Christos Tzolis gave Arsenal the lead with a well-taken first goal for the club, and Piero Hincapié doubled it with a diving header from Ben White's cross."
+      },
+      {
+        "type": "paragraph",
+        "text": "United were handed a way back just before half-time. Referee Jarred Gillett ruled that Gabriel Magalhães had held Harry Maguire, VAR agreed, and Bruno Fernandes scored the penalty in stoppage time. Sky Sports called the decision harsh."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kai Havertz restored the two-goal lead soon after the break, again from a White assist, but Fernandes struck again from Marcus Rashford's cross to make it 3-2 and set up a nervous finish."
+      },
+      {
+        "type": "paragraph",
+        "text": "United were the better side after the break, with nine shots to Arsenal's two, Sky Sports reported. Diogo Dalot hit the post and Fernandes fired narrowly wide as he chased a hat-trick, but Arsenal held on despite what Sky Sports called a sloppy second-half display."
+      },
+      {
+        "type": "paragraph",
+        "text": "The crowd at the Emirates was 60,259."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "hojn3cC4MvQ",
+        "title": "Arsenal 3-2 Man Utd | Extended Highlights | Premier League",
+        "publisher": "Manchester United",
+        "url": "https://www.youtube.com/watch?v=hojn3cC4MvQ",
+        "channelUrl": "https://www.youtube.com/@manutd",
+        "relevance": "Manchester United's official extended highlights of the match this story reports.",
+        "attribution": "Video: \"Arsenal 3-2 Man Utd | Extended Highlights | Premier League\" by Manchester United, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What it means"
+      },
+      {
+        "type": "paragraph",
+        "text": "Arsenal will be top on Christmas Day for the fourth time in the last five Premier League seasons. For Mauricio Pochettino's United, the history is less comforting: Sky Sports notes that 10 of the last 11 teams bottom of the Premier League at Christmas went on to be relegated. That is a trend, not a prediction, and more than half the season remains."
+      },
+      {
+        "type": "source",
+        "text": "Sky Sports: Arsenal 3-2 Man Utd match report (20 December 2026)",
+        "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+      },
+      {
+        "type": "source",
+        "text": "ESPN: Arsenal 3-2 Man Utd (20 December 2026), match page",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/arsenal-beat-man-united-top-at-christmas.jpg",
+      "alt": "The outside of the Emirates Stadium in north London under a blue sky",
+      "creditText": "Emirates Stadium, London, 2022, Arne Müseler via Wikimedia Commons, CC BY-SA 3.0 DE",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY-SA 3.0 DE",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    },
+    "researchNotes": "Match facts, the table position, the historical notes (1930, 1936, bottom at Christmas) and the second-half shot count come from Sky Sports' match report. Sources disagree on the minute of Fernandes' second goal (Sky Sports and Manchester United: 53'; ESPN: 52'), so the story gives no minute. ESPN's match page was used to check the scorers. The 'harsh' description of the penalty is Sky Sports' and is attributed. Check the league table on the day of approval. Arsenal's own YouTube highlights (Fj83CVU-wnY) returned oEmbed 401 (embedding disabled), so Manchester United's official upload is used.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Arsenal 3-2 Man Utd | Extended Highlights | Premier League",
+        "publisher": "Manchester United",
+        "channelUrl": "https://www.youtube.com/@manutd",
+        "videoId": "hojn3cC4MvQ",
+        "url": "https://www.youtube.com/watch?v=hojn3cC4MvQ",
+        "relevance": "Manchester United's official extended highlights of the match this story reports.",
+        "attribution": "Video: \"Arsenal 3-2 Man Utd | Extended Highlights | Premier League\" by Manchester United, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UC6yW44UGJJBvYTlfC7CRg2Q",
+        "uploaded": "2026-12-21",
+        "length": "9:55"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: Arsenal Manchester United highlights 3-2. Checked the official Arsenal and Manchester United channels."
+    ],
+    "rejectedCandidates": [
+      "Arsenal, 'TOP OF THE LEAGUE AT CHRISTMAS | Arsenal vs Manchester United (3-2)' (Fj83CVU-wnY): official, but oEmbed returned 401, so embedding is disabled. Not used.",
+      "Arsenal, extended highlights (RLaeXE1EaGE): not checked after the shorter Arsenal clip proved non-embeddable; the editor may prefer it if embedding is enabled."
+    ],
+    "concerns": [
+      "Highlights may not be viewable in every country; the desk's video check confirms availability."
+    ],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Sky Sports: Arsenal 3-2 Man Utd match report (20 December 2026)",
+      "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+    },
+    {
+      "title": "ESPN: Arsenal 3-2 Man Utd (20 December 2026), match page",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-22",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "psg-beat-sundowns-intercontinental-cup-final",
+    "title": "PSG Beat Mamelodi Sundowns 2-0 to Retain the FIFA Intercontinental Cup",
+    "description": "Sundowns reached the FIFA Intercontinental Cup final by beating Al-Ahli and Palmeiras, but lost 2-0 to Paris Saint-Germain in Qatar.",
+    "category": "african-football",
+    "topics": [
+      "south-african-football"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Mamelodi Sundowns' run in the FIFA Intercontinental Cup ended in the final, as Paris Saint-Germain won 2-0 at the Ahmad bin Ali Stadium in Qatar on Wednesday 16 December to win the trophy for the second year running."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sundowns reached the final by knocking out Saudi side Al-Ahli and then beating Copa Libertadores winners Palmeiras on penalties, Goal reported. PSG, the European champions, went straight into the final."
+      },
+      {
+        "type": "heading",
+        "text": "How the final was won"
+      },
+      {
+        "type": "paragraph",
+        "text": "PSG controlled much of the match. They took the lead just before half-time: Senny Mayulu played a one-two with Nuno Mendes, and Mendes set up Ferran Torres to score. Kick Off gives the goal at 43 minutes and Goal at 44."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sundowns' best chance came after the hour, when Thabang Matuludi broke clear and forced PSG goalkeeper Matvey Safonov into a save. At the other end, Ronwen Williams kept Sundowns in the match, including with a save from a curling shot by Mendes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Substitute Quentin Ndjantou settled it in the 87th minute with a solo run and a low finish that went in off the post. Goal said Williams was at fault for the goal."
+      },
+      {
+        "type": "paragraph",
+        "text": "PSG's Vitinha was named player of the match and the tournament's best player. Goal noted that PSG are national, European and world champions for the second year running, following AC Milan under Arrigo Sacchi and Real Madrid under Zinedine Zidane."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "nk832jDMHfI",
+        "title": "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026",
+        "publisher": "FIFA",
+        "url": "https://www.youtube.com/watch?v=nk832jDMHfI",
+        "channelUrl": "https://www.youtube.com/@fifa",
+        "relevance": "FIFA's official highlights of the final this story reports.",
+        "attribution": "Video: \"Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026\" by FIFA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What it means for Sundowns"
+      },
+      {
+        "type": "paragraph",
+        "text": "Reaching the final of a FIFA club competition, after beating the South American champions, is a significant result for a South African club, even in defeat. Miguel Cardoso's side now return to the Betway Premiership title race."
+      },
+      {
+        "type": "source",
+        "text": "Goal: Paris Saint-Germain win FIFA Intercontinental Cup with 2-0 final victory over Mamelodi Sundowns (16 December 2026)",
+        "url": "https://www.goal.com/en/news/paris-saint-germain-win-fifa-intercontinental-cup-with-2-0-final-victory-over-mamelodi-sundowns/blt431a086c3c363219"
+      },
+      {
+        "type": "source",
+        "text": "Kick Off: Valiant Sundowns fall short against champions PSG (16 December 2026)",
+        "url": "https://www.kickoff.com/psl/mamelodi-sundowns/fifa-intercontinental-cup-match-report-paris-saint-germain-v-mamelodi-sundowns-16-december-2026"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/psg-beat-sundowns-intercontinental-cup-final.jpg",
+      "alt": "Mamelodi Sundowns players in blue and yellow kit celebrating a goal together during a 2023 pre-season friendly in the Netherlands",
+      "creditText": "Go Ahead Eagles v Mamelodi Sundowns, Twello, July 2023, Carlo Bruil Fotografie via Wikimedia Commons, CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Mamelodi_Sundowns_FC_-_53065960366.jpg",
+      "rights": "creative-commons",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "researchNotes": "Result, venue, scorers, Sundowns' route to the final, the player-of-the-match award and the manager's name come from Goal's report; match incidents from Kick Off's report. Sources differ on Torres' goal minute (43' Kick Off, 44' Goal), which the story states. Kick Off says Percy Tau went off injured early and was replaced by Arthur Sales; Goal's line-up says Sales replaced Lorenzo Allende in the 19th minute. Because of that conflict, the substitution is left out. Sales was later reported to be in intensive care after a training accident; the club asked for privacy, and this story does not cover it. FIFA's own match report page could not be read by the research tools, so it is not cited. The final paragraph is analysis. The image is from a 2023 friendly, not the final.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026",
+        "publisher": "FIFA",
+        "channelUrl": "https://www.youtube.com/@fifa",
+        "videoId": "nk832jDMHfI",
+        "url": "https://www.youtube.com/watch?v=nk832jDMHfI",
+        "relevance": "FIFA's official highlights of the final this story reports.",
+        "attribution": "Video: \"Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026\" by FIFA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-22",
+        "embeddingEnabled": true,
+        "channelId": "UCpcTrCXblq78GZrTUTLWeBw",
+        "uploaded": "2026-12-16",
+        "length": "2:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube, 22 December 2026: PSG Sundowns FIFA Intercontinental Cup final; Intercontinental Cup final PSG Sundowns. Checked FIFA, PSG, Mamelodi Sundowns TV and SABC News."
+    ],
+    "rejectedCandidates": [
+      "Nexus Football and meli2420 highlight uploads: unofficial re-uploads of match footage. Not used.",
+      "SABC News, 'Masandawana react as they fall 0-2 to PSG' (Ukzbhu5PxYw): relevant, a possible second video."
+    ],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Goal: Paris Saint-Germain win FIFA Intercontinental Cup with 2-0 final victory over Mamelodi Sundowns (16 December 2026)",
+      "url": "https://www.goal.com/en/news/paris-saint-germain-win-fifa-intercontinental-cup-with-2-0-final-victory-over-mamelodi-sundowns/blt431a086c3c363219"
+    },
+    {
+      "title": "Kick Off: Valiant Sundowns fall short against champions PSG (16 December 2026)",
+      "url": "https://www.kickoff.com/psl/mamelodi-sundowns/fifa-intercontinental-cup-match-report-paris-saint-germain-v-mamelodi-sundowns-16-december-2026"
+    }
+  ]
+}
