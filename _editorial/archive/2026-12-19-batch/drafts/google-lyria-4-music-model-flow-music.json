@@ -1,0 +1,163 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "google-lyria-4-music-model-flow-music",
+    "title": "Google's Lyria 4 Wants to Be a Studio Partner, Not a Song Button",
+    "description": "Google's new AI music model can build on your own recordings and change one part of a song at a time. What it does, where to try it, what to ask.",
+    "category": "artificial-intelligence",
+    "topics": [
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Google has released Lyria 4, an artificial intelligence model that makes music, and it is selling it on control rather than magic. Instead of typing a request and accepting whatever comes back, users can start from their own recording and change one part of a song while leaving the rest alone. It began rolling out on 15 December."
+      },
+      {
+        "type": "heading",
+        "text": "What is new"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Start with your own sound: upload a vocal, a guitar riff or a drum loop, or hum a tune and turn it into an instrument.",
+          "Fix one section: rewrite the words or rework a passage without making the whole song again.",
+          "Swap parts: separate or replace individual instruments or the vocals.",
+          "Change language: translate lyrics between languages including English, Spanish, French, Italian, Portuguese and Japanese while keeping the melody.",
+          "Go longer: tracks can run from 45 seconds to five minutes."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Google says the model draws up a plan of the song first, covering its sections, speed, instruments and lyrics. You can then discuss and adjust that plan. No African languages are among the six Google names for lyric translation."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "7xRooahzm-8",
+        "title": "Making a track with Mathame and Lyria 4",
+        "publisher": "Google DeepMind",
+        "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+        "channelUrl": "https://www.youtube.com/@googledeepmind",
+        "relevance": "Google DeepMind's own film of the duo Mathame making a track with Lyria 4, the model this story explains. It is company promotional material.",
+        "attribution": "Video: \"Making a track with Mathame and Lyria 4\" by Google DeepMind, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Where you can use it"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Google Flow Music, Google's music-making service: available now, including the editing tools.",
+          "Google AI Studio and the Gemini API, for developers: available now, but uploads are limited to instrumental recordings for the moment.",
+          "The Gemini app: an early preview for eligible Google AI Ultra subscribers. Google says the editing tools and wider access will come in the next few months.",
+          "YouTube's Dream Track: rolling out in Shorts."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Google says vocal uploads and some other features vary by product and region. Its announcements do not list countries, so check what Flow Music offers you before making plans around it."
+      },
+      {
+        "type": "heading",
+        "text": "The questions musicians will ask"
+      },
+      {
+        "type": "paragraph",
+        "text": "Google says Lyria 4 was trained on material that YouTube and Google have a right to use under their terms of service, partner agreements and the law. It has not published a list of that material. If a user names an artist in a request, Google says the model treats it as broad inspiration, and filters check the results against existing songs."
+      },
+      {
+        "type": "paragraph",
+        "text": "Every track made or edited with Lyria 4 carries SynthID, a hidden audio watermark that listeners cannot hear. Anyone can check for it using the Gemini app or Google's detection website. That matters as streaming services tighten their rules: DJ Mag reports that TIDAL said last month it would begin deleting music made entirely with AI."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our analysis: the first wave of AI music tools tried to replace the process of making a song. Lyria 4 tries to fit inside it. For a young producer with a phone recording and no studio budget, being able to build a full arrangement around a hummed melody is useful. Google itself says small fixes inside a busy mix, unusual changes of rhythm and pronunciation in some languages still need work. The artists it quotes were given early access, so wait for independent reviews before accepting its claims about quality."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you plan to release something made with it, read the terms of Google and of your streaming distributor first, and be open with listeners about how it was made."
+      },
+      {
+        "type": "source",
+        "text": "Google: Introducing Lyria 4 in Google Flow Music (December 15, 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+      },
+      {
+        "type": "source",
+        "text": "Google DeepMind: Lyria 4, AI music generation and co-production (December 15, 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      },
+      {
+        "type": "source",
+        "text": "DJ Mag: Google launches Lyria 4 AI music model (December 16, 2026)",
+        "url": "https://djmag.com/news/google-launches-lyria-4-ai-music-model-built-work-collaborator-studio"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/google-lyria-4-music-model-flow-music.jpg",
+      "alt": "A large mixing console in a dimly lit recording studio, with speakers and a screen above it",
+      "creditText": "Mixing console at Small Pond studio, 2016, Cashlee69 via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Neve_81_Series_Mixing_Console.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "RE-CHECKED against both Google announcements: features, song length, languages, watermark and availability. CORRECTED: where you can use it now shows that developers can upload only instrumental recordings for now, that editing is not yet in the Gemini app, and that features vary by region. Google's own list of weaknesses was added. Performance claims are Google's. Nobody here has tested the model.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Making a track with Mathame and Lyria 4",
+        "publisher": "Google DeepMind",
+        "channelUrl": "https://www.youtube.com/@googledeepmind",
+        "videoId": "7xRooahzm-8",
+        "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+        "relevance": "Google DeepMind's own film of the duo Mathame making a track with Lyria 4, the model this story explains. It is company promotional material.",
+        "attribution": "Video: \"Making a track with Mathame and Lyria 4\" by Google DeepMind, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "uploaded": "2026-12-15",
+        "length": "4:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Google: Introducing Lyria 4 in Google Flow Music (December 15, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    },
+    {
+      "title": "Google DeepMind: Lyria 4, AI music generation and co-production (December 15, 2026)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "title": "DJ Mag: Google launches Lyria 4 AI music model (December 16, 2026)",
+      "url": "https://djmag.com/news/google-launches-lyria-4-ai-music-model-built-work-collaborator-studio"
+    }
+  ]
+}

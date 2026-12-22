@@ -1,0 +1,182 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "eskom-tariff-increase-2027-nersa-approves",
+    "title": "Eskom Power Will Cost 8.83% More From April, Despite a R30bn Profit",
+    "description": "Nersa has approved Eskom's 2027/28 tariffs. Who pays more, when it starts, and why the size of the increase was settled long before December.",
+    "category": "south-africa",
+    "topics": [
+      "business",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Electricity bought directly from Eskom will cost 8.83% more on average from 1 April 2027. Households supplied by a municipality are affected later: Eskom's price to municipalities rises by 8.84% on 1 July 2027. The National Energy Regulator of South Africa (Nersa) announced the approval on Thursday 17 December, a week after taking the decision on 10 December."
+      },
+      {
+        "type": "heading",
+        "text": "Who pays, and when"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Eskom direct customers: 8.83% on average, from 1 April 2027 to 31 March 2028.",
+          "Municipalities buying from Eskom: 8.84%, from 1 July 2027 to 30 June 2028."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The small gap exists because the two increases start on different dates. Both figures are averages, and an individual bill can rise by more. If you buy from a municipality, what you pay depends on your own municipality's tariff, which is a separate decision."
+      },
+      {
+        "type": "paragraph",
+        "text": "As a simple illustration, an average 8.83% rise would add about R88 to a monthly bill of R1,000 from Eskom, before any change in how much power you use."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "iz362bxeGms",
+        "title": "Eskom customers face up to 8.84% tariff increase",
+        "publisher": "Newzroom Afrika",
+        "url": "https://www.youtube.com/watch?v=iz362bxeGms",
+        "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+        "relevance": "Newzroom Afrika's 18 December discussion of the same Nersa decision this story reports.",
+        "attribution": "Video: \"Eskom customers face up to 8.84% tariff increase\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why 8.83%, and not 6.19%"
+      },
+      {
+        "type": "paragraph",
+        "text": "The number was not really set this month. In January 2025 Nersa approved an increase of 6.19% for this period. It later admitted errors in how it had valued Eskom's generation assets, and in August 2025 it announced a settlement that would lift the figure to 8.83%."
+      },
+      {
+        "type": "paragraph",
+        "text": "The high court in Pretoria declined to make that settlement an order of court in December 2025 and set aside Nersa's original decision. Nersa worked the numbers out again in February 2026 and reached the same place: an extra R54.7 billion for Eskom. Of that, R23 billion is to be recovered in 2027/28 and a further R19.7 billion in later years. December's approval mainly decided how money already allowed is spread across customer groups."
+      },
+      {
+        "type": "heading",
+        "text": "The profit question"
+      },
+      {
+        "type": "paragraph",
+        "text": "The increase lands after a strong year for Eskom. Its group profit after tax was R30.3 billion for the year that ended on 31 March 2026, more than double the restated R14 billion of the year before, even though it sold 6.2% less electricity."
+      },
+      {
+        "type": "paragraph",
+        "text": "Profit is not what sets the tariff. Nersa decides how much revenue Eskom may collect over several years, and December's decision did not reopen that amount."
+      },
+      {
+        "type": "paragraph",
+        "text": "Critics say customers are being asked to carry too much. The DA's Kevin Mileham said in September that Eskom \"cannot keep asking households and businesses to fund rising internal costs through ever-higher electricity prices\". The Organisation Undoing Tax Abuse has also objected, and a petition by the Better Governance Initiative against the increase drew more than 18,000 supporters."
+      },
+      {
+        "type": "paragraph",
+        "text": "Eskom faces pressure on the other side. Municipalities owed it R128.3 billion at the end of September, and it expects to sell less electricity again this year. Nersa said it took concerns about the effect on consumers into account. It has not yet published its full reasons, which it says will follow \"in due course\"."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our reading: the R19.7 billion still to be recovered, and falling sales, are the points to watch. When Eskom sells less than forecast, the regulator's rules allow shortfalls to be reviewed and, if approved, added to later tariffs. That means the 2027 increase may not be the last one shaped by past decisions."
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Eskom's profit and the 8.83% tariff increase (December 17, 2026)",
+        "url": "https://techcentral.co.za/eskom-profit-tariff-increase/289729/"
+      },
+      {
+        "type": "source",
+        "text": "MyBroadband: South Africa's official electricity price increases for 2027, quoting the Nersa statement (December 17, 2026)",
+        "url": "https://mybroadband.co.za/news/energy/683744-here-are-south-africas-official-electricity-price-increases-coming-in-2027.html"
+      },
+      {
+        "type": "source",
+        "text": "SAnews: Eskom records second year in the green (August 31, 2026)",
+        "url": "https://www.sanews.gov.za/south-africa/eskom-records-second-year-green"
+      },
+      {
+        "type": "source",
+        "text": "The Citizen: Nersa approves 8.83% Eskom tariff hike despite objections (December 17, 2026)",
+        "url": "https://citizen.co.za/news/just-in-nersa-approves-8-83-eskom-tariff-hike-despite-objections"
+      },
+      {
+        "type": "source",
+        "text": "eNCA: Nersa approves 2027 electricity increases (December 2026)",
+        "url": "https://www.enca.com/business-news-top-stories/electricity-bills-set-climb-again-nersa-approves-2027-increases"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/eskom-tariff-increase-2027-nersa-approves.jpg",
+      "alt": "Kusile Power Station in Mpumalanga, with two tall chimneys and a row of pale storage structures, seen across open grassland",
+      "creditText": "Kusile Power Station, 2019, JMK via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Kusilekragsentrale,_Mpumalanga,_2019,_a.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "RE-CHECKED: 8.83% and 8.84%, both start dates and the 10 December decision match Nersa's statement as quoted by MyBroadband, The Citizen and TechCentral. Nersa's own page could not be opened. RE-CHECKED: the R30.3 billion profit, for the year to 31 March 2026, is confirmed by the government news agency SAnews. R88 is our own arithmetic: 8.83% of R1,000.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Eskom customers face up to 8.84% tariff increase",
+        "publisher": "Newzroom Afrika",
+        "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+        "videoId": "iz362bxeGms",
+        "url": "https://www.youtube.com/watch?v=iz362bxeGms",
+        "relevance": "Newzroom Afrika's 18 December discussion of the same Nersa decision this story reports.",
+        "attribution": "Video: \"Eskom customers face up to 8.84% tariff increase\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UCQMML3hAsx-Mz9j9ZN0tThQ",
+        "uploaded": "2026-12-18",
+        "length": "12:51"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "TechCentral: Eskom's profit and the 8.83% tariff increase (December 17, 2026)",
+      "url": "https://techcentral.co.za/eskom-profit-tariff-increase/289729/"
+    },
+    {
+      "title": "MyBroadband: South Africa's official electricity price increases for 2027, quoting the Nersa statement (December 17, 2026)",
+      "url": "https://mybroadband.co.za/news/energy/683744-here-are-south-africas-official-electricity-price-increases-coming-in-2027.html"
+    },
+    {
+      "title": "SAnews: Eskom records second year in the green (August 31, 2026)",
+      "url": "https://www.sanews.gov.za/south-africa/eskom-records-second-year-green"
+    },
+    {
+      "title": "The Citizen: Nersa approves 8.83% Eskom tariff hike despite objections (December 17, 2026)",
+      "url": "https://citizen.co.za/news/just-in-nersa-approves-8-83-eskom-tariff-hike-despite-objections"
+    },
+    {
+      "title": "eNCA: Nersa approves 2027 electricity increases (December 2026)",
+      "url": "https://www.enca.com/business-news-top-stories/electricity-bills-set-climb-again-nersa-approves-2027-increases"
+    }
+  ]
+}

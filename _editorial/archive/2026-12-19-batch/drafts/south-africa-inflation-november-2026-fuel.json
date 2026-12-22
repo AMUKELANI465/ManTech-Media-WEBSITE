@@ -1,0 +1,160 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "south-africa-inflation-november-2026-fuel",
+    "title": "Inflation Hits 5.4%. Fuel Is the Reason, and Relief May Be Close",
+    "description": "Stats SA says inflation rose to 5.4% in November 2026. Fuel costs 45.2% more than a year ago, while food prices on their own rose only 1.2%.",
+    "category": "business",
+    "topics": [
+      "south-africa",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Prices in South Africa were 5.4% higher in November than a year earlier, up from 5.2% in October, Statistics South Africa reported on 15 December. Fuel is the biggest driver. Food, often the bigger worry for households, rose by only 1.2%."
+      },
+      {
+        "type": "heading",
+        "text": "What the official figures show"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Headline inflation: 5.4% over 12 months, and 0.1% between October and November.",
+          "Fuel: up 45.2% over the year, but down 0.6% in the month.",
+          "Transport overall: up 15.6%, adding 2.1 percentage points to the 5.4%.",
+          "Housing and utilities: up 5.3%, adding 1.3 percentage points. Within that, electricity, gas and other fuels rose 8.8%.",
+          "Food on its own: up 1.2% over the year.",
+          "Food and non-alcoholic beverages together: up 1.3% over the year and unchanged in the month."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Those last two numbers are easy to confuse. The 1.2% covers food only. The 1.3% is for the wider group that Stats SA reports as a main category, which adds drinks such as coffee, tea, juice and soft drinks."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "YniFvn5uabk",
+        "title": "Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November",
+        "publisher": "SABC News",
+        "url": "https://www.youtube.com/watch?v=YniFvn5uabk",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "relevance": "SABC News report on the same November CPI release this story explains.",
+        "attribution": "Video: \"Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Is it only fuel?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not entirely. Core inflation, which strips out food, non-alcoholic drinks, fuel and energy, was 4.3%. That is lower than the headline figure but above the Reserve Bank's 3% target, which suggests price pressure reaches beyond the petrol pump. Goods prices rose 5.7% over the year and services 5.1%."
+      },
+      {
+        "type": "paragraph",
+        "text": "Inside the food basket the picture is mixed. Meat was 0.1% cheaper than a year before and cereal products 0.8% cheaper, while vegetables cost 7.6% more, even after falling 2.3% in November."
+      },
+      {
+        "type": "heading",
+        "text": "Why relief may be close"
+      },
+      {
+        "type": "paragraph",
+        "text": "This part is forecast, not fact. Johann Els, chief economist at PSG Financial Services, told The National he expects November to be the peak, with December inflation easing towards 5.1% and an average of 3.5% for 2027. He expects lower oil and petrol prices to help, and named a possible El Niño as a risk to food prices."
+      },
+      {
+        "type": "paragraph",
+        "text": "Not every signal points down. Dr Lerato Ntuli, an economist at Anchor Capital, noted that November came in above the Reserve Bank's own forecast of 5.1% for the final quarter of 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inflation helps to decide what you pay on a home loan, car loan or credit card. The Reserve Bank kept its repo rate at 7.25% on 19 November, and it was a close call: four members of its committee wanted to hold and three preferred an increase."
+      },
+      {
+        "type": "paragraph",
+        "text": "The next inflation figures are due on 20 January 2027. If fuel inflation starts to fade, the case for leaving rates alone gets stronger. If core inflation keeps rising, it gets weaker."
+      },
+      {
+        "type": "source",
+        "text": "Statistics South Africa: Consumer Price Index, November 2026, statistical release P0141 (December 15, 2026)",
+        "url": "https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf"
+      },
+      {
+        "type": "source",
+        "text": "The National: Fuel costs drive inflation to 5.4% in November (December 16, 2026)",
+        "url": "https://thenational.co.za/news/2026-12-16-fuel-costs-drive-inflation-to-5-4-in-november/"
+      },
+      {
+        "type": "source",
+        "text": "EWN: Reserve Bank keeps rates on hold, but warns it's 'a pause for now' (November 19, 2026)",
+        "url": "https://www.ewn.co.za/2026/11/19/reserve-bank-keeps-rates-on-hold-but-warns-its-a-pause-for-now"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/south-africa-inflation-november-2026-fuel.jpg",
+      "alt": "A BP filling station in Tokai, Cape Town, seen from the road under a cloudy sky",
+      "creditText": "Filling station in Tokai, Cape Town, 2025, Husskeyy via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Pick_n_Pay_Express_and_BP_Gas_Station_in_Tokai,_Cape_Town.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "FOOD FIGURES: 1.2% is now used for food alone and 1.3% only for food and non-alcoholic beverages together, in the summary, first paragraph and list. All price figures were read directly from the Stats SA PDF. One economist's note reported the rate vote as four to two. Reports quoting the Governor say four to three, which is what the story uses.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November",
+        "publisher": "SABC News",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "videoId": "YniFvn5uabk",
+        "url": "https://www.youtube.com/watch?v=YniFvn5uabk",
+        "relevance": "SABC News report on the same November CPI release this story explains.",
+        "attribution": "Video: \"Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+        "uploaded": "2026-12-15",
+        "length": "2:06"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "Statistics South Africa: Consumer Price Index, November 2026, statistical release P0141 (December 15, 2026)",
+      "url": "https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf"
+    },
+    {
+      "title": "The National: Fuel costs drive inflation to 5.4% in November (December 16, 2026)",
+      "url": "https://thenational.co.za/news/2026-12-16-fuel-costs-drive-inflation-to-5-4-in-november/"
+    },
+    {
+      "title": "EWN: Reserve Bank keeps rates on hold, but warns it's 'a pause for now' (November 19, 2026)",
+      "url": "https://www.ewn.co.za/2026/11/19/reserve-bank-keeps-rates-on-hold-but-warns-its-a-pause-for-now"
+    }
+  ]
+}

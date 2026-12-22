@@ -1,0 +1,184 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "tiktok-eu-fine-addictive-design",
+    "title": "EU Fines TikTok €1.91 Billion and Orders Changes to Its Endless Scroll",
+    "description": "Europe says TikTok's design is addictive and has ordered changes. What the record fine covers, how TikTok has responded and what it means here.",
+    "category": "news",
+    "topics": [
+      "business"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The European Commission has fined TikTok €1.91 billion, a little over $2 billion, saying the app is designed in a way that makes it extremely difficult for many users to stop. The decision, announced on 17 December, is the largest penalty yet under the European Union's Digital Services Act. TikTok says it will appeal."
+      },
+      {
+        "type": "heading",
+        "text": "What the Commission objects to"
+      },
+      {
+        "type": "paragraph",
+        "text": "The case is about design rather than individual videos. The Commission named features such as infinite scroll, autoplay, short videos and highly personalised feeds, and said they reinforce \"excessive and compulsive use\". It made two findings: that TikTok failed to properly assess the risks of this design, and that it failed to put effective measures in place to reduce them."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Commission cited data suggesting that 15% of minors spend more than four hours a day on the platform, and studies in which 29% of users aged 13 to 17 spent far more time there than they intended. It said TikTok's own tools, such as screen-time limits, do not effectively help people manage their time."
+      },
+      {
+        "type": "quote",
+        "text": "The app functions like a slot machine, that even minors can access 24/7.",
+        "attribution": "Henna Virkkunen, European Commission Executive Vice-President",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "dtjXhhtG6Fo",
+        "title": "EU cracks down on TikTok's addictive features with record fine | DW News",
+        "publisher": "DW News",
+        "url": "https://www.youtube.com/watch?v=dtjXhhtG6Fo",
+        "channelUrl": "https://www.youtube.com/@dwnews",
+        "relevance": "DW News report, published on the day, about the same European Commission decision.",
+        "attribution": "Video: \"EU cracks down on TikTok's addictive features with record fine | DW News\" by DW News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What TikTok has to do"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Change the design. The Commission says this includes disabling key addictive features such as infinite scroll, adding effective screen-time breaks and keeping minors off the service at night.",
+          "Send the Commission an action plan by the end of May 2027.",
+          "Pay the fine within three months, according to The Next Web."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The Commission says failure to comply may lead to periodic penalty payments. The Next Web reports that the law allows up to 5% of average daily worldwide turnover for each day of delay."
+      },
+      {
+        "type": "heading",
+        "text": "TikTok's side"
+      },
+      {
+        "type": "paragraph",
+        "text": "TikTok disputes the findings. It told Euronews that it \"strongly disagrees\" and will challenge the decision in the EU courts. The company says it put forward meaningful proposals, and accuses the Commission of a decision \"based on political reasons rather than objective evidence\". The full decision has not been published yet, and its conclusions could still be changed or overturned in court."
+      },
+      {
+        "type": "heading",
+        "text": "What it means in South Africa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nothing changes in your app today. The order covers TikTok's service in the EU, where it has 189 million users. TikTok has not said it will make the same changes anywhere else."
+      },
+      {
+        "type": "paragraph",
+        "text": "You can still act on the concern yourself. TikTok has its own screen-time settings, and Family Pairing lets a parent link an account to a teenager's. Since the Commission found that the app's screen-time limits do not work well enough, treat them as a help, not a guarantee."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our analysis: regulators have spent years arguing about what people post. This decision goes after how an app is built to hold attention. If it survives the appeal, features that almost every social platform uses could face the same test. Instagram, owned by Meta, is already under EU investigation over similar concerns, so TikTok is unlikely to be the last company asked to explain its endless feed."
+      },
+      {
+        "type": "source",
+        "text": "European Commission: Commission fines TikTok €1.91 billion for breaching the Digital Services Act, press release IP/26/2854 (December 17, 2026)",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+      },
+      {
+        "type": "source",
+        "text": "CNBC: TikTok fined $2 billion by EU over addictive app design (December 17, 2026)",
+        "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+      },
+      {
+        "type": "source",
+        "text": "The Next Web: EU fines TikTok €1.91B for addictive design and orders app changes (December 17, 2026)",
+        "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+      },
+      {
+        "type": "source",
+        "text": "Euronews: EU fines TikTok €1.91 billion and orders overhaul of addictive features (December 17, 2026)",
+        "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+      },
+      {
+        "type": "source",
+        "text": "BleepingComputer: TikTok fined over addictive design (December 17, 2026)",
+        "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/tiktok-eu-fine-addictive-design.jpg",
+      "alt": "Close-up of the TikTok app icon among other apps on a dark phone screen",
+      "creditText": "TikTok app icon on a phone, 2020, Solen Feyissa via Wikimedia Commons, CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "RE-CHECKED against the Commission's full press release: the fine, both findings, the figures, the required changes and the May 2027 deadline. CORRECTED: an earlier version said the Commission had criticised TikTok's parental tools. The press release only mentions tools such as screen-time limits, so that claim is gone. The three-month payment deadline and the 5% ceiling are not in the press release. They come from The Next Web and are credited to it.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "EU cracks down on TikTok's addictive features with record fine | DW News",
+        "publisher": "DW News",
+        "channelUrl": "https://www.youtube.com/@dwnews",
+        "videoId": "dtjXhhtG6Fo",
+        "url": "https://www.youtube.com/watch?v=dtjXhhtG6Fo",
+        "relevance": "DW News report, published on the day, about the same European Commission decision.",
+        "attribution": "Video: \"EU cracks down on TikTok's addictive features with record fine | DW News\" by DW News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
+        "uploaded": "2026-12-17",
+        "length": "7:17"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "European Commission: Commission fines TikTok €1.91 billion for breaching the Digital Services Act, press release IP/26/2854 (December 17, 2026)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+    },
+    {
+      "title": "CNBC: TikTok fined $2 billion by EU over addictive app design (December 17, 2026)",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+    },
+    {
+      "title": "The Next Web: EU fines TikTok €1.91B for addictive design and orders app changes (December 17, 2026)",
+      "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+    },
+    {
+      "title": "Euronews: EU fines TikTok €1.91 billion and orders overhaul of addictive features (December 17, 2026)",
+      "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+    },
+    {
+      "title": "BleepingComputer: TikTok fined over addictive design (December 17, 2026)",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+    }
+  ]
+}

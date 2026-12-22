@@ -1,0 +1,159 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "pick-n-pay-psg-sportsmans-warehouse-data-breaches",
+    "title": "Pick n Pay, PSG, Sportsmans Warehouse: What to Do After a Month of Data Breaches",
+    "description": "Three well-known South African brands disclosed data breaches in December 2026. What was accessed, what was not, and how to protect yourself.",
+    "category": "south-africa",
+    "topics": [
+      "business",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Pick n Pay, PSG Financial Services and Sportsmans Warehouse have all disclosed this month that customers' personal information was accessed without permission. The three incidents are different, and nothing made public links them. What they share is the advice that follows: expect scam messages, and make your accounts harder to break into."
+      },
+      {
+        "type": "heading",
+        "text": "What each company has said"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pick n Pay detected and blocked attempts to get into the systems behind its asap! shopping service on 11 December, and took the app and website offline the next day. It calls the activity a \"sophisticated, automated attack\" and says the information of 34 customers was accessed. That may include names, contact details, ID numbers, Smart Shopper numbers, delivery addresses and order history."
+      },
+      {
+        "type": "paragraph",
+        "text": "The retailer says full card details were not exposed because it does not store them, and that it found no evidence of customer information being accessed at scale. The 34 customers have been contacted directly. The service was back on 18 December, and customers must log in again."
+      },
+      {
+        "type": "paragraph",
+        "text": "PSG suspended its websites on 15 December after noticing unusual activity, and had restored them by 17 December. It says personal information of \"a limited subset of clients\" on its local investment platform was accessed. It has not said how many clients or what information. PSG says no fraudulent transaction was completed on any client's account and that it is writing to everyone affected."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sportsmans Warehouse was exposed through a supplier. Yotpo, an outside company that sends its review emails, told the retailer on 13 December that order data had been downloaded from one of Yotpo's systems. The data includes names, email addresses, phone numbers, delivery addresses and order details. The retailer's parent, Holdsport, says its own systems were not affected and that it does not share card details, ID numbers or passwords with Yotpo."
+      },
+      {
+        "type": "heading",
+        "text": "What is still not known"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Pick n Pay has not said how the attackers reached the 34 accounts.",
+          "PSG has not said how many clients were affected or which details were seen.",
+          "Neither Yotpo nor Holdsport has said how many South African shoppers are affected."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "All three companies say they have reported the incidents to the Information Regulator."
+      },
+      {
+        "type": "heading",
+        "text": "What you should do now"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Never share a password, PIN or one-time PIN, even if the caller knows your name, address or last order.",
+          "Be suspicious of any message that creates urgency. Contact the company yourself, using the details on its official website or app.",
+          "Change your password if you used the same one on more than one site.",
+          "Turn on multi-factor authentication wherever it is offered.",
+          "Check your bank and investment accounts for activity you do not recognise."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Under the Protection of Personal Information Act, a company must tell the regulator and the people affected when there are reasonable grounds to believe their information was accessed. That duty remains even when a supplier was the one breached."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our view is that order histories matter more than they sound. A scammer who knows what you bought, and where it was delivered, can write a far more convincing message. If you shopped with any of these companies, treat unexpected delivery or refund messages with care over the holidays."
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Pick n Pay asap! back online (December 18, 2026)",
+        "url": "https://techcentral.co.za/pick-n-pay-asap-back-online/289753/"
+      },
+      {
+        "type": "source",
+        "text": "IOL: Pick n Pay asap! back online after six-day cyberattack shutdown (December 19, 2026)",
+        "url": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown/"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: PSG back online, client data accessed (December 2026)",
+        "url": "https://techcentral.co.za/psg-back-online-client-data-accessed/289692/"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: Sportsmans Warehouse and the Yotpo data breach (December 2026)",
+        "url": "https://techcentral.co.za/sportsmans-warehouse-yotpo-data-breach/289733/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/pick-n-pay-psg-sportsmans-warehouse-data-breaches.jpg",
+      "alt": "A small silver delivery car with a Pick n Pay asap! sign on its roof, parked in Cape Town",
+      "creditText": "Pick n Pay asap! delivery vehicle, Cape Town, 2025, Husskeyy via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Pick_n_Pay_asap_Delivery_Vehicle.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "VIDEO REMOVED: a direct link to the three companies could not be shown. No suitable replacement was found, so the story is marked Video Required. Under your own rules it cannot be published until a suitable video is found or you record an exception yourself. CLOSEST CANDIDATE: a Radio 702 interview from 16 December, 'After a hack, how should companies handle a security breach'. Its description names none of the three companies. If you listen and hear them discussed directly, it could be used. The regulator's general warning was cut so the story stays on the three incidents. The companies' statements were read through TechCentral and IOL, not the original emails and notices.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "Video Required",
+    "serverStatus": "No video to check.",
+    "videos": [],
+    "searches": [
+      "YouTube, 19 December 2026, newest first: Pick n Pay asap cyber attack; Pick n Pay data breach customers; PSG Financial Services cyber incident client data; Sportsmans Warehouse Yotpo data breach; Yotpo breach; cyberattacks South Africa Pick n Pay PSG.",
+      "Publisher searches: SABC News, eNCA, Newzroom Afrika, BusinessDayTV and Radio 702 with the company names."
+    ],
+    "rejectedCandidates": [
+      "Newzroom Afrika, 'POPIA compliance alone no longer enough, watchdog warns' (7CrTPLPG-vY, 9 December): removed at the editor's request. Predates all three disclosures.",
+      "Radio 702, 'After a hack, how should companies handle a security breach' (IZyCKml5V5A, 16 December, 13:37): closest candidate, but its description does not name any of the three companies.",
+      "SABC News, 'Cybersecurity in SA - Lukas van der Merwe weighs in' (IJM9J-FdeZQ, 19 December): general discussion of cybersecurity skills.",
+      "Cape Town News bulletin (hlGW3iA1EtU, 14 December): covers Pick n Pay briefly in a general bulletin; not an established broadcaster.",
+      "Independent creators and scam-advice channels: not official or established publishers."
+    ],
+    "concerns": [
+      "VIDEO REMOVED: a direct link to the three companies could not be shown. No suitable replacement was found, so the story is marked Video Required. Under your own rules it cannot be published until a suitable video is found or you record an exception yourself."
+    ],
+    "editorMustCheck": "Cannot be approved until a suitable publisher video is found, or the editor records an exception."
+  },
+  "sources": [
+    {
+      "title": "TechCentral: Pick n Pay asap! back online (December 18, 2026)",
+      "url": "https://techcentral.co.za/pick-n-pay-asap-back-online/289753/"
+    },
+    {
+      "title": "IOL: Pick n Pay asap! back online after six-day cyberattack shutdown (December 19, 2026)",
+      "url": "https://iol.co.za/technology/2026-12-19-pick-n-pay-asap-back-online-after-six-day-cyberattack-shutdown/"
+    },
+    {
+      "title": "TechCentral: PSG back online, client data accessed (December 2026)",
+      "url": "https://techcentral.co.za/psg-back-online-client-data-accessed/289692/"
+    },
+    {
+      "title": "TechCentral: Sportsmans Warehouse and the Yotpo data breach (December 2026)",
+      "url": "https://techcentral.co.za/sportsmans-warehouse-yotpo-data-breach/289733/"
+    }
+  ],
+  "videoRequired": true
+}

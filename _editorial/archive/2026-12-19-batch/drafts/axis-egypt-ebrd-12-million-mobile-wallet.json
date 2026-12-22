@@ -1,0 +1,162 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "axis-egypt-ebrd-12-million-mobile-wallet",
+    "title": "Egypt's Axis Raises $34.5 Million to Build Beyond the Mobile Wallet",
+    "description": "A European development bank has put $12 million into Axis, an Egyptian wallet company. Who invested, what it does and what comes next.",
+    "category": "african-innovation",
+    "topics": [
+      "business",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Axis, an Egyptian company whose app lets people store and send money by phone, has raised $34.5 million. The European Bank for Reconstruction and Development (EBRD) announced on 16 December that $12 million of that is its own money, in return for a stake in the company."
+      },
+      {
+        "type": "heading",
+        "text": "The deal in numbers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "$34.5 million raised. The EBRD describes this as a Series A round plus a follow-on round, while other reports call it all Series A.",
+          "$12 million of it from the EBRD, which led the Series A.",
+          "Other investors, according to TechCabal: Al Mada Ventures and the SANAD Fund for MSME, with Endeavor Catalyst and Raba also taking part.",
+          "$42.5 million raised by Axis in total so far."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A Series A is usually the first large investment a young company raises after its early funding. The EBRD said its money will pay for product development, sales and marketing, and day-to-day running costs in Egypt."
+      },
+      {
+        "type": "heading",
+        "text": "What Axis does"
+      },
+      {
+        "type": "paragraph",
+        "text": "Founded in 2021 by Jacques Marco and Ahmed Ragab, Axis runs a mobile wallet that people use to send and receive money, pay bills, shop online, and put in or take out cash. Disrupt Africa reports that it is licensed by the Central Bank of Egypt."
+      },
+      {
+        "type": "paragraph",
+        "text": "It also serves businesses. Its payouts product, used by 300 companies, lets them pay many people at once. A third product, which will let shops accept wallet payments, is planned for the first quarter of 2027. Axis says it had nearly one million registered customers by October 2026, up from about 116,000 in December 2024."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "n8MOWCDdQvA",
+        "title": "Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt",
+        "publisher": "New York Stock Exchange",
+        "url": "https://www.youtube.com/watch?v=n8MOWCDdQvA",
+        "channelUrl": "https://www.youtube.com/@NYSEofficial",
+        "relevance": "Interview with Axis founder and CEO Jacques Marco about the company and mobile money in Egypt, the subject of this story. It was published five days before the EBRD announcement.",
+        "attribution": "Video: \"Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt\" by New York Stock Exchange, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "paragraph",
+        "text": "The company also wants to add savings, investment and borrowing. Our analysis: that is a harder business than moving money. A payments app earns trust one transfer at a time, but lending and savings bring credit risk and closer attention from regulators. The EBRD describes the wider platform as something Axis is \"aiming to develop\", and gives no launch date for those products."
+      },
+      {
+        "type": "heading",
+        "text": "Why a development bank is investing"
+      },
+      {
+        "type": "paragraph",
+        "text": "The EBRD is owned by governments and invests to support private businesses and economic development. It says Axis could increase competition and choice in Egypt's digital payments market, especially for people who are poorly served by traditional financial services. The bank has invested almost €17.5 billion in 249 projects in Egypt since 2012."
+      },
+      {
+        "type": "paragraph",
+        "text": "The competition is strong. TechCabal reports that Vodafone Cash alone held 57% of Egypt's telecom mobile wallets in the first half of 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "For African founders, the deal shows one route to growth: win users with a simple, cheap service, then use that base to raise money for more complex products. South African readers will recognise the pattern, as banks, retailers and mobile networks here also compete to be the one app people use for money."
+      },
+      {
+        "type": "paragraph",
+        "text": "The open questions are the ones that decide whether such companies last. The EBRD's statement and the reports we read do not say how much revenue Axis makes, whether it is profitable, or how many of its registered customers use the app each month."
+      },
+      {
+        "type": "source",
+        "text": "EBRD: EBRD invests US$ 12 million in Egyptian fintech Axis (December 16, 2026)",
+        "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html"
+      },
+      {
+        "type": "source",
+        "text": "TechCabal: Egyptian fintech Axis raises $34.5 million to expand its digital payments business (December 16, 2026)",
+        "url": "https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/"
+      },
+      {
+        "type": "source",
+        "text": "Disrupt Africa: Egyptian fintech Axis raises $34.5m Series A funding to drive growth (December 17, 2026)",
+        "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/axis-egypt-ebrd-12-million-mobile-wallet.jpg",
+      "alt": "The Cairo skyline in haze behind the Nile River, with trees and farmland along the near bank",
+      "creditText": "Cairo and the Nile, 2007, Vyacheslav Argenberg via Wikimedia Commons, CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Nile_River,_Egypt.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "RE-CHECKED against the EBRD's announcement: $34.5 million raised, $12 million from the EBRD, $42.5 million in total. INVESTORS: now named. TechCabal says Al Mada Ventures and SANAD co-led, while Disrupt Africa says they invested alongside the EBRD, so the story does not call them co-leads. 'One million users' is now 'nearly one million registered customers', which is the company's own measure. The comparison with South African apps is our comment.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt",
+        "publisher": "New York Stock Exchange",
+        "channelUrl": "https://www.youtube.com/@NYSEofficial",
+        "videoId": "n8MOWCDdQvA",
+        "url": "https://www.youtube.com/watch?v=n8MOWCDdQvA",
+        "relevance": "Interview with Axis founder and CEO Jacques Marco about the company and mobile money in Egypt, the subject of this story. It was published five days before the EBRD announcement.",
+        "attribution": "Video: \"Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt\" by New York Stock Exchange, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UCG2B6emunc-8ACAChpHv0qQ",
+        "uploaded": "2026-12-11",
+        "length": "6:22"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "EBRD: EBRD invests US$ 12 million in Egyptian fintech Axis (December 16, 2026)",
+      "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html"
+    },
+    {
+      "title": "TechCabal: Egyptian fintech Axis raises $34.5 million to expand its digital payments business (December 16, 2026)",
+      "url": "https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/"
+    },
+    {
+      "title": "Disrupt Africa: Egyptian fintech Axis raises $34.5m Series A funding to drive growth (December 17, 2026)",
+      "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+    }
+  ]
+}

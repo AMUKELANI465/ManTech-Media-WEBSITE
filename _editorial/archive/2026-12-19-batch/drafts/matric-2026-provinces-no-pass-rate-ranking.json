@@ -1,0 +1,198 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "matric-2026-provinces-no-pass-rate-ranking",
+    "title": "Matric Results Will No Longer Rank Provinces by Pass Rate",
+    "description": "Provinces will be assessed separately on throughput, Bachelor's passes, distinctions and key subjects. The pass rate itself is not being scrapped.",
+    "category": "south-africa",
+    "topics": [
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When the 2026 matric results are announced in January, provinces will no longer be ranked by their overall pass rate. Instead, each province's performance will be assessed separately across several indicators. Basic Education Minister Siviwe Gwarube announced the change at a media briefing on Friday 18 December, saying that a pass rate alone does not show how well a province's schools are doing."
+      },
+      {
+        "type": "heading",
+        "text": "What replaces the ranking"
+      },
+      {
+        "type": "paragraph",
+        "text": "According to the government news agency SAnews, the indicators will include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Learner throughput: how many of the learners who enter the school system reach matric.",
+          "Bachelor's passes.",
+          "Distinctions.",
+          "Participation in Mathematics, Technical Mathematics, Physical Sciences, Accounting and Economics: how many learners take these subjects.",
+          "Performance in those same subjects."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The performance of independent schools will also be reflected separately."
+      },
+      {
+        "type": "heading",
+        "text": "The pass rate is not being abolished"
+      },
+      {
+        "type": "paragraph",
+        "text": "The matric pass rate itself stays. What is ending is the practice of ranking provinces against one another by that single figure. Provinces will still be assessed, but on several indicators rather than in a league table based on the pass rate."
+      },
+      {
+        "type": "paragraph",
+        "text": "The reports we read do not say whether each province's pass rate will still be published alongside the new indicators, or exactly how the results will be laid out."
+      },
+      {
+        "type": "quote",
+        "text": "A province cannot be judged solely on how many learners pass matric if we do not also consider how many learners make it to matric and what they achieve when they get there.",
+        "attribution": "Siviwe Gwarube, Minister of Basic Education, quoted by SAnews",
+        "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+      },
+      {
+        "type": "heading",
+        "text": "Why the department wants to move on"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Class of 2025 achieved a record national pass rate of 88%, and every one of the country's 75 education districts reached at least 80% for the first time. The minister's argument is that such numbers can hide as much as they show."
+      },
+      {
+        "type": "paragraph",
+        "text": "The change was first signalled in October, when the minister said provinces would be judged on a \"broader basket of quality indicators\". She said an \"obsession\" with the pass rate had encouraged the wrong behaviour, describing weaker learners being held back in Grade 11 or prevented from reaching Grade 12, and learners being steered to Mathematical Literacy instead of Mathematics to improve a school's results."
+      },
+      {
+        "type": "heading",
+        "text": "When the results come out"
+      },
+      {
+        "type": "paragraph",
+        "text": "The minister is due to announce the national results on Monday 11 January 2027 in Midrand. Candidates can get their individual results from Tuesday 12 January, through their schools and other authorised channels. Both steps depend on the quality-assurance body Umalusi approving the results."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "4dUQ2j_-b4M",
+        "title": "2026 Matric marking completed, results set for 11 January 2027",
+        "publisher": "SABC News",
+        "url": "https://www.youtube.com/watch?v=4dUQ2j_-b4M",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "relevance": "SABC News report on the 18 December ministerial briefing, covering the marking and the results date given in this story.",
+        "attribution": "Video: \"2026 Matric marking completed, results set for 11 January 2027\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "paragraph",
+        "text": "Marking is complete. More than 57,000 markers worked through about 12.4 million scripts at 196 centres, and 962,832 candidates had registered for the exams. The department says no question paper leaks have been confirmed, based on the information it has. It is still dealing with isolated cases of suspected irregularities."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "The change is about how provincial performance is reported. Nothing in it alters how an individual learner's result is worked out."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our analysis: what gets measured tends to shape what schools focus on. If dropout and subject choice become part of the headline story, provinces lose some of the reward for having fewer, stronger candidates write. The test will be whether the new figures are published clearly enough for parents to use, or whether others simply rebuild the old ranking. If you are waiting for results, the minister's own message is worth repeating: they \"do not define your worth\"."
+      },
+      {
+        "type": "source",
+        "text": "SAnews: Basic Education to scrap provincial matric pass rate rankings (December 18, 2026)",
+        "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+      },
+      {
+        "type": "source",
+        "text": "Voice of the Cape: Matric marking completed as department announces changes to provincial performance rankings (December 2026)",
+        "url": "https://vocfm.co.za/matric-marking-completed-as-department-announces-changes-to-provincial-performance-rankings/"
+      },
+      {
+        "type": "source",
+        "text": "SAnews: Matric marking completed, results to be announced in January (December 18, 2026)",
+        "url": "https://www.sanews.gov.za/south-africa/matric-marking-completed-results-be-announced-january"
+      },
+      {
+        "type": "source",
+        "text": "Inside Education: Gwarube wants to end matric pass-rate 'obsession' (October 11, 2026)",
+        "url": "https://insideeducation.co.za/nsc-readiness-gwarube-wants-to-end-matric-pass-rate-obsession/"
+      },
+      {
+        "type": "source",
+        "text": "IOL: No matric exam paper leaks detected in 2026 (December 18, 2026)",
+        "url": "https://iol.co.za/mercury/news/2026-12-18-no-matric-exam-paper-leaks-detected-in-2026-as-marking-of-124-million-scripts-completed/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/matric-2026-provinces-no-pass-rate-ranking.jpg",
+      "alt": "The gate and buildings of the Department of Basic Education's head office in Struben Street, Pretoria, seen from the street behind trees",
+      "creditText": "Department of Basic Education head office, Pretoria, 2018, Vanbasten 23 via Wikimedia Commons, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Department_of_Basic_Education.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "REVISED: the opening now says provinces will be assessed separately across several indicators; each indicator has its own bullet, following SAnews's list; a new section says plainly that the pass rate itself is not being abolished. Dates unchanged and confirmed: national results on 11 January 2027 and individual results from 12 January, both subject to Umalusi's approval (SAnews). IMAGE: the party portrait is replaced by the department's head office (Wikimedia Commons, CC BY-SA 3.0, 2018). The address on the gate, 222 Struben Street, matches the department's contact page. An alternative is a 2012 USAID photo of a science lesson (public domain), not used because it shows identifiable children. Not confirmed: whether provincial pass rates will still be published. The story says so.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "2026 Matric marking completed, results set for 11 January 2027",
+        "publisher": "SABC News",
+        "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+        "videoId": "4dUQ2j_-b4M",
+        "url": "https://www.youtube.com/watch?v=4dUQ2j_-b4M",
+        "relevance": "SABC News report on the 18 December ministerial briefing, covering the marking and the results date given in this story.",
+        "attribution": "Video: \"2026 Matric marking completed, results set for 11 January 2027\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+        "uploaded": "2026-12-18",
+        "length": "2:40"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "SAnews: Basic Education to scrap provincial matric pass rate rankings (December 18, 2026)",
+      "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+    },
+    {
+      "title": "Voice of the Cape: Matric marking completed as department announces changes to provincial performance rankings (December 2026)",
+      "url": "https://vocfm.co.za/matric-marking-completed-as-department-announces-changes-to-provincial-performance-rankings/"
+    },
+    {
+      "title": "SAnews: Matric marking completed, results to be announced in January (December 18, 2026)",
+      "url": "https://www.sanews.gov.za/south-africa/matric-marking-completed-results-be-announced-january"
+    },
+    {
+      "title": "Inside Education: Gwarube wants to end matric pass-rate 'obsession' (October 11, 2026)",
+      "url": "https://insideeducation.co.za/nsc-readiness-gwarube-wants-to-end-matric-pass-rate-obsession/"
+    },
+    {
+      "title": "IOL: No matric exam paper leaks detected in 2026 (December 18, 2026)",
+      "url": "https://iol.co.za/mercury/news/2026-12-18-no-matric-exam-paper-leaks-detected-in-2026-as-marking-of-124-million-scripts-completed/"
+    }
+  ]
+}

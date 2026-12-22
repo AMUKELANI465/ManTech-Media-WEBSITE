@@ -1,0 +1,180 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "mtn-irancell-us-technology-disclosure",
+    "title": "MTN Says Historical Records Show Its Involvement in Irancell's Unauthorised US Tech Purchases",
+    "description": "MTN told shareholders that some old records reflect its role in Irancell buying US tech without authorisation. What it said, and what is unproven.",
+    "category": "business",
+    "topics": [
+      "south-africa",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "MTN has told shareholders that some of its historical records reflect that Irancell, the Iranian mobile operator in which it holds a minority stake, obtained US-controlled technology through third parties without US government authorisation, with MTN's involvement. MTN made the disclosure in an announcement on the JSE on 17 December 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "MTN says it has not been charged with any violation of law and is cooperating voluntarily with a US Department of Justice (DoJ) investigation. No finding of wrongdoing has been made against MTN. Nor has it been cleared: the investigation is continuing."
+      },
+      {
+        "type": "quote",
+        "text": "Some of these documents reflect that Irancell, with the involvement of MTN, procured US-controlled technology through third parties without US government authorisation. These documents have been submitted to the DoJ in connection with the Company's ongoing cooperation.",
+        "attribution": "MTN Group, announcement to shareholders, 17 December 2026",
+        "url": "https://www.sharenet.co.za/sens/202612170003A"
+      },
+      {
+        "type": "heading",
+        "text": "Where the documents come from"
+      },
+      {
+        "type": "paragraph",
+        "text": "According to MTN, the documents came to light while it was collating and reviewing what it calls \"extensive historical documentation going back to 2005\". It is doing that review to prepare its responses to the DoJ investigation and to the lawsuits described below. MTN says it has handed the documents to the DoJ."
+      },
+      {
+        "type": "paragraph",
+        "text": "The review covers records from 2005 onwards. The announcement does not say when the purchases took place, what technology was involved, who the third parties were or what the purchases were worth."
+      },
+      {
+        "type": "heading",
+        "text": "Two separate legal matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "The first is the DoJ investigation. MTN says it was approached in 2025, through its US lawyers, about a DoJ grand jury investigation relating to MTN Group, its former subsidiary in Afghanistan and Irancell. MTN first made the investigation public in August 2025. In the United States, a grand jury decides whether criminal charges should be brought. MTN has not been charged."
+      },
+      {
+        "type": "paragraph",
+        "text": "The second is a set of civil lawsuits under the US Anti-Terrorism Act, which MTN has disclosed since 2019. They are brought on behalf of US service members and their families, who allege that MTN's dealings in Iran and Afghanistan benefited groups behind attacks on Americans in Iraq and Afghanistan. TechCentral reports that MTN is defending four such cases. The allegations have not been proven in court."
+      },
+      {
+        "type": "paragraph",
+        "text": "MTN says it will defend the lawsuits \"vigorously\" and believes the evidence, when duly considered, \"will demonstrate that MTN was not a culpable participant in the attacks at issue\". It says the DoJ's requests for information relate \"substantially to the same issues\" as the lawsuits. They remain separate processes: one is a government investigation, the other private claims brought in court."
+      },
+      {
+        "type": "heading",
+        "text": "What we know about the earlier claims"
+      },
+      {
+        "type": "paragraph",
+        "text": "TechCentral notes that the disclosure echoes allegations first reported in 2012, which MTN denied at the time. MTN's announcement does not say whether the documents concern the same transactions."
+      },
+      {
+        "type": "heading",
+        "text": "MTN's stake in Irancell"
+      },
+      {
+        "type": "paragraph",
+        "text": "MTN holds a 49% minority interest in Irancell and says the company is not under its operational control. MTN accounts for it as an unconsolidated associate and says the interest represented 2.2% of the group's total assets and 3.7% of its profit after tax at 30 June 2026. MTN decided in 2020 to withdraw from its Middle Eastern assets, but TechCentral reports that sanctions have left it unable to sell the Iranian business or move money out."
+      },
+      {
+        "type": "paragraph",
+        "text": "MTN's shares fell by more than 7% on the JSE after the announcement. TechCentral reported a fall of 7.28%, and Bloomberg, quoted by Moneyweb, reported a fall of as much as 7.6% during the day."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our analysis: Irancell is a small part of MTN's accounts, so the fall in the share price may say more about worry over legal risk than about lost earnings. What is new is that MTN itself has told shareholders what some of its records reflect. What those records mean in law has not been decided. That is a question for investigators and, if it comes to it, the courts."
+      },
+      {
+        "type": "paragraph",
+        "text": "An investigation is not a finding of wrongdoing, and MTN has not been cleared. No timetable has been made public. MTN says it will update shareholders on material developments in the investigation and the lawsuits."
+      },
+      {
+        "type": "source",
+        "text": "MTN Group: Update on US Department of Justice investigation and US Anti-Terrorism Act lawsuits (JSE SENS announcement, December 17, 2026), via Sharenet",
+        "url": "https://www.sharenet.co.za/sens/202612170003A"
+      },
+      {
+        "type": "source",
+        "text": "TechCentral: MTN, Irancell and US technology (December 2026)",
+        "url": "https://techcentral.co.za/mtn-irancell-us-technology-doj/289707/"
+      },
+      {
+        "type": "source",
+        "text": "MyBroadband: MTN, Irancell and US-controlled technology (December 17, 2026)",
+        "url": "https://mybroadband.co.za/news/telecoms/683687-mtn-procured-us-controlled-technology-for-irancell-without-us-government-authorisation.html"
+      },
+      {
+        "type": "source",
+        "text": "Moneyweb: MTN slumps after saying Irancell bought US tech without approval (December 17, 2026)",
+        "url": "https://www.moneyweb.co.za/news/companies-and-deals/irancell-bought-us-tech-without-american-approval-mtn-says/"
+      },
+      {
+        "type": "source",
+        "text": "Daily Investor: New details emerge about United States investigations into MTN (December 2026)",
+        "url": "https://dailyinvestor.com/telecommunications/170135/new-details-emerge-about-united-states-investigations-into-mtn/"
+      },
+      {
+        "type": "source",
+        "text": "MTN Group: Statement on DoJ inquiry (August 24, 2025)",
+        "url": "https://www.mtn.com/mtn-group-statement/"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/mtn-irancell-us-technology-disclosure.jpg",
+      "alt": "A yellow container converted into an MTN phone shop in South Africa, photographed in 2003",
+      "creditText": "MTN phone shop in South Africa, 2003, Ken Banks (kiwanja.net) via Wikimedia Commons, CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:MTN_Mobile_south_africa_shop.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "VIDEO REQUIRED (editor's instruction): the Radio 702 video is held back until its actual content has been reviewed. The story cannot be published until a video is confirmed or the editor records an exception. ON HOLD at the editor's request. PRIMARY SOURCE ADDED: MTN's JSE announcement of 17 December 2026 (SENS 202612170003A), read in full on Sharenet. Every MTN statement, quotation and figure in the story was checked against it. ATTRIBUTION: the four lawsuits, the 7.28% share fall, the 2012 allegations and the sanctions on selling the stake are attributed to TechCentral; the 7.6% fall to Bloomberg via Moneyweb. These are not in MTN's announcement. REMOVED: the earlier details of a June 2012 Reuters report and MTN's response at the time, which could not be re-checked against the original Reuters article. Replaced with TechCentral's shorter description. HEADLINE: MTN's own word is 'reflect'; the headline uses 'show' and is attributed to MTN ('MTN says'). LEGAL CARE: nothing in the story says wrongdoing is established or that MTN has been cleared. A media lawyer's read is still advisable.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "Video Required",
+    "serverStatus": "No video to check.",
+    "videos": [],
+    "searches": [
+      "No new search was made in this revision. The video chosen earlier was withdrawn on the editor's instruction until its content has been reviewed."
+    ],
+    "rejectedCandidates": [
+      "Radio 702, 'MTN acknowledges involvement in unauthorised US technology purchases by Irancell' (bGpNoE25j8Y, 17 December 2026, 9:25): ON HOLD, not rejected. Its content has not been reviewed, and its title uses the word 'acknowledges'. It can be restored if the editor confirms it after watching."
+    ],
+    "concerns": [
+      "VIDEO REQUIRED (editor's instruction): the Radio 702 video is held back until its actual content has been reviewed. The story cannot be published until a video is confirmed or the editor records an exception."
+    ],
+    "editorMustCheck": "Cannot be approved until a suitable publisher video is found, or the editor records an exception."
+  },
+  "sources": [
+    {
+      "title": "MTN Group: Update on US Department of Justice investigation and US Anti-Terrorism Act lawsuits (JSE SENS announcement, December 17, 2026), via Sharenet",
+      "url": "https://www.sharenet.co.za/sens/202612170003A"
+    },
+    {
+      "title": "TechCentral: MTN, Irancell and US technology (December 2026)",
+      "url": "https://techcentral.co.za/mtn-irancell-us-technology-doj/289707/"
+    },
+    {
+      "title": "MyBroadband: MTN, Irancell and US-controlled technology (December 17, 2026)",
+      "url": "https://mybroadband.co.za/news/telecoms/683687-mtn-procured-us-controlled-technology-for-irancell-without-us-government-authorisation.html"
+    },
+    {
+      "title": "Moneyweb: MTN slumps after saying Irancell bought US tech without approval (December 17, 2026)",
+      "url": "https://www.moneyweb.co.za/news/companies-and-deals/irancell-bought-us-tech-without-american-approval-mtn-says/"
+    },
+    {
+      "title": "Daily Investor: New details emerge about United States investigations into MTN (December 2026)",
+      "url": "https://dailyinvestor.com/telecommunications/170135/new-details-emerge-about-united-states-investigations-into-mtn/"
+    },
+    {
+      "title": "MTN Group: Statement on DoJ inquiry (August 24, 2025)",
+      "url": "https://www.mtn.com/mtn-group-statement/"
+    }
+  ],
+  "videoRequired": true
+}

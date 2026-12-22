@@ -1,0 +1,2078 @@
+{
+  "kind": "mantech-draft-import",
+  "version": 1,
+  "createdAt": "2026-12-21T21:46:48.501Z",
+  "note": "Prepared drafts for the editorial desk. Importing creates unapproved Draft stories only.",
+  "entries": [
+    {
+      "fileName": "axis-egypt-ebrd-12-million-mobile-wallet.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "axis-egypt-ebrd-12-million-mobile-wallet",
+          "title": "Egypt's Axis Raises $34.5 Million to Build Beyond the Mobile Wallet",
+          "description": "A European development bank has put $12 million into Axis, an Egyptian wallet company. Who invested, what it does and what comes next.",
+          "category": "african-innovation",
+          "topics": [
+            "business",
+            "news"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Axis, an Egyptian company whose app lets people store and send money by phone, has raised $34.5 million. The European Bank for Reconstruction and Development (EBRD) announced on 16 December that $12 million of that is its own money, in return for a stake in the company."
+            },
+            {
+              "type": "heading",
+              "text": "The deal in numbers"
+            },
+            {
+              "type": "list",
+              "items": [
+                "$34.5 million raised. The EBRD describes this as a Series A round plus a follow-on round, while other reports call it all Series A.",
+                "$12 million of it from the EBRD, which led the Series A.",
+                "Other investors, according to TechCabal: Al Mada Ventures and the SANAD Fund for MSME, with Endeavor Catalyst and Raba also taking part.",
+                "$42.5 million raised by Axis in total so far."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "A Series A is usually the first large investment a young company raises after its early funding. The EBRD said its money will pay for product development, sales and marketing, and day-to-day running costs in Egypt."
+            },
+            {
+              "type": "heading",
+              "text": "What Axis does"
+            },
+            {
+              "type": "paragraph",
+              "text": "Founded in 2021 by Jacques Marco and Ahmed Ragab, Axis runs a mobile wallet that people use to send and receive money, pay bills, shop online, and put in or take out cash. Disrupt Africa reports that it is licensed by the Central Bank of Egypt."
+            },
+            {
+              "type": "paragraph",
+              "text": "It also serves businesses. Its payouts product, used by 300 companies, lets them pay many people at once. A third product, which will let shops accept wallet payments, is planned for the first quarter of 2027. Axis says it had nearly one million registered customers by October 2026, up from about 116,000 in December 2024."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "n8MOWCDdQvA",
+              "title": "Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt",
+              "publisher": "New York Stock Exchange",
+              "url": "https://www.youtube.com/watch?v=n8MOWCDdQvA",
+              "channelUrl": "https://www.youtube.com/@NYSEofficial",
+              "relevance": "Interview with Axis founder and CEO Jacques Marco about the company and mobile money in Egypt, the subject of this story. It was published five days before the EBRD announcement.",
+              "attribution": "Video: \"Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt\" by New York Stock Exchange, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "paragraph",
+              "text": "The company also wants to add savings, investment and borrowing. Our analysis: that is a harder business than moving money. A payments app earns trust one transfer at a time, but lending and savings bring credit risk and closer attention from regulators. The EBRD describes the wider platform as something Axis is \"aiming to develop\", and gives no launch date for those products."
+            },
+            {
+              "type": "heading",
+              "text": "Why a development bank is investing"
+            },
+            {
+              "type": "paragraph",
+              "text": "The EBRD is owned by governments and invests to support private businesses and economic development. It says Axis could increase competition and choice in Egypt's digital payments market, especially for people who are poorly served by traditional financial services. The bank has invested almost €17.5 billion in 249 projects in Egypt since 2012."
+            },
+            {
+              "type": "paragraph",
+              "text": "The competition is strong. TechCabal reports that Vodafone Cash alone held 57% of Egypt's telecom mobile wallets in the first half of 2026."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "For African founders, the deal shows one route to growth: win users with a simple, cheap service, then use that base to raise money for more complex products. South African readers will recognise the pattern, as banks, retailers and mobile networks here also compete to be the one app people use for money."
+            },
+            {
+              "type": "paragraph",
+              "text": "The open questions are the ones that decide whether such companies last. The EBRD's statement and the reports we read do not say how much revenue Axis makes, whether it is profitable, or how many of its registered customers use the app each month."
+            },
+            {
+              "type": "source",
+              "text": "EBRD: EBRD invests US$ 12 million in Egyptian fintech Axis (December 16, 2026)",
+              "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html"
+            },
+            {
+              "type": "source",
+              "text": "TechCabal: Egyptian fintech Axis raises $34.5 million to expand its digital payments business (December 16, 2026)",
+              "url": "https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/"
+            },
+            {
+              "type": "source",
+              "text": "Disrupt Africa: Egyptian fintech Axis raises $34.5m Series A funding to drive growth (December 17, 2026)",
+              "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/axis-egypt-ebrd-12-million-mobile-wallet.jpg",
+            "alt": "The Cairo skyline in haze behind the Nile River, with trees and farmland along the near bank",
+            "creditText": "Cairo and the Nile, 2007, Vyacheslav Argenberg via Wikimedia Commons, CC BY 4.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Nile_River,_Egypt.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "RE-CHECKED against the EBRD's announcement: $34.5 million raised, $12 million from the EBRD, $42.5 million in total. INVESTORS: now named. TechCabal says Al Mada Ventures and SANAD co-led, while Disrupt Africa says they invested alongside the EBRD, so the story does not call them co-leads. 'One million users' is now 'nearly one million registered customers', which is the company's own measure. The comparison with South African apps is our comment.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt",
+              "publisher": "New York Stock Exchange",
+              "channelUrl": "https://www.youtube.com/@NYSEofficial",
+              "videoId": "n8MOWCDdQvA",
+              "url": "https://www.youtube.com/watch?v=n8MOWCDdQvA",
+              "relevance": "Interview with Axis founder and CEO Jacques Marco about the company and mobile money in Egypt, the subject of this story. It was published five days before the EBRD announcement.",
+              "attribution": "Video: \"Endeavor 2026: Axis CEO Jacques Marco on Disrupting Mobile Money in Egypt\" by New York Stock Exchange, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UCG2B6emunc-8ACAChpHv0qQ",
+              "uploaded": "2026-12-11",
+              "length": "6:22"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "EBRD: EBRD invests US$ 12 million in Egyptian fintech Axis (December 16, 2026)",
+            "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-us--12-million-in-egyptian-fintech-axis.html"
+          },
+          {
+            "title": "TechCabal: Egyptian fintech Axis raises $34.5 million to expand its digital payments business (December 16, 2026)",
+            "url": "https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/"
+          },
+          {
+            "title": "Disrupt Africa: Egyptian fintech Axis raises $34.5m Series A funding to drive growth (December 17, 2026)",
+            "url": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "drc-ebola-bundibugyo-outbreak-13000-cases.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "drc-ebola-bundibugyo-outbreak-13000-cases",
+          "title": "DR Congo's Ebola Outbreak Passes 13,000 Confirmed Cases",
+          "description": "6,710 people with confirmed Ebola have died in DR Congo, data to 15 December show. Where it is spreading and where the vaccine trials stand.",
+          "category": "news",
+          "topics": [
+            "science-emerging-tech"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "More than 13,000 people in the Democratic Republic of the Congo (DRC) have now had confirmed Ebola in an outbreak that began in May. The country had reported 13,392 confirmed cases and 6,710 related deaths by 15 December, according to the European Centre for Disease Prevention and Control (ECDC). The World Health Organization (WHO) calls it the largest Ebola outbreak ever recorded in the country."
+            },
+            {
+              "type": "paragraph",
+              "text": "WHO's own last detailed count is older and therefore lower: 12,550 confirmed cases and 6,209 confirmed deaths by 2 December."
+            },
+            {
+              "type": "heading",
+              "text": "Where it is spreading"
+            },
+            {
+              "type": "paragraph",
+              "text": "Cases have been found in eight provinces, but the burden is uneven. Ituri, in the north-east, has had the most, with 8,647. The pressure has moved to neighbouring Nord-Kivu, which in the week to 6 December reported more new cases than Ituri for the third week in a row, 271 against 187."
+            },
+            {
+              "type": "paragraph",
+              "text": "WHO describes transmission as \"high and sustained\". It counted 474 new confirmed cases and 302 deaths in that week, the most deaths in a single week since August."
+            },
+            {
+              "type": "paragraph",
+              "text": "Outside the DRC, the ECDC lists 20 cases in Uganda, nine in Kenya and one in Nigeria, plus a small number of patients treated in Europe. Uganda's outbreak has ended, and the ECDC says community transmission is continuing only in the DRC. The WHO and ECDC updates we read list no cases in South Africa."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "oR3klZriEA0",
+              "title": "DR Congo's Ebola cases surpass 13,000",
+              "publisher": "DW Africa",
+              "url": "https://www.youtube.com/watch?v=oR3klZriEA0",
+              "channelUrl": "https://www.youtube.com/@DWAfrica",
+              "relevance": "DW Africa report on the same milestone this story covers, DR Congo's confirmed cases passing 13,000.",
+              "attribution": "Video: \"DR Congo's Ebola cases surpass 13,000\" by DW Africa, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "Why this outbreak is different"
+            },
+            {
+              "type": "paragraph",
+              "text": "The cause is the Bundibugyo virus, a less common member of the Ebola family. WHO says there is still no approved vaccine or specific treatment for it. About half of the people with confirmed infections in the DRC have died."
+            },
+            {
+              "type": "paragraph",
+              "text": "The response is also working in a conflict zone. WHO lists insecurity, people forced from their homes, a fragile health system and late pay for field workers among the obstacles. In the three weeks to 2 December, health teams saw an average of 81% of known contacts each day, below the 95% target."
+            },
+            {
+              "type": "heading",
+              "text": "Where the vaccine effort stands"
+            },
+            {
+              "type": "list",
+              "items": [
+                "A vaccine trial called Tumaini began in the city of Bunia on 23 October and had enrolled more than 350 people by December.",
+                "A vaccine designed for this virus, ChAdOx1 BDBV, entered the trial on 30 November.",
+                "A second one, made by Moderna, was expected to join shortly, with doses already in the country.",
+                "A separate trial of treatments has enrolled more than 1,100 patients."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "These are trials. None of the vaccines has yet been shown to prevent the disease in this outbreak."
+            },
+            {
+              "type": "heading",
+              "text": "How it spreads"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ebola passes between people through direct contact with the blood or body fluids of someone who is ill or has died, or with contaminated surfaces. People are not infectious until they have symptoms, which can take from two to 21 days to appear. Early signs such as fever, tiredness, headache and a sore throat look like many other illnesses."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "WHO declared the outbreak a public health emergency of international concern in May, and confirmed in November that it still is one. It rates the risk inside the DRC as very high."
+            },
+            {
+              "type": "paragraph",
+              "text": "Our analysis: the number to watch is not only the total. It is how many known contacts are being followed each day, because the virus keeps moving when contacts are missed. Cases in Kenya and Nigeria in October showed that it can travel well beyond the border, which makes the DRC's fight a concern for the whole continent."
+            },
+            {
+              "type": "source",
+              "text": "European Centre for Disease Prevention and Control: Ebola disease outbreak, 2026 (updated December 18, 2026)",
+              "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+            },
+            {
+              "type": "source",
+              "text": "ECDC: Ebola disease outbreak caused by Bundibugyo virus, epidemiological update (December 17, 2026)",
+              "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+            },
+            {
+              "type": "source",
+              "text": "WHO Regional Office for Africa: Weekly External Situation Report 30, data to 6 December 2026",
+              "url": "https://afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026"
+            },
+            {
+              "type": "source",
+              "text": "World Health Organization: Disease Outbreak News, Bundibugyo virus disease, DRC (December 2026)",
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+            },
+            {
+              "type": "source",
+              "text": "World Health Organization: Outbreak determined a public health emergency of international concern (May 17, 2026)",
+              "url": "https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/drc-ebola-bundibugyo-outbreak-13000-cases.jpg",
+            "alt": "The courtyard and red-roofed buildings of the general hospital in Bunia, Ituri province, seen from above, in 2023",
+            "creditText": "Bunia General Hospital, Ituri, 2023, Samuel Bolongo via Wikimedia Commons, CC0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_g%C3%A9n%C3%A9ral_de_Bunia.jpg",
+            "rights": "public-domain"
+          },
+          "researchNotes": "RE-CHECKED: the newest WHO total we could open is 12,550 cases and 6,209 deaths, as of 2 December. WHO's newest weekly report runs to 6 December. The 13,392 total comes from the ECDC, with data to 15 December. Each figure carries its source and date. HEADLINE: now says 'confirmed cases', because that is exactly what is counted. THE TOTALS MOVE: the ECDC updates every Thursday. Please have the numbers checked again on the day you publish. IMAGE: the hospital photo is from 2023, before the outbreak, and the description says so. More recent photos found were of a child's burial, and were not used.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "DR Congo's Ebola cases surpass 13,000",
+              "publisher": "DW Africa",
+              "channelUrl": "https://www.youtube.com/@DWAfrica",
+              "videoId": "oR3klZriEA0",
+              "url": "https://www.youtube.com/watch?v=oR3klZriEA0",
+              "relevance": "DW Africa report on the same milestone this story covers, DR Congo's confirmed cases passing 13,000.",
+              "attribution": "Video: \"DR Congo's Ebola cases surpass 13,000\" by DW Africa, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UCRtIFvovmIXu9vQ69Tmcbow",
+              "uploaded": "2026-12-11",
+              "length": "1:03"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "European Centre for Disease Prevention and Control: Ebola disease outbreak, 2026 (updated December 18, 2026)",
+            "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+          },
+          {
+            "title": "ECDC: Ebola disease outbreak caused by Bundibugyo virus, epidemiological update (December 17, 2026)",
+            "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+          },
+          {
+            "title": "WHO Regional Office for Africa: Weekly External Situation Report 30, data to 6 December 2026",
+            "url": "https://afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026"
+          },
+          {
+            "title": "World Health Organization: Disease Outbreak News, Bundibugyo virus disease, DRC (December 2026)",
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+          },
+          {
+            "title": "World Health Organization: Outbreak determined a public health emergency of international concern (May 17, 2026)",
+            "url": "https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "eskom-tariff-increase-2027-nersa-approves.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "eskom-tariff-increase-2027-nersa-approves",
+          "title": "Eskom Power Will Cost 8.83% More From April, Despite a R30bn Profit",
+          "description": "Nersa has approved Eskom's 2027/28 tariffs. Who pays more, when it starts, and why the size of the increase was settled long before December.",
+          "category": "south-africa",
+          "topics": [
+            "business",
+            "news"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Electricity bought directly from Eskom will cost 8.83% more on average from 1 April 2027. Households supplied by a municipality are affected later: Eskom's price to municipalities rises by 8.84% on 1 July 2027. The National Energy Regulator of South Africa (Nersa) announced the approval on Thursday 17 December, a week after taking the decision on 10 December."
+            },
+            {
+              "type": "heading",
+              "text": "Who pays, and when"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Eskom direct customers: 8.83% on average, from 1 April 2027 to 31 March 2028.",
+                "Municipalities buying from Eskom: 8.84%, from 1 July 2027 to 30 June 2028."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The small gap exists because the two increases start on different dates. Both figures are averages, and an individual bill can rise by more. If you buy from a municipality, what you pay depends on your own municipality's tariff, which is a separate decision."
+            },
+            {
+              "type": "paragraph",
+              "text": "As a simple illustration, an average 8.83% rise would add about R88 to a monthly bill of R1,000 from Eskom, before any change in how much power you use."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "iz362bxeGms",
+              "title": "Eskom customers face up to 8.84% tariff increase",
+              "publisher": "Newzroom Afrika",
+              "url": "https://www.youtube.com/watch?v=iz362bxeGms",
+              "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+              "relevance": "Newzroom Afrika's 18 December discussion of the same Nersa decision this story reports.",
+              "attribution": "Video: \"Eskom customers face up to 8.84% tariff increase\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "Why 8.83%, and not 6.19%"
+            },
+            {
+              "type": "paragraph",
+              "text": "The number was not really set this month. In January 2025 Nersa approved an increase of 6.19% for this period. It later admitted errors in how it had valued Eskom's generation assets, and in August 2025 it announced a settlement that would lift the figure to 8.83%."
+            },
+            {
+              "type": "paragraph",
+              "text": "The high court in Pretoria declined to make that settlement an order of court in December 2025 and set aside Nersa's original decision. Nersa worked the numbers out again in February 2026 and reached the same place: an extra R54.7 billion for Eskom. Of that, R23 billion is to be recovered in 2027/28 and a further R19.7 billion in later years. December's approval mainly decided how money already allowed is spread across customer groups."
+            },
+            {
+              "type": "heading",
+              "text": "The profit question"
+            },
+            {
+              "type": "paragraph",
+              "text": "The increase lands after a strong year for Eskom. Its group profit after tax was R30.3 billion for the year that ended on 31 March 2026, more than double the restated R14 billion of the year before, even though it sold 6.2% less electricity."
+            },
+            {
+              "type": "paragraph",
+              "text": "Profit is not what sets the tariff. Nersa decides how much revenue Eskom may collect over several years, and December's decision did not reopen that amount."
+            },
+            {
+              "type": "paragraph",
+              "text": "Critics say customers are being asked to carry too much. The DA's Kevin Mileham said in September that Eskom \"cannot keep asking households and businesses to fund rising internal costs through ever-higher electricity prices\". The Organisation Undoing Tax Abuse has also objected, and a petition by the Better Governance Initiative against the increase drew more than 18,000 supporters."
+            },
+            {
+              "type": "paragraph",
+              "text": "Eskom faces pressure on the other side. Municipalities owed it R128.3 billion at the end of September, and it expects to sell less electricity again this year. Nersa said it took concerns about the effect on consumers into account. It has not yet published its full reasons, which it says will follow \"in due course\"."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Our reading: the R19.7 billion still to be recovered, and falling sales, are the points to watch. When Eskom sells less than forecast, the regulator's rules allow shortfalls to be reviewed and, if approved, added to later tariffs. That means the 2027 increase may not be the last one shaped by past decisions."
+            },
+            {
+              "type": "source",
+              "text": "TechCentral: Eskom's profit and the 8.83% tariff increase (December 17, 2026)",
+              "url": "https://techcentral.co.za/eskom-profit-tariff-increase/289729/"
+            },
+            {
+              "type": "source",
+              "text": "MyBroadband: South Africa's official electricity price increases for 2027, quoting the Nersa statement (December 17, 2026)",
+              "url": "https://mybroadband.co.za/news/energy/683744-here-are-south-africas-official-electricity-price-increases-coming-in-2027.html"
+            },
+            {
+              "type": "source",
+              "text": "SAnews: Eskom records second year in the green (August 31, 2026)",
+              "url": "https://www.sanews.gov.za/south-africa/eskom-records-second-year-green"
+            },
+            {
+              "type": "source",
+              "text": "The Citizen: Nersa approves 8.83% Eskom tariff hike despite objections (December 17, 2026)",
+              "url": "https://citizen.co.za/news/just-in-nersa-approves-8-83-eskom-tariff-hike-despite-objections"
+            },
+            {
+              "type": "source",
+              "text": "eNCA: Nersa approves 2027 electricity increases (December 2026)",
+              "url": "https://www.enca.com/business-news-top-stories/electricity-bills-set-climb-again-nersa-approves-2027-increases"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/eskom-tariff-increase-2027-nersa-approves.jpg",
+            "alt": "Kusile Power Station in Mpumalanga, with two tall chimneys and a row of pale storage structures, seen across open grassland",
+            "creditText": "Kusile Power Station, 2019, JMK via Wikimedia Commons, CC BY-SA 4.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Kusilekragsentrale,_Mpumalanga,_2019,_a.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "RE-CHECKED: 8.83% and 8.84%, both start dates and the 10 December decision match Nersa's statement as quoted by MyBroadband, The Citizen and TechCentral. Nersa's own page could not be opened. RE-CHECKED: the R30.3 billion profit, for the year to 31 March 2026, is confirmed by the government news agency SAnews. R88 is our own arithmetic: 8.83% of R1,000.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "Eskom customers face up to 8.84% tariff increase",
+              "publisher": "Newzroom Afrika",
+              "channelUrl": "https://www.youtube.com/@newzroomafrika405",
+              "videoId": "iz362bxeGms",
+              "url": "https://www.youtube.com/watch?v=iz362bxeGms",
+              "relevance": "Newzroom Afrika's 18 December discussion of the same Nersa decision this story reports.",
+              "attribution": "Video: \"Eskom customers face up to 8.84% tariff increase\" by Newzroom Afrika, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UCQMML3hAsx-Mz9j9ZN0tThQ",
+              "uploaded": "2026-12-18",
+              "length": "12:51"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "TechCentral: Eskom's profit and the 8.83% tariff increase (December 17, 2026)",
+            "url": "https://techcentral.co.za/eskom-profit-tariff-increase/289729/"
+          },
+          {
+            "title": "MyBroadband: South Africa's official electricity price increases for 2027, quoting the Nersa statement (December 17, 2026)",
+            "url": "https://mybroadband.co.za/news/energy/683744-here-are-south-africas-official-electricity-price-increases-coming-in-2027.html"
+          },
+          {
+            "title": "SAnews: Eskom records second year in the green (August 31, 2026)",
+            "url": "https://www.sanews.gov.za/south-africa/eskom-records-second-year-green"
+          },
+          {
+            "title": "The Citizen: Nersa approves 8.83% Eskom tariff hike despite objections (December 17, 2026)",
+            "url": "https://citizen.co.za/news/just-in-nersa-approves-8-83-eskom-tariff-hike-despite-objections"
+          },
+          {
+            "title": "eNCA: Nersa approves 2027 electricity increases (December 2026)",
+            "url": "https://www.enca.com/business-news-top-stories/electricity-bills-set-climb-again-nersa-approves-2027-increases"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "google-lyria-4-music-model-flow-music.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "google-lyria-4-music-model-flow-music",
+          "title": "Google's Lyria 4 Wants to Be a Studio Partner, Not a Song Button",
+          "description": "Google's new AI music model can build on your own recordings and change one part of a song at a time. What it does, where to try it, what to ask.",
+          "category": "artificial-intelligence",
+          "topics": [
+            "news"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Google has released Lyria 4, an artificial intelligence model that makes music, and it is selling it on control rather than magic. Instead of typing a request and accepting whatever comes back, users can start from their own recording and change one part of a song while leaving the rest alone. It began rolling out on 15 December."
+            },
+            {
+              "type": "heading",
+              "text": "What is new"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Start with your own sound: upload a vocal, a guitar riff or a drum loop, or hum a tune and turn it into an instrument.",
+                "Fix one section: rewrite the words or rework a passage without making the whole song again.",
+                "Swap parts: separate or replace individual instruments or the vocals.",
+                "Change language: translate lyrics between languages including English, Spanish, French, Italian, Portuguese and Japanese while keeping the melody.",
+                "Go longer: tracks can run from 45 seconds to five minutes."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Google says the model draws up a plan of the song first, covering its sections, speed, instruments and lyrics. You can then discuss and adjust that plan. No African languages are among the six Google names for lyric translation."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "7xRooahzm-8",
+              "title": "Making a track with Mathame and Lyria 4",
+              "publisher": "Google DeepMind",
+              "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+              "channelUrl": "https://www.youtube.com/@googledeepmind",
+              "relevance": "Google DeepMind's own film of the duo Mathame making a track with Lyria 4, the model this story explains. It is company promotional material.",
+              "attribution": "Video: \"Making a track with Mathame and Lyria 4\" by Google DeepMind, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "Where you can use it"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Google Flow Music, Google's music-making service: available now, including the editing tools.",
+                "Google AI Studio and the Gemini API, for developers: available now, but uploads are limited to instrumental recordings for the moment.",
+                "The Gemini app: an early preview for eligible Google AI Ultra subscribers. Google says the editing tools and wider access will come in the next few months.",
+                "YouTube's Dream Track: rolling out in Shorts."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Google says vocal uploads and some other features vary by product and region. Its announcements do not list countries, so check what Flow Music offers you before making plans around it."
+            },
+            {
+              "type": "heading",
+              "text": "The questions musicians will ask"
+            },
+            {
+              "type": "paragraph",
+              "text": "Google says Lyria 4 was trained on material that YouTube and Google have a right to use under their terms of service, partner agreements and the law. It has not published a list of that material. If a user names an artist in a request, Google says the model treats it as broad inspiration, and filters check the results against existing songs."
+            },
+            {
+              "type": "paragraph",
+              "text": "Every track made or edited with Lyria 4 carries SynthID, a hidden audio watermark that listeners cannot hear. Anyone can check for it using the Gemini app or Google's detection website. That matters as streaming services tighten their rules: DJ Mag reports that TIDAL said last month it would begin deleting music made entirely with AI."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Our analysis: the first wave of AI music tools tried to replace the process of making a song. Lyria 4 tries to fit inside it. For a young producer with a phone recording and no studio budget, being able to build a full arrangement around a hummed melody is useful. Google itself says small fixes inside a busy mix, unusual changes of rhythm and pronunciation in some languages still need work. The artists it quotes were given early access, so wait for independent reviews before accepting its claims about quality."
+            },
+            {
+              "type": "paragraph",
+              "text": "If you plan to release something made with it, read the terms of Google and of your streaming distributor first, and be open with listeners about how it was made."
+            },
+            {
+              "type": "source",
+              "text": "Google: Introducing Lyria 4 in Google Flow Music (December 15, 2026)",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+            },
+            {
+              "type": "source",
+              "text": "Google DeepMind: Lyria 4, AI music generation and co-production (December 15, 2026)",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            },
+            {
+              "type": "source",
+              "text": "DJ Mag: Google launches Lyria 4 AI music model (December 16, 2026)",
+              "url": "https://djmag.com/news/google-launches-lyria-4-ai-music-model-built-work-collaborator-studio"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/google-lyria-4-music-model-flow-music.jpg",
+            "alt": "A large mixing console in a dimly lit recording studio, with speakers and a screen above it",
+            "creditText": "Mixing console at Small Pond studio, 2016, Cashlee69 via Wikimedia Commons, CC BY-SA 4.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Neve_81_Series_Mixing_Console.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "RE-CHECKED against both Google announcements: features, song length, languages, watermark and availability. CORRECTED: where you can use it now shows that developers can upload only instrumental recordings for now, that editing is not yet in the Gemini app, and that features vary by region. Google's own list of weaknesses was added. Performance claims are Google's. Nobody here has tested the model.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "Making a track with Mathame and Lyria 4",
+              "publisher": "Google DeepMind",
+              "channelUrl": "https://www.youtube.com/@googledeepmind",
+              "videoId": "7xRooahzm-8",
+              "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+              "relevance": "Google DeepMind's own film of the duo Mathame making a track with Lyria 4, the model this story explains. It is company promotional material.",
+              "attribution": "Video: \"Making a track with Mathame and Lyria 4\" by Google DeepMind, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+              "uploaded": "2026-12-15",
+              "length": "4:00"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "Google: Introducing Lyria 4 in Google Flow Music (December 15, 2026)",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+          },
+          {
+            "title": "Google DeepMind: Lyria 4, AI music generation and co-production (December 15, 2026)",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+          },
+          {
+            "title": "DJ Mag: Google launches Lyria 4 AI music model (December 16, 2026)",
+            "url": "https://djmag.com/news/google-launches-lyria-4-ai-music-model-built-work-collaborator-studio"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "matric-2026-provinces-no-pass-rate-ranking.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "matric-2026-provinces-no-pass-rate-ranking",
+          "title": "Matric Results Will No Longer Rank Provinces by Pass Rate",
+          "description": "Provinces will be assessed separately on throughput, Bachelor's passes, distinctions and key subjects. The pass rate itself is not being scrapped.",
+          "category": "south-africa",
+          "topics": [
+            "news"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "When the 2026 matric results are announced in January, provinces will no longer be ranked by their overall pass rate. Instead, each province's performance will be assessed separately across several indicators. Basic Education Minister Siviwe Gwarube announced the change at a media briefing on Friday 18 December, saying that a pass rate alone does not show how well a province's schools are doing."
+            },
+            {
+              "type": "heading",
+              "text": "What replaces the ranking"
+            },
+            {
+              "type": "paragraph",
+              "text": "According to the government news agency SAnews, the indicators will include:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Learner throughput: how many of the learners who enter the school system reach matric.",
+                "Bachelor's passes.",
+                "Distinctions.",
+                "Participation in Mathematics, Technical Mathematics, Physical Sciences, Accounting and Economics: how many learners take these subjects.",
+                "Performance in those same subjects."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The performance of independent schools will also be reflected separately."
+            },
+            {
+              "type": "heading",
+              "text": "The pass rate is not being abolished"
+            },
+            {
+              "type": "paragraph",
+              "text": "The matric pass rate itself stays. What is ending is the practice of ranking provinces against one another by that single figure. Provinces will still be assessed, but on several indicators rather than in a league table based on the pass rate."
+            },
+            {
+              "type": "paragraph",
+              "text": "The reports we read do not say whether each province's pass rate will still be published alongside the new indicators, or exactly how the results will be laid out."
+            },
+            {
+              "type": "quote",
+              "text": "A province cannot be judged solely on how many learners pass matric if we do not also consider how many learners make it to matric and what they achieve when they get there.",
+              "attribution": "Siviwe Gwarube, Minister of Basic Education, quoted by SAnews",
+              "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+            },
+            {
+              "type": "heading",
+              "text": "Why the department wants to move on"
+            },
+            {
+              "type": "paragraph",
+              "text": "The Class of 2025 achieved a record national pass rate of 88%, and every one of the country's 75 education districts reached at least 80% for the first time. The minister's argument is that such numbers can hide as much as they show."
+            },
+            {
+              "type": "paragraph",
+              "text": "The change was first signalled in October, when the minister said provinces would be judged on a \"broader basket of quality indicators\". She said an \"obsession\" with the pass rate had encouraged the wrong behaviour, describing weaker learners being held back in Grade 11 or prevented from reaching Grade 12, and learners being steered to Mathematical Literacy instead of Mathematics to improve a school's results."
+            },
+            {
+              "type": "heading",
+              "text": "When the results come out"
+            },
+            {
+              "type": "paragraph",
+              "text": "The minister is due to announce the national results on Monday 11 January 2027 in Midrand. Candidates can get their individual results from Tuesday 12 January, through their schools and other authorised channels. Both steps depend on the quality-assurance body Umalusi approving the results."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "4dUQ2j_-b4M",
+              "title": "2026 Matric marking completed, results set for 11 January 2027",
+              "publisher": "SABC News",
+              "url": "https://www.youtube.com/watch?v=4dUQ2j_-b4M",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "relevance": "SABC News report on the 18 December ministerial briefing, covering the marking and the results date given in this story.",
+              "attribution": "Video: \"2026 Matric marking completed, results set for 11 January 2027\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "paragraph",
+              "text": "Marking is complete. More than 57,000 markers worked through about 12.4 million scripts at 196 centres, and 962,832 candidates had registered for the exams. The department says no question paper leaks have been confirmed, based on the information it has. It is still dealing with isolated cases of suspected irregularities."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "The change is about how provincial performance is reported. Nothing in it alters how an individual learner's result is worked out."
+            },
+            {
+              "type": "paragraph",
+              "text": "Our analysis: what gets measured tends to shape what schools focus on. If dropout and subject choice become part of the headline story, provinces lose some of the reward for having fewer, stronger candidates write. The test will be whether the new figures are published clearly enough for parents to use, or whether others simply rebuild the old ranking. If you are waiting for results, the minister's own message is worth repeating: they \"do not define your worth\"."
+            },
+            {
+              "type": "source",
+              "text": "SAnews: Basic Education to scrap provincial matric pass rate rankings (December 18, 2026)",
+              "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+            },
+            {
+              "type": "source",
+              "text": "Voice of the Cape: Matric marking completed as department announces changes to provincial performance rankings (December 2026)",
+              "url": "https://vocfm.co.za/matric-marking-completed-as-department-announces-changes-to-provincial-performance-rankings/"
+            },
+            {
+              "type": "source",
+              "text": "SAnews: Matric marking completed, results to be announced in January (December 18, 2026)",
+              "url": "https://www.sanews.gov.za/south-africa/matric-marking-completed-results-be-announced-january"
+            },
+            {
+              "type": "source",
+              "text": "Inside Education: Gwarube wants to end matric pass-rate 'obsession' (October 11, 2026)",
+              "url": "https://insideeducation.co.za/nsc-readiness-gwarube-wants-to-end-matric-pass-rate-obsession/"
+            },
+            {
+              "type": "source",
+              "text": "IOL: No matric exam paper leaks detected in 2026 (December 18, 2026)",
+              "url": "https://iol.co.za/mercury/news/2026-12-18-no-matric-exam-paper-leaks-detected-in-2026-as-marking-of-124-million-scripts-completed/"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/matric-2026-provinces-no-pass-rate-ranking.jpg",
+            "alt": "The gate and buildings of the Department of Basic Education's head office in Struben Street, Pretoria, seen from the street behind trees",
+            "creditText": "Department of Basic Education head office, Pretoria, 2018, Vanbasten 23 via Wikimedia Commons, CC BY-SA 3.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Department_of_Basic_Education.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "REVISED: the opening now says provinces will be assessed separately across several indicators; each indicator has its own bullet, following SAnews's list; a new section says plainly that the pass rate itself is not being abolished. Dates unchanged and confirmed: national results on 11 January 2027 and individual results from 12 January, both subject to Umalusi's approval (SAnews). IMAGE: the party portrait is replaced by the department's head office (Wikimedia Commons, CC BY-SA 3.0, 2018). The address on the gate, 222 Struben Street, matches the department's contact page. An alternative is a 2012 USAID photo of a science lesson (public domain), not used because it shows identifiable children. Not confirmed: whether provincial pass rates will still be published. The story says so.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "2026 Matric marking completed, results set for 11 January 2027",
+              "publisher": "SABC News",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "videoId": "4dUQ2j_-b4M",
+              "url": "https://www.youtube.com/watch?v=4dUQ2j_-b4M",
+              "relevance": "SABC News report on the 18 December ministerial briefing, covering the marking and the results date given in this story.",
+              "attribution": "Video: \"2026 Matric marking completed, results set for 11 January 2027\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+              "uploaded": "2026-12-18",
+              "length": "2:40"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "SAnews: Basic Education to scrap provincial matric pass rate rankings (December 18, 2026)",
+            "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+          },
+          {
+            "title": "Voice of the Cape: Matric marking completed as department announces changes to provincial performance rankings (December 2026)",
+            "url": "https://vocfm.co.za/matric-marking-completed-as-department-announces-changes-to-provincial-performance-rankings/"
+          },
+          {
+            "title": "SAnews: Matric marking completed, results to be announced in January (December 18, 2026)",
+            "url": "https://www.sanews.gov.za/south-africa/matric-marking-completed-results-be-announced-january"
+          },
+          {
+            "title": "Inside Education: Gwarube wants to end matric pass-rate 'obsession' (October 11, 2026)",
+            "url": "https://insideeducation.co.za/nsc-readiness-gwarube-wants-to-end-matric-pass-rate-obsession/"
+          },
+          {
+            "title": "IOL: No matric exam paper leaks detected in 2026 (December 18, 2026)",
+            "url": "https://iol.co.za/mercury/news/2026-12-18-no-matric-exam-paper-leaks-detected-in-2026-as-marking-of-124-million-scripts-completed/"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "mongane-wally-serote-poet-dies-82.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "mongane-wally-serote-poet-dies-82",
+          "title": "Mongane Wally Serote, Poet of the Struggle, Dies at 82",
+          "description": "South Africa's National Poet Laureate, former MP and founding CEO of Freedom Park has died aged 82. A look at his life, his writing and his legacy.",
+          "category": "news",
+          "topics": [
+            "south-africa"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Mongane Wally Serote, whose poems gave voice to black life under apartheid and who later helped to build a national memorial to those who died for freedom, died on 15 December 2026, aged 82, following a short illness. Two days later, mourners gathered at Freedom Park in Pretoria, the place he helped to create, to remember him."
+            },
+            {
+              "type": "heading",
+              "text": "From Alexandra to the page"
+            },
+            {
+              "type": "paragraph",
+              "text": "Serote was born on 8 May 1944 in Sophiatown. His family moved to Alexandra when he was small, and he later attended Morris Isaacson High School in Soweto. According to the Presidency, he joined the ANC in the 1960s. In 1969 he was detained under the Terrorism Act and held for nine months in solitary confinement before being released without charge."
+            },
+            {
+              "type": "paragraph",
+              "text": "His first collection, Yakhal'inkomo, was published in 1972. Sport, Arts and Culture Minister Gayton McKenzie said it announced the arrival of a remarkable literary voice. Later work included the long poem Third World Express, which became a stage musical at the Joburg Theatre in 2022."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "acshJlw5axQ",
+              "title": "South Africa mourns literary giant Wally Serote",
+              "publisher": "SABC News",
+              "url": "https://www.youtube.com/watch?v=acshJlw5axQ",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "relevance": "SABC News report on South Africa mourning Serote, the subject of this story.",
+              "attribution": "Video: \"South Africa mourns literary giant Wally Serote\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "Exile, and art as resistance"
+            },
+            {
+              "type": "paragraph",
+              "text": "A Fulbright scholarship took him to the United States, where he completed a Master of Fine Arts degree at Columbia University in 1979. In exile in Botswana he helped to establish the Medu Art Ensemble, where artists and writers organised against apartheid through their work. The ANC says he also served in its underground structures and in uMkhonto we Sizwe."
+            },
+            {
+              "type": "heading",
+              "text": "Parliament and the Constitution"
+            },
+            {
+              "type": "paragraph",
+              "text": "Serote came home in 1990, after the liberation movements were unbanned. In 1994 he became a member of the first democratic Parliament, and he sat in the Constitutional Assembly, which drafted the 1996 Constitution."
+            },
+            {
+              "type": "paragraph",
+              "text": "According to Freedom Park, he chaired Parliament's Select Committee on Arts and Culture."
+            },
+            {
+              "type": "heading",
+              "text": "Building a place to remember"
+            },
+            {
+              "type": "paragraph",
+              "text": "He then took on the job of turning an idea into a place. Freedom Park says he worked full time on developing the project, and in 2002 he became the founding chief executive of the Freedom Park Trust, a post he held until he retired in March 2011. Freedom Park said it owes \"an immeasurable debt\" to his vision, leadership and intellectual contribution."
+            },
+            {
+              "type": "paragraph",
+              "text": "In 2018 he became South Africa's third National Poet Laureate, a title he still held when he died."
+            },
+            {
+              "type": "heading",
+              "text": "How he is being remembered"
+            },
+            {
+              "type": "paragraph",
+              "text": "In a statement on 16 December, President Cyril Ramaphosa paid tribute to him:"
+            },
+            {
+              "type": "quote",
+              "text": "Our country mourns a patriot and a giant. Dr. Serote epitomised the saying that the pen is mightier than the sword. His writings inspired a generation and his wisdom and eloquence with words will be sorely missed.",
+              "attribution": "President Cyril Ramaphosa, statement issued by the Presidency, 16 December 2026",
+              "url": "https://thepresidency.gov.za/president-ramaphosa-expresses-condolences-family-dr-serote"
+            },
+            {
+              "type": "paragraph",
+              "text": "His honours included the Order of Ikhamanga in Silver, conferred in September 2007; the Noma Award for Publishing in Africa, which he won in 1993 for Third World Express; and the Golden Wreath of the Struga Poetry Evenings."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Many struggle figures are remembered for what they fought against. Serote can also be remembered for what he built: a body of poetry, a movement of artists and a national place of memory. For readers who know the name but not the work, Yakhal'inkomo is a good place to begin."
+            },
+            {
+              "type": "source",
+              "text": "The Presidency: President Ramaphosa expresses condolences to the family of Dr Serote (December 16, 2026)",
+              "url": "https://thepresidency.gov.za/president-ramaphosa-expresses-condolences-family-dr-serote"
+            },
+            {
+              "type": "source",
+              "text": "Freedom Park: Freedom Park pays tribute to its founding Chief Executive Officer, Dr Mongane Wally Serote (December 15, 2026)",
+              "url": "https://www.freedompark.co.za/freedom-park-pays-tribute-to-its-founding-chief-executive-officer-dr-mongane-wally-serote/"
+            },
+            {
+              "type": "source",
+              "text": "Parliament of South Africa: Presiding Officers pay tribute to Prof Mongane Wally Serote (December 15, 2026)",
+              "url": "https://www.parliament.gov.za/press-releases/parliaments-presiding-officers-pay-tribute-prof-mongane-wally-serote"
+            },
+            {
+              "type": "source",
+              "text": "SAnews: McKenzie mourns literary icon Wally Serote (December 15, 2026)",
+              "url": "https://www.sanews.gov.za/node/86392"
+            },
+            {
+              "type": "source",
+              "text": "eNCA: Wally Serote remembered (December 17, 2026)",
+              "url": "https://www.enca.com/news/wally-serote-remembered-humble-man-who-stood-his-ground"
+            },
+            {
+              "type": "source",
+              "text": "The National: Mongane Wally Serote, the poet who turned words into weapons of liberation, dies at 82 (December 17, 2026)",
+              "url": "https://thenational.co.za/culture/2026-12-17-mongane-wally-serote-the-poet-who-turned-words-into-weapons-of-liberation-dies-at-82/"
+            },
+            {
+              "type": "source",
+              "text": "South African History Online: Mongane Wally Serote",
+              "url": "https://www.sahistory.org.za/people/mongane-wally-serote"
+            },
+            {
+              "type": "source",
+              "text": "Daily Maverick: Farewell to a giant of SA letters and culture (December 18, 2026)",
+              "url": "https://dailymaverick.co.za/opinionista/2026-12-18-farewell-to-a-giant-of-sa-letters-and-culture-remembering-mongane-wally-serote"
+            },
+            {
+              "type": "source",
+              "text": "The Citizen: ANC veteran, poet and author Wally Serote dies at 82 (December 15, 2026)",
+              "url": "https://citizen.co.za/news/anc-veteran-poet-author-wally-serote-dies"
+            },
+            {
+              "type": "source",
+              "text": "Cape Argus: Gregory Maqoma's musical 'Third World Express' is an ode to SA's history (September 17, 2022)",
+              "url": "https://capeargus.co.za/entertainment/whats-on/joburg/2022-09-17-gregory-maqomas-musical-third-world-express-is-an-ode-to-sas-history"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/mongane-wally-serote-poet-dies-82.jpg",
+            "alt": "The stone amphitheatre and circular paths of Freedom Park in Pretoria, with a row of tall masts behind",
+            "creditText": "Freedom Park, Pretoria, 2012, ~ souTH AFRica ~ via Wikimedia Commons, CC BY 3.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Freedom_Park_and_pond,_Pretoria_-_panoramio.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "REVISED: 'South Africa's National Poet Laureate' in the introduction; death simplified to 15 December 2026, aged 82, after a short illness (Presidency and Freedom Park for the date and age; eNCA and The National for the short illness). ANC: 'joined the ANC in the 1960s' is attributed to the Presidency, which says so in its statement. COMMITTEE (editor decision, 21 Dec 2026): the story now uses only Freedom Park's wording, Select Committee on Arts and Culture, attributed to Freedom Park. Parliament's tribute names the Portfolio Committee on Arts, Culture, Science and Technology; that wording and its indigenous knowledge systems detail were removed. Parliament's tribute remains a source for the Order of Ikhamanga (2007). ADDED: Freedom Park's official tribute (2002 to March 2011 as founding CEO) and the Presidency statement as sources; the President's quotation now comes from the Presidency itself; honours from Parliament (Ikhamanga, 2007), SA History Online (Noma Award, 1993) and The National (Struga Golden Wreath). FORMATTING: the President's quotation now has its own introduction and the honours have their own paragraph. The memorial venue is given as Freedom Park, following eNCA's report after the service. IMAGE unchanged: Freedom Park (the only openly licensed portrait found is too small).",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "South Africa mourns literary giant Wally Serote",
+              "publisher": "SABC News",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "videoId": "acshJlw5axQ",
+              "url": "https://www.youtube.com/watch?v=acshJlw5axQ",
+              "relevance": "SABC News report on South Africa mourning Serote, the subject of this story.",
+              "attribution": "Video: \"South Africa mourns literary giant Wally Serote\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+              "uploaded": "2026-12-16",
+              "length": "3:13"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "The Presidency: President Ramaphosa expresses condolences to the family of Dr Serote (December 16, 2026)",
+            "url": "https://thepresidency.gov.za/president-ramaphosa-expresses-condolences-family-dr-serote"
+          },
+          {
+            "title": "Freedom Park: Freedom Park pays tribute to its founding Chief Executive Officer, Dr Mongane Wally Serote (December 15, 2026)",
+            "url": "https://www.freedompark.co.za/freedom-park-pays-tribute-to-its-founding-chief-executive-officer-dr-mongane-wally-serote/"
+          },
+          {
+            "title": "Parliament of South Africa: Presiding Officers pay tribute to Prof Mongane Wally Serote (December 15, 2026)",
+            "url": "https://www.parliament.gov.za/press-releases/parliaments-presiding-officers-pay-tribute-prof-mongane-wally-serote"
+          },
+          {
+            "title": "SAnews: McKenzie mourns literary icon Wally Serote (December 15, 2026)",
+            "url": "https://www.sanews.gov.za/node/86392"
+          },
+          {
+            "title": "eNCA: Wally Serote remembered (December 17, 2026)",
+            "url": "https://www.enca.com/news/wally-serote-remembered-humble-man-who-stood-his-ground"
+          },
+          {
+            "title": "The National: Mongane Wally Serote, the poet who turned words into weapons of liberation, dies at 82 (December 17, 2026)",
+            "url": "https://thenational.co.za/culture/2026-12-17-mongane-wally-serote-the-poet-who-turned-words-into-weapons-of-liberation-dies-at-82/"
+          },
+          {
+            "title": "South African History Online: Mongane Wally Serote",
+            "url": "https://www.sahistory.org.za/people/mongane-wally-serote"
+          },
+          {
+            "title": "Daily Maverick: Farewell to a giant of SA letters and culture (December 18, 2026)",
+            "url": "https://dailymaverick.co.za/opinionista/2026-12-18-farewell-to-a-giant-of-sa-letters-and-culture-remembering-mongane-wally-serote"
+          },
+          {
+            "title": "The Citizen: ANC veteran, poet and author Wally Serote dies at 82 (December 15, 2026)",
+            "url": "https://citizen.co.za/news/anc-veteran-poet-author-wally-serote-dies"
+          },
+          {
+            "title": "Cape Argus: Gregory Maqoma's musical 'Third World Express' is an ode to SA's history (September 17, 2022)",
+            "url": "https://capeargus.co.za/entertainment/whats-on/joburg/2022-09-17-gregory-maqomas-musical-third-world-express-is-an-ode-to-sas-history"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "openai-skydive-chatgpt-who-can-use-it.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "openai-skydive-chatgpt-who-can-use-it",
+          "title": "OpenAI's Skydive Lets You Run Your Computer by Voice. Who Can Use It?",
+          "description": "OpenAI widened access to Skydive on 18 December, adding Windows and a limited trial for Plus. Who qualifies, when it ends and what to watch for.",
+          "category": "artificial-intelligence",
+          "topics": [
+            "devices",
+            "news"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "OpenAI has widened access to Skydive, the tool that lets ChatGPT see your computer screen and then click, type and move through your apps for you. It launched on Mac on 14 December for people on higher-priced plans. On 18 December OpenAI added Windows, and it is now offering a short free trial to ChatGPT Plus subscribers. Most people still cannot simply open ChatGPT and use it."
+            },
+            {
+              "type": "heading",
+              "text": "Who can use it"
+            },
+            {
+              "type": "paragraph",
+              "text": "Access depends on your plan and where you live. These are OpenAI's published rules as of 19 December:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "ChatGPT Pro (all three levels): included, except in the European Economic Area, the United Kingdom and Switzerland.",
+                "ChatGPT Business, Premium seat: included everywhere ChatGPT is available.",
+                "ChatGPT Plus: trial only, with the same regional exceptions as Pro.",
+                "ChatGPT Business, Standard seat: trial only, anywhere ChatGPT Business is available.",
+                "Free and Go: not on OpenAI's list of plans with access."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How the trial works"
+            },
+            {
+              "type": "list",
+              "items": [
+                "You get up to one hour a week, at the standard speed.",
+                "Your week starts the first time you use Skydive, and the hour resets every seven days.",
+                "It ends for everyone on 2 January 2027 at 10am Pacific time, which is 8pm in South Africa, even if you have minutes left.",
+                "There is nothing to sign up for or buy. After it ends, Plus users need to upgrade to Pro to keep Skydive."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "OpenAI is switching the trial on gradually, so some people who qualify may not see it yet. You need the latest ChatGPT desktop app, and on a Mac you need macOS 26 or later."
+            },
+            {
+              "type": "heading",
+              "text": "Is it available in South Africa?"
+            },
+            {
+              "type": "paragraph",
+              "text": "South Africa is not among the excluded regions, so a Pro subscriber here should qualify under OpenAI's published rules, and Plus subscribers should qualify for the trial. OpenAI does not mention South Africa by name in the pages we read, and we have not tested it."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "PTuBIC_1tmc",
+              "title": "Meet Skydive in ChatGPT",
+              "publisher": "OpenAI",
+              "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+              "channelUrl": "https://www.youtube.com/@OpenAI",
+              "relevance": "OpenAI's own launch video showing Skydive, the product this story explains. It is company promotional material.",
+              "attribution": "Video: \"Meet Skydive in ChatGPT\" by OpenAI, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "What it does"
+            },
+            {
+              "type": "paragraph",
+              "text": "Ask where a setting is and Skydive can point to it. Ask it to change the setting and it can do so with its own cursor, while you watch and correct it. OpenAI says it responds 17 times faster than ChatGPT's older computer-control feature at the standard speed. That is the company's own test, not an independent one."
+            },
+            {
+              "type": "paragraph",
+              "text": "Use is limited on full plans too. On Pro and Business Premium, Skydive draws on the same allowance as ChatGPT Work and Codex, and it counts while it is listening, even if you say nothing."
+            },
+            {
+              "type": "heading",
+              "text": "Think before you hand over the mouse"
+            },
+            {
+              "type": "list",
+              "items": [
+                "It sees your screen. Close banking, medical and private work windows first.",
+                "OpenAI says it does not keep screen images, video or audio from Skydive, but may keep a transcript, a text summary of your screen and a record of actions if a safety check is triggered.",
+                "It is designed to pause for review before steps such as sending a message or permanently deleting files. Keep watching anyway.",
+                "Press Stop to end a task. OpenAI warns that moving your mouse can pause Skydive, but some actions may continue."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Our analysis: the useful idea here is not speed. It is that someone who does not know where a button is can ask for it in plain language. That could help new computer users and people with disabilities. For now, though, full access sits behind OpenAI's most expensive plans, and giving any AI control of a computer calls for trust that should be earned slowly. If you try it, start with something you can easily undo."
+            },
+            {
+              "type": "source",
+              "text": "OpenAI: Meet Skydive (December 14, 2026, updated December 18, 2026)",
+              "url": "https://openai.com/index/meet-skydive/"
+            },
+            {
+              "type": "source",
+              "text": "OpenAI Help Center: Using Skydive on Mac and Windows",
+              "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+            },
+            {
+              "type": "source",
+              "text": "OpenAI Help Center: Skydive holiday promo",
+              "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/openai-skydive-chatgpt-who-can-use-it.jpg",
+            "alt": "A desktop computer, keyboard, mouse and notebook on a wooden desk beside a window",
+            "creditText": "A desktop computer on a desk, Luke Chesser via Wikimedia Commons, CC0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg",
+            "rights": "public-domain"
+          },
+          "researchNotes": "UPDATED: the story now leads with the 18 December changes and has a separate section on the trial's limits. TIME LIMIT: the trial ends on 2 January 2027. The story needs an update after that date. 8pm is our conversion: 10am Pacific standard time is 18:00 UTC, or 20:00 in South Africa. South African access is inferred from OpenAI's rules, which exclude only named regions. It was not tested, and the story says so.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "Meet Skydive in ChatGPT",
+              "publisher": "OpenAI",
+              "channelUrl": "https://www.youtube.com/@OpenAI",
+              "videoId": "PTuBIC_1tmc",
+              "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+              "relevance": "OpenAI's own launch video showing Skydive, the product this story explains. It is company promotional material.",
+              "attribution": "Video: \"Meet Skydive in ChatGPT\" by OpenAI, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+              "uploaded": "2026-12-14",
+              "length": "2:20"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "OpenAI: Meet Skydive (December 14, 2026, updated December 18, 2026)",
+            "url": "https://openai.com/index/meet-skydive/"
+          },
+          {
+            "title": "OpenAI Help Center: Using Skydive on Mac and Windows",
+            "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+          },
+          {
+            "title": "OpenAI Help Center: Skydive holiday promo",
+            "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "orlando-pirates-carling-knockout-title-chiefs.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "orlando-pirates-carling-knockout-title-chiefs",
+          "title": "Mbuthuma Double Sinks Chiefs as Pirates Keep the Carling Knockout",
+          "description": "Looking back at the 12 December final in Durban: how Yanela Mbuthuma settled the Soweto derby and how both clubs did in their next league games.",
+          "category": "south-african-football",
+          "topics": [
+            "football",
+            "south-africa"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A week on from the Carling Knockout final, the match still belongs to one player. On Saturday 12 December, Yanela Mbuthuma scored twice and set up the third goal as Orlando Pirates beat Kaizer Chiefs 3-1 at Moses Mabhida Stadium in Durban. Pirates kept the trophy they won last season. This is how the final unfolded, and how both clubs did in their next league matches."
+            },
+            {
+              "type": "heading",
+              "text": "How the 12 December final was won"
+            },
+            {
+              "type": "paragraph",
+              "text": "Chiefs gave Pirates the start they wanted. In the fifth minute defender Rushwin Dortley tried to pass back to goalkeeper Brandon Petersen, but the ball fell short, and Mbuthuma ran through to score."
+            },
+            {
+              "type": "paragraph",
+              "text": "Chiefs recovered well. Pule Mmodi was fouled in the box by Kamogelo Sebelebele, and Wandile Duba scored the penalty in the 29th minute. It was his fifth goal of the competition, and the teams went in level at half-time."
+            },
+            {
+              "type": "paragraph",
+              "text": "Pirates were sharper after the break. Sebelebele made up for the penalty by driving in from the right and finding Mbuthuma, who scored from a tight angle ten minutes into the half. Mfundo Vilakazi then came close to a second equaliser for Chiefs when his long-range shot clipped the outside of the post. In the 73rd minute Mbuthuma crossed low for Tshepang Moremi, and the final was decided."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "RC4l-fB4-10",
+              "title": "Pirates outsmart Chiefs to retain the Carling Cup",
+              "publisher": "SABC News",
+              "url": "https://www.youtube.com/watch?v=RC4l-fB4-10",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "relevance": "SABC News report on the 12 December final this story looks back at.",
+              "attribution": "Video: \"Pirates outsmart Chiefs to retain the Carling Cup\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "What it means in the record books"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Pirates are the first club to win the League Cup twice since it became the Carling Knockout.",
+                "It is their third League Cup title overall, after 2011 and 2025, according to SuperSport.",
+                "It is their first trophy of the 2026/27 season.",
+                "Chiefs hold the record with 13 League Cup titles, but have not won one since 2010."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "The league games that followed"
+            },
+            {
+              "type": "paragraph",
+              "text": "Neither team built on the final straight away. Chiefs drew 1-1 with TS Galaxy on Tuesday 15 December, back at Moses Mabhida Stadium, after Victor Letsoalo cancelled out Ethan Chislett's goal. In the same midweek round Pirates drew 0-0 with Richards Bay, the first time this season they had failed to score in the league, according to LadumaAnalytics."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Our analysis: finals are often settled by mistakes, and Chiefs will feel this one was. They gave away the first goal and could have been level again at 2-1. But the difference between the sides was also Mbuthuma, who had a hand in all three Pirates goals and had scored against Chiefs in the league derby a little over a month earlier."
+            },
+            {
+              "type": "paragraph",
+              "text": "For Pirates, a trophy before Christmas eases the pressure and sets a standard for the second half of the season. For Chiefs, a wait for this title that stretches back to 2010 goes on."
+            },
+            {
+              "type": "source",
+              "text": "Orlando Pirates: Buccaneers retain Carling Knockout Cup (December 12, 2026)",
+              "url": "https://www.orlandopiratesfc.com/news/buccaneers-retain-carling-knockout-cup/"
+            },
+            {
+              "type": "source",
+              "text": "SuperSport: Pirates down Chiefs to claim Carling Knockout glory (December 12, 2026)",
+              "url": "https://supersport.com/football/news/a654f41d-c8d1-4769-afd9-7198ceef868a/pirates-down-chiefs-to-claim-carling-knockout-glory"
+            },
+            {
+              "type": "source",
+              "text": "SABC News: Pirates beat Chiefs 3-1, retain Carling Knockout title (December 12, 2026)",
+              "url": "https://www.sabcnews.com/sabcnews/pirates-beat-chiefs-3-1-retain-carling-knockout-title/"
+            },
+            {
+              "type": "source",
+              "text": "GOAL: Kaizer Chiefs 1-1 TS Galaxy (December 15, 2026)",
+              "url": "https://www.goal.com/en-za/lists/ts-galaxy-1-1-kaizer-chiefs-we-re-an-average-team-orlando-pirates-and-mamelodi-sundowns-are-far-ahead-of-us-bring-in-benni-mccarthy-asap-brandon-peterson-is-finished/blt4df1de1240f62b62"
+            },
+            {
+              "type": "source",
+              "text": "LadumaAnalytics: PSL midweek games (December 18, 2026)",
+              "url": "https://ladumaanalytics.substack.com/p/noughts-and-crosses-psl-midweek-games"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/orlando-pirates-carling-knockout-title-chiefs.jpg",
+            "alt": "The outside of Moses Mabhida Stadium in Durban, with its white roof and tall arch against a clear blue sky",
+            "creditText": "Moses Mabhida Stadium, Durban, 2011, Hansueli Krapf via Wikimedia Commons, CC BY-SA 4.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:2011-06-22_11-37-54_South_Africa_-_Durban_-_Moses_Mabhida_Stadium_Ausschnitt.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "UNCHANGED: already written as a look back at the 12 December final, as you asked. DATE: the first paragraph says the match was on 12 December, and the story is written as a look back. Your existing preview of this final stays online untouched. You may later want a line in it linking to the result, which would need your separate approval. SABC News timed the third goal differently. The club and SuperSport both say the 73rd minute.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "Pirates outsmart Chiefs to retain the Carling Cup",
+              "publisher": "SABC News",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "videoId": "RC4l-fB4-10",
+              "url": "https://www.youtube.com/watch?v=RC4l-fB4-10",
+              "relevance": "SABC News report on the 12 December final this story looks back at.",
+              "attribution": "Video: \"Pirates outsmart Chiefs to retain the Carling Cup\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+              "uploaded": "2026-12-12",
+              "length": "3:12"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "Orlando Pirates: Buccaneers retain Carling Knockout Cup (December 12, 2026)",
+            "url": "https://www.orlandopiratesfc.com/news/buccaneers-retain-carling-knockout-cup/"
+          },
+          {
+            "title": "SuperSport: Pirates down Chiefs to claim Carling Knockout glory (December 12, 2026)",
+            "url": "https://supersport.com/football/news/a654f41d-c8d1-4769-afd9-7198ceef868a/pirates-down-chiefs-to-claim-carling-knockout-glory"
+          },
+          {
+            "title": "SABC News: Pirates beat Chiefs 3-1, retain Carling Knockout title (December 12, 2026)",
+            "url": "https://www.sabcnews.com/sabcnews/pirates-beat-chiefs-3-1-retain-carling-knockout-title/"
+          },
+          {
+            "title": "GOAL: Kaizer Chiefs 1-1 TS Galaxy (December 15, 2026)",
+            "url": "https://www.goal.com/en-za/lists/ts-galaxy-1-1-kaizer-chiefs-we-re-an-average-team-orlando-pirates-and-mamelodi-sundowns-are-far-ahead-of-us-bring-in-benni-mccarthy-asap-brandon-peterson-is-finished/blt4df1de1240f62b62"
+          },
+          {
+            "title": "LadumaAnalytics: PSL midweek games (December 18, 2026)",
+            "url": "https://ladumaanalytics.substack.com/p/noughts-and-crosses-psl-midweek-games"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "south-africa-inflation-november-2026-fuel.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "south-africa-inflation-november-2026-fuel",
+          "title": "Inflation Hits 5.4%. Fuel Is the Reason, and Relief May Be Close",
+          "description": "Stats SA says inflation rose to 5.4% in November 2026. Fuel costs 45.2% more than a year ago, while food prices on their own rose only 1.2%.",
+          "category": "business",
+          "topics": [
+            "south-africa",
+            "news"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Prices in South Africa were 5.4% higher in November than a year earlier, up from 5.2% in October, Statistics South Africa reported on 15 December. Fuel is the biggest driver. Food, often the bigger worry for households, rose by only 1.2%."
+            },
+            {
+              "type": "heading",
+              "text": "What the official figures show"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Headline inflation: 5.4% over 12 months, and 0.1% between October and November.",
+                "Fuel: up 45.2% over the year, but down 0.6% in the month.",
+                "Transport overall: up 15.6%, adding 2.1 percentage points to the 5.4%.",
+                "Housing and utilities: up 5.3%, adding 1.3 percentage points. Within that, electricity, gas and other fuels rose 8.8%.",
+                "Food on its own: up 1.2% over the year.",
+                "Food and non-alcoholic beverages together: up 1.3% over the year and unchanged in the month."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Those last two numbers are easy to confuse. The 1.2% covers food only. The 1.3% is for the wider group that Stats SA reports as a main category, which adds drinks such as coffee, tea, juice and soft drinks."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "YniFvn5uabk",
+              "title": "Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November",
+              "publisher": "SABC News",
+              "url": "https://www.youtube.com/watch?v=YniFvn5uabk",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "relevance": "SABC News report on the same November CPI release this story explains.",
+              "attribution": "Video: \"Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November\" by SABC News, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "Is it only fuel?"
+            },
+            {
+              "type": "paragraph",
+              "text": "Not entirely. Core inflation, which strips out food, non-alcoholic drinks, fuel and energy, was 4.3%. That is lower than the headline figure but above the Reserve Bank's 3% target, which suggests price pressure reaches beyond the petrol pump. Goods prices rose 5.7% over the year and services 5.1%."
+            },
+            {
+              "type": "paragraph",
+              "text": "Inside the food basket the picture is mixed. Meat was 0.1% cheaper than a year before and cereal products 0.8% cheaper, while vegetables cost 7.6% more, even after falling 2.3% in November."
+            },
+            {
+              "type": "heading",
+              "text": "Why relief may be close"
+            },
+            {
+              "type": "paragraph",
+              "text": "This part is forecast, not fact. Johann Els, chief economist at PSG Financial Services, told The National he expects November to be the peak, with December inflation easing towards 5.1% and an average of 3.5% for 2027. He expects lower oil and petrol prices to help, and named a possible El Niño as a risk to food prices."
+            },
+            {
+              "type": "paragraph",
+              "text": "Not every signal points down. Dr Lerato Ntuli, an economist at Anchor Capital, noted that November came in above the Reserve Bank's own forecast of 5.1% for the final quarter of 2026."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Inflation helps to decide what you pay on a home loan, car loan or credit card. The Reserve Bank kept its repo rate at 7.25% on 19 November, and it was a close call: four members of its committee wanted to hold and three preferred an increase."
+            },
+            {
+              "type": "paragraph",
+              "text": "The next inflation figures are due on 20 January 2027. If fuel inflation starts to fade, the case for leaving rates alone gets stronger. If core inflation keeps rising, it gets weaker."
+            },
+            {
+              "type": "source",
+              "text": "Statistics South Africa: Consumer Price Index, November 2026, statistical release P0141 (December 15, 2026)",
+              "url": "https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf"
+            },
+            {
+              "type": "source",
+              "text": "The National: Fuel costs drive inflation to 5.4% in November (December 16, 2026)",
+              "url": "https://thenational.co.za/news/2026-12-16-fuel-costs-drive-inflation-to-5-4-in-november/"
+            },
+            {
+              "type": "source",
+              "text": "EWN: Reserve Bank keeps rates on hold, but warns it's 'a pause for now' (November 19, 2026)",
+              "url": "https://www.ewn.co.za/2026/11/19/reserve-bank-keeps-rates-on-hold-but-warns-its-a-pause-for-now"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/south-africa-inflation-november-2026-fuel.jpg",
+            "alt": "A BP filling station in Tokai, Cape Town, seen from the road under a cloudy sky",
+            "creditText": "Filling station in Tokai, Cape Town, 2025, Husskeyy via Wikimedia Commons, CC BY-SA 4.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Pick_n_Pay_Express_and_BP_Gas_Station_in_Tokai,_Cape_Town.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "FOOD FIGURES: 1.2% is now used for food alone and 1.3% only for food and non-alcoholic beverages together, in the summary, first paragraph and list. All price figures were read directly from the Stats SA PDF. One economist's note reported the rate vote as four to two. Reports quoting the Governor say four to three, which is what the story uses.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November",
+              "publisher": "SABC News",
+              "channelUrl": "https://www.youtube.com/@sabcdigitalnews",
+              "videoId": "YniFvn5uabk",
+              "url": "https://www.youtube.com/watch?v=YniFvn5uabk",
+              "relevance": "SABC News report on the same November CPI release this story explains.",
+              "attribution": "Video: \"Consumer Price Index | Annual consumer inflation accelerated to 5,4% in November\" by SABC News, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UC8yH-uI81UUtEMDsowQyx1g",
+              "uploaded": "2026-12-15",
+              "length": "2:06"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "Statistics South Africa: Consumer Price Index, November 2026, statistical release P0141 (December 15, 2026)",
+            "url": "https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf"
+          },
+          {
+            "title": "The National: Fuel costs drive inflation to 5.4% in November (December 16, 2026)",
+            "url": "https://thenational.co.za/news/2026-12-16-fuel-costs-drive-inflation-to-5-4-in-november/"
+          },
+          {
+            "title": "EWN: Reserve Bank keeps rates on hold, but warns it's 'a pause for now' (November 19, 2026)",
+            "url": "https://www.ewn.co.za/2026/11/19/reserve-bank-keeps-rates-on-hold-but-warns-its-a-pause-for-now"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "sundowns-psg-intercontinental-cup-final.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "sundowns-psg-intercontinental-cup-final",
+          "title": "Sundowns Fall 2-0 to PSG, but Their World Final Made History",
+          "description": "Mamelodi Sundowns lost the FIFA Intercontinental Cup final to Paris Saint-Germain in Qatar. How the match was decided and why the run matters.",
+          "category": "african-football",
+          "topics": [
+            "football",
+            "south-african-football",
+            "south-africa"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Mamelodi Sundowns were beaten 2-0 by Paris Saint-Germain in the FIFA Intercontinental Cup final in Qatar on Wednesday 16 December. PSG kept the trophy they won in 2025. For Sundowns it was the end of a historic run: they were the first African side to reach the final of a FIFA club competition since Raja Casablanca in 2013."
+            },
+            {
+              "type": "heading",
+              "text": "What the competition is"
+            },
+            {
+              "type": "paragraph",
+              "text": "The Intercontinental Cup brings together the champions of football's six continental confederations in a knockout played every year. FIFA revived it in this form in 2024. It is separate from the larger Club World Cup, which has 32 teams. The European champions go straight to the final, while everyone else has to play their way there. No African club has won it."
+            },
+            {
+              "type": "heading",
+              "text": "How the final was decided"
+            },
+            {
+              "type": "paragraph",
+              "text": "For most of the first half the South African side's plan worked. Coach Miguel Cardoso set up with five at the back and tried to hit PSG on the break, and the European champions struggled to find clear chances at Ahmad bin Ali Stadium. Sundowns had to adjust early, when Percy Tau went off injured and Aubrey Modiba came on."
+            },
+            {
+              "type": "paragraph",
+              "text": "The breakthrough came a minute before half-time. Nuno Mendes got away down the left and crossed for Ferran Torres, who finished from inside the area. It was a familiar role for Torres, who also scored Spain's winning goal in this year's World Cup final."
+            },
+            {
+              "type": "paragraph",
+              "text": "Sundowns stayed in the game until late. Thabang Matuludi forced a fine save from PSG goalkeeper Matvey Safonov, and at the other end Ronwen Williams tipped away efforts from Mendes and Mika Godts. Substitute Quentin Ndjantou then settled it in the 87th minute with a low shot that went in off the far post."
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "nk832jDMHfI",
+              "title": "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026",
+              "publisher": "FIFA",
+              "url": "https://www.youtube.com/watch?v=nk832jDMHfI",
+              "channelUrl": "https://www.youtube.com/@fifa",
+              "relevance": "FIFA's official highlights of the final this story reports.",
+              "attribution": "Video: \"Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026\" by FIFA, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "The road to the final"
+            },
+            {
+              "type": "paragraph",
+              "text": "Sundowns, the African champions, beat Asia's Al Ahli of Saudi Arabia 2-1 in September. On Saturday 12 December they met Brazil's Palmeiras, the South American champions. That match was still 0-0 after extra time, and Sundowns won 5-4 on penalties, with Williams saving two. According to ESPN, they are only the third African club to reach the final of a FIFA club competition."
+            },
+            {
+              "type": "quote",
+              "text": "The message is that it's possible. We've showed that we can compete. We showed that we belong at this stage, at this level, to play the big tournaments.",
+              "attribution": "Ronwen Williams, Mamelodi Sundowns goalkeeper, quoted by ESPN",
+              "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "The scoreline was fair, and the gap is real. ESPN notes that European clubs have won the last 14 finals of the Intercontinental Cup and Club World Cup against teams from other continents."
+            },
+            {
+              "type": "paragraph",
+              "text": "Our analysis: the more useful measure is how the match was lost. Sundowns were organised, they were one goal down with three minutes of normal time left, and they had beaten a leading South American side to be there. What they lacked was a regular threat in attack. Cardoso's side made few visits to the PSG area, and that is the part of their game a final like this exposes."
+            },
+            {
+              "type": "paragraph",
+              "text": "For South African football the run is proof of something that had only been argued before: a PSL club can play for a world title. The next step is making it less of a surprise."
+            },
+            {
+              "type": "source",
+              "text": "ESPN: PSG beat Mamelodi Sundowns to win Intercontinental Cup title (December 16, 2026)",
+              "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+            },
+            {
+              "type": "source",
+              "text": "IOL: PSG end Mamelodi Sundowns' dream run with 2-0 victory (December 16, 2026)",
+              "url": "https://iol.co.za/sport/soccer/psl/2026-12-16-psg-end-mamelodi-sundowns-dream-run-with-2-0-victory-in-fifa-intercontinental-cup-final/"
+            },
+            {
+              "type": "source",
+              "text": "Africanews: PSG beat Mamelodi Sundowns to win Intercontinental Cup (December 16, 2026)",
+              "url": "https://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/"
+            },
+            {
+              "type": "source",
+              "text": "Al Jazeera: Mamelodi Sundowns vs PSG, all to know about the Intercontinental Cup final (December 13, 2026)",
+              "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+            },
+            {
+              "type": "source",
+              "text": "beIN Sports: How the 2026 FIFA Intercontinental Cup works (December 2, 2026)",
+              "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/everything-you-need-to-know-about-the-2026-fifa-intercontinental-cup-2026-12-02"
+            },
+            {
+              "type": "source",
+              "text": "VAVEL: Mamelodi Sundowns 0-0 Palmeiras, summary (December 12, 2026)",
+              "url": "https://www.vavel.com/en-us/soccer/2026/12/12/1283478-mamelodi-sundowns-vs-palmeiras-live-where-to-watch-lineups-and-real-time-updates-for-the-fifa-intercontinental-cup.html"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/sundowns-psg-intercontinental-cup-final.jpg",
+            "alt": "Goalkeeper Ronwen Williams holding the ball during a South Africa match against Uganda in November 2024",
+            "creditText": "Ronwen Williams playing for South Africa, November 2024, Gadlee via Wikimedia Commons, CC BY-SA 4.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Ronwen_Williams_AFCON2025Q_35.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "ADDED: a short section on what the competition is, plus Sundowns' route to the final. The 2-0 result is in the headline and first sentence. IMAGE: no openly licensed photo of the final was found. The picture shows Williams with the national team in 2024, and the caption says so. One outlet times the first goal at 43 minutes. ESPN and Africanews both say 44, which is what the story uses. No Sundowns or FIFA written match report could be opened.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026",
+              "publisher": "FIFA",
+              "channelUrl": "https://www.youtube.com/@fifa",
+              "videoId": "nk832jDMHfI",
+              "url": "https://www.youtube.com/watch?v=nk832jDMHfI",
+              "relevance": "FIFA's official highlights of the final this story reports.",
+              "attribution": "Video: \"Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026\" by FIFA, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UCpcTrCXblq78GZrTUTLWeBw",
+              "uploaded": "2026-12-16",
+              "length": "2:00"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "ESPN: PSG beat Mamelodi Sundowns to win Intercontinental Cup title (December 16, 2026)",
+            "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+          },
+          {
+            "title": "IOL: PSG end Mamelodi Sundowns' dream run with 2-0 victory (December 16, 2026)",
+            "url": "https://iol.co.za/sport/soccer/psl/2026-12-16-psg-end-mamelodi-sundowns-dream-run-with-2-0-victory-in-fifa-intercontinental-cup-final/"
+          },
+          {
+            "title": "Africanews: PSG beat Mamelodi Sundowns to win Intercontinental Cup (December 16, 2026)",
+            "url": "https://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/"
+          },
+          {
+            "title": "Al Jazeera: Mamelodi Sundowns vs PSG, all to know about the Intercontinental Cup final (December 13, 2026)",
+            "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+          },
+          {
+            "title": "beIN Sports: How the 2026 FIFA Intercontinental Cup works (December 2, 2026)",
+            "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/everything-you-need-to-know-about-the-2026-fifa-intercontinental-cup-2026-12-02"
+          },
+          {
+            "title": "VAVEL: Mamelodi Sundowns 0-0 Palmeiras, summary (December 12, 2026)",
+            "url": "https://www.vavel.com/en-us/soccer/2026/12/12/1283478-mamelodi-sundowns-vs-palmeiras-live-where-to-watch-lineups-and-real-time-updates-for-the-fifa-intercontinental-cup.html"
+          }
+        ]
+      }
+    },
+    {
+      "fileName": "tiktok-eu-fine-addictive-design.json",
+      "draft": {
+        "status": "awaiting_approval",
+        "preparedOn": "2026-12-21",
+        "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+        "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+        "proposal": {
+          "type": "new",
+          "onApproval": [
+            "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+          ]
+        },
+        "article": {
+          "id": "tiktok-eu-fine-addictive-design",
+          "title": "EU Fines TikTok €1.91 Billion and Orders Changes to Its Endless Scroll",
+          "description": "Europe says TikTok's design is addictive and has ordered changes. What the record fine covers, how TikTok has responded and what it means here.",
+          "category": "news",
+          "topics": [
+            "business"
+          ],
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The European Commission has fined TikTok €1.91 billion, a little over $2 billion, saying the app is designed in a way that makes it extremely difficult for many users to stop. The decision, announced on 17 December, is the largest penalty yet under the European Union's Digital Services Act. TikTok says it will appeal."
+            },
+            {
+              "type": "heading",
+              "text": "What the Commission objects to"
+            },
+            {
+              "type": "paragraph",
+              "text": "The case is about design rather than individual videos. The Commission named features such as infinite scroll, autoplay, short videos and highly personalised feeds, and said they reinforce \"excessive and compulsive use\". It made two findings: that TikTok failed to properly assess the risks of this design, and that it failed to put effective measures in place to reduce them."
+            },
+            {
+              "type": "paragraph",
+              "text": "The Commission cited data suggesting that 15% of minors spend more than four hours a day on the platform, and studies in which 29% of users aged 13 to 17 spent far more time there than they intended. It said TikTok's own tools, such as screen-time limits, do not effectively help people manage their time."
+            },
+            {
+              "type": "quote",
+              "text": "The app functions like a slot machine, that even minors can access 24/7.",
+              "attribution": "Henna Virkkunen, European Commission Executive Vice-President",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+            },
+            {
+              "type": "video",
+              "provider": "youtube",
+              "id": "dtjXhhtG6Fo",
+              "title": "EU cracks down on TikTok's addictive features with record fine | DW News",
+              "publisher": "DW News",
+              "url": "https://www.youtube.com/watch?v=dtjXhhtG6Fo",
+              "channelUrl": "https://www.youtube.com/@dwnews",
+              "relevance": "DW News report, published on the day, about the same European Commission decision.",
+              "attribution": "Video: \"EU cracks down on TikTok's addictive features with record fine | DW News\" by DW News, embedded from YouTube. Not Mantech Media footage."
+            },
+            {
+              "type": "heading",
+              "text": "What TikTok has to do"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Change the design. The Commission says this includes disabling key addictive features such as infinite scroll, adding effective screen-time breaks and keeping minors off the service at night.",
+                "Send the Commission an action plan by the end of May 2027.",
+                "Pay the fine within three months, according to The Next Web."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "The Commission says failure to comply may lead to periodic penalty payments. The Next Web reports that the law allows up to 5% of average daily worldwide turnover for each day of delay."
+            },
+            {
+              "type": "heading",
+              "text": "TikTok's side"
+            },
+            {
+              "type": "paragraph",
+              "text": "TikTok disputes the findings. It told Euronews that it \"strongly disagrees\" and will challenge the decision in the EU courts. The company says it put forward meaningful proposals, and accuses the Commission of a decision \"based on political reasons rather than objective evidence\". The full decision has not been published yet, and its conclusions could still be changed or overturned in court."
+            },
+            {
+              "type": "heading",
+              "text": "What it means in South Africa"
+            },
+            {
+              "type": "paragraph",
+              "text": "Nothing changes in your app today. The order covers TikTok's service in the EU, where it has 189 million users. TikTok has not said it will make the same changes anywhere else."
+            },
+            {
+              "type": "paragraph",
+              "text": "You can still act on the concern yourself. TikTok has its own screen-time settings, and Family Pairing lets a parent link an account to a teenager's. Since the Commission found that the app's screen-time limits do not work well enough, treat them as a help, not a guarantee."
+            },
+            {
+              "type": "heading",
+              "text": "Why it matters"
+            },
+            {
+              "type": "paragraph",
+              "text": "Our analysis: regulators have spent years arguing about what people post. This decision goes after how an app is built to hold attention. If it survives the appeal, features that almost every social platform uses could face the same test. Instagram, owned by Meta, is already under EU investigation over similar concerns, so TikTok is unlikely to be the last company asked to explain its endless feed."
+            },
+            {
+              "type": "source",
+              "text": "European Commission: Commission fines TikTok €1.91 billion for breaching the Digital Services Act, press release IP/26/2854 (December 17, 2026)",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+            },
+            {
+              "type": "source",
+              "text": "CNBC: TikTok fined $2 billion by EU over addictive app design (December 17, 2026)",
+              "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+            },
+            {
+              "type": "source",
+              "text": "The Next Web: EU fines TikTok €1.91B for addictive design and orders app changes (December 17, 2026)",
+              "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+            },
+            {
+              "type": "source",
+              "text": "Euronews: EU fines TikTok €1.91 billion and orders overhaul of addictive features (December 17, 2026)",
+              "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+            },
+            {
+              "type": "source",
+              "text": "BleepingComputer: TikTok fined over addictive design (December 17, 2026)",
+              "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+            }
+          ],
+          "image": {
+            "url": "/assets/images/stories/tiktok-eu-fine-addictive-design.jpg",
+            "alt": "Close-up of the TikTok app icon among other apps on a dark phone screen",
+            "creditText": "TikTok app icon on a phone, 2020, Solen Feyissa via Wikimedia Commons, CC BY-SA 2.0",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg",
+            "rights": "creative-commons"
+          },
+          "researchNotes": "RE-CHECKED against the Commission's full press release: the fine, both findings, the figures, the required changes and the May 2027 deadline. CORRECTED: an earlier version said the Commission had criticised TikTok's parental tools. The press release only mentions tools such as screen-time limits, so that claim is gone. The three-month payment deadline and the 5% ceiling are not in the press release. They come from The Next Web and are credited to it.",
+          "aiAssisted": true
+        },
+        "video": {
+          "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+          "status": "verified_by_research",
+          "serverStatus": "Not yet checked by the editorial Worker.",
+          "videos": [
+            {
+              "title": "EU cracks down on TikTok's addictive features with record fine | DW News",
+              "publisher": "DW News",
+              "channelUrl": "https://www.youtube.com/@dwnews",
+              "videoId": "dtjXhhtG6Fo",
+              "url": "https://www.youtube.com/watch?v=dtjXhhtG6Fo",
+              "relevance": "DW News report, published on the day, about the same European Commission decision.",
+              "attribution": "Video: \"EU cracks down on TikTok's addictive features with record fine | DW News\" by DW News, embedded from YouTube. Not Mantech Media footage.",
+              "dateChecked": "2026-12-21",
+              "embeddingEnabled": true,
+              "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
+              "uploaded": "2026-12-17",
+              "length": "7:17"
+            }
+          ],
+          "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+          "searches": [
+            "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+          ],
+          "rejectedCandidates": [],
+          "concerns": [],
+          "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+        },
+        "sources": [
+          {
+            "title": "European Commission: Commission fines TikTok €1.91 billion for breaching the Digital Services Act, press release IP/26/2854 (December 17, 2026)",
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+          },
+          {
+            "title": "CNBC: TikTok fined $2 billion by EU over addictive app design (December 17, 2026)",
+            "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+          },
+          {
+            "title": "The Next Web: EU fines TikTok €1.91B for addictive design and orders app changes (December 17, 2026)",
+            "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+          },
+          {
+            "title": "Euronews: EU fines TikTok €1.91 billion and orders overhaul of addictive features (December 17, 2026)",
+            "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+          },
+          {
+            "title": "BleepingComputer: TikTok fined over addictive design (December 17, 2026)",
+            "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+          }
+        ]
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "fileName": "mtn-irancell-us-technology-disclosure.json",
+      "id": "mtn-irancell-us-technology-disclosure",
+      "problems": [
+        "Marked Video Required: no suitable video was found.",
+        "Video Required: no video block.",
+        "Desk readiness: Video Required: add at least one relevant, embeddable video from the original publisher (or ask an approver for an exception if none exists)."
+      ]
+    },
+    {
+      "fileName": "pick-n-pay-psg-sportsmans-warehouse-data-breaches.json",
+      "id": "pick-n-pay-psg-sportsmans-warehouse-data-breaches",
+      "problems": [
+        "Marked Video Required: no suitable video was found.",
+        "Video Required: no video block.",
+        "Desk readiness: Video Required: add at least one relevant, embeddable video from the original publisher (or ask an approver for an exception if none exists)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "drc-ebola-bundibugyo-outbreak-13000-cases",
+    "title": "DR Congo's Ebola Outbreak Passes 13,000 Confirmed Cases",
+    "description": "6,710 people with confirmed Ebola have died in DR Congo, data to 15 December show. Where it is spreading and where the vaccine trials stand.",
+    "category": "news",
+    "topics": [
+      "science-emerging-tech"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "More than 13,000 people in the Democratic Republic of the Congo (DRC) have now had confirmed Ebola in an outbreak that began in May. The country had reported 13,392 confirmed cases and 6,710 related deaths by 15 December, according to the European Centre for Disease Prevention and Control (ECDC). The World Health Organization (WHO) calls it the largest Ebola outbreak ever recorded in the country."
+      },
+      {
+        "type": "paragraph",
+        "text": "WHO's own last detailed count is older and therefore lower: 12,550 confirmed cases and 6,209 confirmed deaths by 2 December."
+      },
+      {
+        "type": "heading",
+        "text": "Where it is spreading"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cases have been found in eight provinces, but the burden is uneven. Ituri, in the north-east, has had the most, with 8,647. The pressure has moved to neighbouring Nord-Kivu, which in the week to 6 December reported more new cases than Ituri for the third week in a row, 271 against 187."
+      },
+      {
+        "type": "paragraph",
+        "text": "WHO describes transmission as \"high and sustained\". It counted 474 new confirmed cases and 302 deaths in that week, the most deaths in a single week since August."
+      },
+      {
+        "type": "paragraph",
+        "text": "Outside the DRC, the ECDC lists 20 cases in Uganda, nine in Kenya and one in Nigeria, plus a small number of patients treated in Europe. Uganda's outbreak has ended, and the ECDC says community transmission is continuing only in the DRC. The WHO and ECDC updates we read list no cases in South Africa."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "oR3klZriEA0",
+        "title": "DR Congo's Ebola cases surpass 13,000",
+        "publisher": "DW Africa",
+        "url": "https://www.youtube.com/watch?v=oR3klZriEA0",
+        "channelUrl": "https://www.youtube.com/@DWAfrica",
+        "relevance": "DW Africa report on the same milestone this story covers, DR Congo's confirmed cases passing 13,000.",
+        "attribution": "Video: \"DR Congo's Ebola cases surpass 13,000\" by DW Africa, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "Why this outbreak is different"
+      },
+      {
+        "type": "paragraph",
+        "text": "The cause is the Bundibugyo virus, a less common member of the Ebola family. WHO says there is still no approved vaccine or specific treatment for it. About half of the people with confirmed infections in the DRC have died."
+      },
+      {
+        "type": "paragraph",
+        "text": "The response is also working in a conflict zone. WHO lists insecurity, people forced from their homes, a fragile health system and late pay for field workers among the obstacles. In the three weeks to 2 December, health teams saw an average of 81% of known contacts each day, below the 95% target."
+      },
+      {
+        "type": "heading",
+        "text": "Where the vaccine effort stands"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A vaccine trial called Tumaini began in the city of Bunia on 23 October and had enrolled more than 350 people by December.",
+          "A vaccine designed for this virus, ChAdOx1 BDBV, entered the trial on 30 November.",
+          "A second one, made by Moderna, was expected to join shortly, with doses already in the country.",
+          "A separate trial of treatments has enrolled more than 1,100 patients."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These are trials. None of the vaccines has yet been shown to prevent the disease in this outbreak."
+      },
+      {
+        "type": "heading",
+        "text": "How it spreads"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ebola passes between people through direct contact with the blood or body fluids of someone who is ill or has died, or with contaminated surfaces. People are not infectious until they have symptoms, which can take from two to 21 days to appear. Early signs such as fever, tiredness, headache and a sore throat look like many other illnesses."
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "WHO declared the outbreak a public health emergency of international concern in May, and confirmed in November that it still is one. It rates the risk inside the DRC as very high."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our analysis: the number to watch is not only the total. It is how many known contacts are being followed each day, because the virus keeps moving when contacts are missed. Cases in Kenya and Nigeria in October showed that it can travel well beyond the border, which makes the DRC's fight a concern for the whole continent."
+      },
+      {
+        "type": "source",
+        "text": "European Centre for Disease Prevention and Control: Ebola disease outbreak, 2026 (updated December 18, 2026)",
+        "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+      },
+      {
+        "type": "source",
+        "text": "ECDC: Ebola disease outbreak caused by Bundibugyo virus, epidemiological update (December 17, 2026)",
+        "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+      },
+      {
+        "type": "source",
+        "text": "WHO Regional Office for Africa: Weekly External Situation Report 30, data to 6 December 2026",
+        "url": "https://afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026"
+      },
+      {
+        "type": "source",
+        "text": "World Health Organization: Disease Outbreak News, Bundibugyo virus disease, DRC (December 2026)",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+      },
+      {
+        "type": "source",
+        "text": "World Health Organization: Outbreak determined a public health emergency of international concern (May 17, 2026)",
+        "url": "https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/drc-ebola-bundibugyo-outbreak-13000-cases.jpg",
+      "alt": "The courtyard and red-roofed buildings of the general hospital in Bunia, Ituri province, seen from above, in 2023",
+      "creditText": "Bunia General Hospital, Ituri, 2023, Samuel Bolongo via Wikimedia Commons, CC0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_g%C3%A9n%C3%A9ral_de_Bunia.jpg",
+      "rights": "public-domain"
+    },
+    "researchNotes": "RE-CHECKED: the newest WHO total we could open is 12,550 cases and 6,209 deaths, as of 2 December. WHO's newest weekly report runs to 6 December. The 13,392 total comes from the ECDC, with data to 15 December. Each figure carries its source and date. HEADLINE: now says 'confirmed cases', because that is exactly what is counted. THE TOTALS MOVE: the ECDC updates every Thursday. Please have the numbers checked again on the day you publish. IMAGE: the hospital photo is from 2023, before the outbreak, and the description says so. More recent photos found were of a child's burial, and were not used.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "DR Congo's Ebola cases surpass 13,000",
+        "publisher": "DW Africa",
+        "channelUrl": "https://www.youtube.com/@DWAfrica",
+        "videoId": "oR3klZriEA0",
+        "url": "https://www.youtube.com/watch?v=oR3klZriEA0",
+        "relevance": "DW Africa report on the same milestone this story covers, DR Congo's confirmed cases passing 13,000.",
+        "attribution": "Video: \"DR Congo's Ebola cases surpass 13,000\" by DW Africa, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UCRtIFvovmIXu9vQ69Tmcbow",
+        "uploaded": "2026-12-11",
+        "length": "1:03"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "European Centre for Disease Prevention and Control: Ebola disease outbreak, 2026 (updated December 18, 2026)",
+      "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+    },
+    {
+      "title": "ECDC: Ebola disease outbreak caused by Bundibugyo virus, epidemiological update (December 17, 2026)",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+    },
+    {
+      "title": "WHO Regional Office for Africa: Weekly External Situation Report 30, data to 6 December 2026",
+      "url": "https://afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026"
+    },
+    {
+      "title": "World Health Organization: Disease Outbreak News, Bundibugyo virus disease, DRC (December 2026)",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+    },
+    {
+      "title": "World Health Organization: Outbreak determined a public health emergency of international concern (May 17, 2026)",
+      "url": "https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern"
+    }
+  ]
+}

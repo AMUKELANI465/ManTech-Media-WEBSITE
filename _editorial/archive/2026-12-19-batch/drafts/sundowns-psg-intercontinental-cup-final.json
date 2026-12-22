@@ -1,0 +1,187 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "sundowns-psg-intercontinental-cup-final",
+    "title": "Sundowns Fall 2-0 to PSG, but Their World Final Made History",
+    "description": "Mamelodi Sundowns lost the FIFA Intercontinental Cup final to Paris Saint-Germain in Qatar. How the match was decided and why the run matters.",
+    "category": "african-football",
+    "topics": [
+      "football",
+      "south-african-football",
+      "south-africa"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Mamelodi Sundowns were beaten 2-0 by Paris Saint-Germain in the FIFA Intercontinental Cup final in Qatar on Wednesday 16 December. PSG kept the trophy they won in 2025. For Sundowns it was the end of a historic run: they were the first African side to reach the final of a FIFA club competition since Raja Casablanca in 2013."
+      },
+      {
+        "type": "heading",
+        "text": "What the competition is"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Intercontinental Cup brings together the champions of football's six continental confederations in a knockout played every year. FIFA revived it in this form in 2024. It is separate from the larger Club World Cup, which has 32 teams. The European champions go straight to the final, while everyone else has to play their way there. No African club has won it."
+      },
+      {
+        "type": "heading",
+        "text": "How the final was decided"
+      },
+      {
+        "type": "paragraph",
+        "text": "For most of the first half the South African side's plan worked. Coach Miguel Cardoso set up with five at the back and tried to hit PSG on the break, and the European champions struggled to find clear chances at Ahmad bin Ali Stadium. Sundowns had to adjust early, when Percy Tau went off injured and Aubrey Modiba came on."
+      },
+      {
+        "type": "paragraph",
+        "text": "The breakthrough came a minute before half-time. Nuno Mendes got away down the left and crossed for Ferran Torres, who finished from inside the area. It was a familiar role for Torres, who also scored Spain's winning goal in this year's World Cup final."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sundowns stayed in the game until late. Thabang Matuludi forced a fine save from PSG goalkeeper Matvey Safonov, and at the other end Ronwen Williams tipped away efforts from Mendes and Mika Godts. Substitute Quentin Ndjantou then settled it in the 87th minute with a low shot that went in off the far post."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "nk832jDMHfI",
+        "title": "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026",
+        "publisher": "FIFA",
+        "url": "https://www.youtube.com/watch?v=nk832jDMHfI",
+        "channelUrl": "https://www.youtube.com/@fifa",
+        "relevance": "FIFA's official highlights of the final this story reports.",
+        "attribution": "Video: \"Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026\" by FIFA, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "The road to the final"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sundowns, the African champions, beat Asia's Al Ahli of Saudi Arabia 2-1 in September. On Saturday 12 December they met Brazil's Palmeiras, the South American champions. That match was still 0-0 after extra time, and Sundowns won 5-4 on penalties, with Williams saving two. According to ESPN, they are only the third African club to reach the final of a FIFA club competition."
+      },
+      {
+        "type": "quote",
+        "text": "The message is that it's possible. We've showed that we can compete. We showed that we belong at this stage, at this level, to play the big tournaments.",
+        "attribution": "Ronwen Williams, Mamelodi Sundowns goalkeeper, quoted by ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "The scoreline was fair, and the gap is real. ESPN notes that European clubs have won the last 14 finals of the Intercontinental Cup and Club World Cup against teams from other continents."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our analysis: the more useful measure is how the match was lost. Sundowns were organised, they were one goal down with three minutes of normal time left, and they had beaten a leading South American side to be there. What they lacked was a regular threat in attack. Cardoso's side made few visits to the PSG area, and that is the part of their game a final like this exposes."
+      },
+      {
+        "type": "paragraph",
+        "text": "For South African football the run is proof of something that had only been argued before: a PSL club can play for a world title. The next step is making it less of a surprise."
+      },
+      {
+        "type": "source",
+        "text": "ESPN: PSG beat Mamelodi Sundowns to win Intercontinental Cup title (December 16, 2026)",
+        "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+      },
+      {
+        "type": "source",
+        "text": "IOL: PSG end Mamelodi Sundowns' dream run with 2-0 victory (December 16, 2026)",
+        "url": "https://iol.co.za/sport/soccer/psl/2026-12-16-psg-end-mamelodi-sundowns-dream-run-with-2-0-victory-in-fifa-intercontinental-cup-final/"
+      },
+      {
+        "type": "source",
+        "text": "Africanews: PSG beat Mamelodi Sundowns to win Intercontinental Cup (December 16, 2026)",
+        "url": "https://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/"
+      },
+      {
+        "type": "source",
+        "text": "Al Jazeera: Mamelodi Sundowns vs PSG, all to know about the Intercontinental Cup final (December 13, 2026)",
+        "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+      },
+      {
+        "type": "source",
+        "text": "beIN Sports: How the 2026 FIFA Intercontinental Cup works (December 2, 2026)",
+        "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/everything-you-need-to-know-about-the-2026-fifa-intercontinental-cup-2026-12-02"
+      },
+      {
+        "type": "source",
+        "text": "VAVEL: Mamelodi Sundowns 0-0 Palmeiras, summary (December 12, 2026)",
+        "url": "https://www.vavel.com/en-us/soccer/2026/12/12/1283478-mamelodi-sundowns-vs-palmeiras-live-where-to-watch-lineups-and-real-time-updates-for-the-fifa-intercontinental-cup.html"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/sundowns-psg-intercontinental-cup-final.jpg",
+      "alt": "Goalkeeper Ronwen Williams holding the ball during a South Africa match against Uganda in November 2024",
+      "creditText": "Ronwen Williams playing for South Africa, November 2024, Gadlee via Wikimedia Commons, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Ronwen_Williams_AFCON2025Q_35.jpg",
+      "rights": "creative-commons"
+    },
+    "researchNotes": "ADDED: a short section on what the competition is, plus Sundowns' route to the final. The 2-0 result is in the headline and first sentence. IMAGE: no openly licensed photo of the final was found. The picture shows Williams with the national team in 2024, and the caption says so. One outlet times the first goal at 43 minutes. ESPN and Africanews both say 44, which is what the story uses. No Sundowns or FIFA written match report could be opened.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026",
+        "publisher": "FIFA",
+        "channelUrl": "https://www.youtube.com/@fifa",
+        "videoId": "nk832jDMHfI",
+        "url": "https://www.youtube.com/watch?v=nk832jDMHfI",
+        "relevance": "FIFA's official highlights of the final this story reports.",
+        "attribution": "Video: \"Highlights | Paris Saint-Germain v Mamelodi Sundowns | FIFA Intercontinental Cup Final 2026\" by FIFA, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UCpcTrCXblq78GZrTUTLWeBw",
+        "uploaded": "2026-12-16",
+        "length": "2:00"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "ESPN: PSG beat Mamelodi Sundowns to win Intercontinental Cup title (December 16, 2026)",
+      "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+    },
+    {
+      "title": "IOL: PSG end Mamelodi Sundowns' dream run with 2-0 victory (December 16, 2026)",
+      "url": "https://iol.co.za/sport/soccer/psl/2026-12-16-psg-end-mamelodi-sundowns-dream-run-with-2-0-victory-in-fifa-intercontinental-cup-final/"
+    },
+    {
+      "title": "Africanews: PSG beat Mamelodi Sundowns to win Intercontinental Cup (December 16, 2026)",
+      "url": "https://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/"
+    },
+    {
+      "title": "Al Jazeera: Mamelodi Sundowns vs PSG, all to know about the Intercontinental Cup final (December 13, 2026)",
+      "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+    },
+    {
+      "title": "beIN Sports: How the 2026 FIFA Intercontinental Cup works (December 2, 2026)",
+      "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/everything-you-need-to-know-about-the-2026-fifa-intercontinental-cup-2026-12-02"
+    },
+    {
+      "title": "VAVEL: Mamelodi Sundowns 0-0 Palmeiras, summary (December 12, 2026)",
+      "url": "https://www.vavel.com/en-us/soccer/2026/12/12/1283478-mamelodi-sundowns-vs-palmeiras-live-where-to-watch-lineups-and-real-time-updates-for-the-fifa-intercontinental-cup.html"
+    }
+  ]
+}

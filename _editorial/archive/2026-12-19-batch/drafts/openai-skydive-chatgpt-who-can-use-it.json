@@ -1,0 +1,181 @@
+{
+  "status": "awaiting_approval",
+  "preparedOn": "2026-12-21",
+  "preparedBy": "AI assistant at the editor's request. Not reviewed or approved by a human yet.",
+  "approval": "None. Only the human editor may approve this exact text. approvedBy/approvedAt are deliberately absent.",
+  "proposal": {
+    "type": "new",
+    "onApproval": [
+      "Add as a new story. Nothing is added to the site until the editor approves this exact text."
+    ]
+  },
+  "article": {
+    "id": "openai-skydive-chatgpt-who-can-use-it",
+    "title": "OpenAI's Skydive Lets You Run Your Computer by Voice. Who Can Use It?",
+    "description": "OpenAI widened access to Skydive on 18 December, adding Windows and a limited trial for Plus. Who qualifies, when it ends and what to watch for.",
+    "category": "artificial-intelligence",
+    "topics": [
+      "devices",
+      "news"
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "OpenAI has widened access to Skydive, the tool that lets ChatGPT see your computer screen and then click, type and move through your apps for you. It launched on Mac on 14 December for people on higher-priced plans. On 18 December OpenAI added Windows, and it is now offering a short free trial to ChatGPT Plus subscribers. Most people still cannot simply open ChatGPT and use it."
+      },
+      {
+        "type": "heading",
+        "text": "Who can use it"
+      },
+      {
+        "type": "paragraph",
+        "text": "Access depends on your plan and where you live. These are OpenAI's published rules as of 19 December:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "ChatGPT Pro (all three levels): included, except in the European Economic Area, the United Kingdom and Switzerland.",
+          "ChatGPT Business, Premium seat: included everywhere ChatGPT is available.",
+          "ChatGPT Plus: trial only, with the same regional exceptions as Pro.",
+          "ChatGPT Business, Standard seat: trial only, anywhere ChatGPT Business is available.",
+          "Free and Go: not on OpenAI's list of plans with access."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How the trial works"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You get up to one hour a week, at the standard speed.",
+          "Your week starts the first time you use Skydive, and the hour resets every seven days.",
+          "It ends for everyone on 2 January 2027 at 10am Pacific time, which is 8pm in South Africa, even if you have minutes left.",
+          "There is nothing to sign up for or buy. After it ends, Plus users need to upgrade to Pro to keep Skydive."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "OpenAI is switching the trial on gradually, so some people who qualify may not see it yet. You need the latest ChatGPT desktop app, and on a Mac you need macOS 26 or later."
+      },
+      {
+        "type": "heading",
+        "text": "Is it available in South Africa?"
+      },
+      {
+        "type": "paragraph",
+        "text": "South Africa is not among the excluded regions, so a Pro subscriber here should qualify under OpenAI's published rules, and Plus subscribers should qualify for the trial. OpenAI does not mention South Africa by name in the pages we read, and we have not tested it."
+      },
+      {
+        "type": "video",
+        "provider": "youtube",
+        "id": "PTuBIC_1tmc",
+        "title": "Meet Skydive in ChatGPT",
+        "publisher": "OpenAI",
+        "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+        "channelUrl": "https://www.youtube.com/@OpenAI",
+        "relevance": "OpenAI's own launch video showing Skydive, the product this story explains. It is company promotional material.",
+        "attribution": "Video: \"Meet Skydive in ChatGPT\" by OpenAI, embedded from YouTube. Not Mantech Media footage."
+      },
+      {
+        "type": "heading",
+        "text": "What it does"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask where a setting is and Skydive can point to it. Ask it to change the setting and it can do so with its own cursor, while you watch and correct it. OpenAI says it responds 17 times faster than ChatGPT's older computer-control feature at the standard speed. That is the company's own test, not an independent one."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use is limited on full plans too. On Pro and Business Premium, Skydive draws on the same allowance as ChatGPT Work and Codex, and it counts while it is listening, even if you say nothing."
+      },
+      {
+        "type": "heading",
+        "text": "Think before you hand over the mouse"
+      },
+      {
+        "type": "list",
+        "items": [
+          "It sees your screen. Close banking, medical and private work windows first.",
+          "OpenAI says it does not keep screen images, video or audio from Skydive, but may keep a transcript, a text summary of your screen and a record of actions if a safety check is triggered.",
+          "It is designed to pause for review before steps such as sending a message or permanently deleting files. Keep watching anyway.",
+          "Press Stop to end a task. OpenAI warns that moving your mouse can pause Skydive, but some actions may continue."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why it matters"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our analysis: the useful idea here is not speed. It is that someone who does not know where a button is can ask for it in plain language. That could help new computer users and people with disabilities. For now, though, full access sits behind OpenAI's most expensive plans, and giving any AI control of a computer calls for trust that should be earned slowly. If you try it, start with something you can easily undo."
+      },
+      {
+        "type": "source",
+        "text": "OpenAI: Meet Skydive (December 14, 2026, updated December 18, 2026)",
+        "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+        "type": "source",
+        "text": "OpenAI Help Center: Using Skydive on Mac and Windows",
+        "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+      },
+      {
+        "type": "source",
+        "text": "OpenAI Help Center: Skydive holiday promo",
+        "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+      }
+    ],
+    "image": {
+      "url": "/assets/images/stories/openai-skydive-chatgpt-who-can-use-it.jpg",
+      "alt": "A desktop computer, keyboard, mouse and notebook on a wooden desk beside a window",
+      "creditText": "A desktop computer on a desk, Luke Chesser via Wikimedia Commons, CC0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg",
+      "rights": "public-domain"
+    },
+    "researchNotes": "UPDATED: the story now leads with the 18 December changes and has a separate section on the trial's limits. TIME LIMIT: the trial ends on 2 January 2027. The story needs an update after that date. 8pm is our conversion: 10am Pacific standard time is 18:00 UTC, or 20:00 in South Africa. South African access is inferred from OpenAI's rules, which exclude only named regions. It was not tested, and the story says so.",
+    "aiAssisted": true
+  },
+  "video": {
+    "requirement": "Mandatory: at least one relevant, verified, attributed publisher video.",
+    "status": "verified_by_research",
+    "serverStatus": "Not yet checked by the editorial Worker.",
+    "videos": [
+      {
+        "title": "Meet Skydive in ChatGPT",
+        "publisher": "OpenAI",
+        "channelUrl": "https://www.youtube.com/@OpenAI",
+        "videoId": "PTuBIC_1tmc",
+        "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+        "relevance": "OpenAI's own launch video showing Skydive, the product this story explains. It is company promotional material.",
+        "attribution": "Video: \"Meet Skydive in ChatGPT\" by OpenAI, embedded from YouTube. Not Mantech Media footage.",
+        "dateChecked": "2026-12-21",
+        "embeddingEnabled": true,
+        "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "uploaded": "2026-12-14",
+        "length": "2:20"
+      }
+    ],
+    "verificationMethod": "YouTube oEmbed returned HTTP 200 with the title and channel recorded above, and the watch page reported playableInEmbed true. Relevance was judged from the title, date and description; the video was not watched. Nothing was downloaded or re-uploaded.",
+    "searches": [
+      "YouTube searches for the story subject, limited to official channels and established broadcasters (December 2026)."
+    ],
+    "rejectedCandidates": [],
+    "concerns": [],
+    "editorMustCheck": "Watch the video before approving: confirm it supports the story and is the publisher's own upload."
+  },
+  "sources": [
+    {
+      "title": "OpenAI: Meet Skydive (December 14, 2026, updated December 18, 2026)",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "title": "OpenAI Help Center: Using Skydive on Mac and Windows",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+    },
+    {
+      "title": "OpenAI Help Center: Skydive holiday promo",
+      "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    }
+  ]
+}
